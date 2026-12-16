@@ -1,0 +1,78 @@
+name: Daily arXiv Sync, Lark Push & Deploy Pages
+
+on:
+  schedule:
+    # Runs daily at 01:25 UTC (09:25 Beijing Time, right after arXiv daily announcement)
+    - cron: "25 1 * * *"
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      test_lark:
+        description: "Send latest day's papers to Lark as a test notification"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  sync_and_deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch daily arXiv papers & push to Lark (Scheduled / Manual run)
+        if: github.event_name != 'push'
+        env:
+          LARK_WEBHOOK_URL: ${{ secrets.LARK_WEBHOOK_URL }}
+          LARK_SECRET: ${{ secrets.LARK_SECRET }}
+        run: |
+          if [ "${{ inputs.test_lark }}" = "true" ]; then
+            python3 scripts/update_papers.py --test-lark
+          else
+            python3 scripts/update_papers.py --notify-lark
+          fi
+
+      - name: Rebuild site bundle on code/config push
+        if: github.event_name == 'push'
+        run: python3 scripts/update_papers.py --rebuild-only
+
+      - name: Commit updated paper archive if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain data/papers.json papers-data.js)" ]; then
+            git add data/papers.json papers-data.js
+            git commit -m "chore(papers): daily arXiv TTA & TTT sync [skip ci]"
+            git push
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

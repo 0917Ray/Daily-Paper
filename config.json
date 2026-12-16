@@ -1,0 +1,167 @@
+{
+  "site": {
+    "title_en": "Daily TTA & TTT Papers",
+    "title_zh": "每日 TTA & TTT 论文速递",
+    "brand_en": "Daily Paper",
+    "brand_zh": "每日论文",
+    "repo": "0917Ray/Daily-Paper",
+    "site_url": "https://0917ray.github.io/Daily-Paper/",
+    "awesome_tta_url": "https://0917ray.github.io/Awesome-Test-Time-Adaptation/",
+    "homepage_url": "https://0917ray.github.io/",
+    "posts_url": "https://0917ray.github.io/posts/"
+  },
+  "arxiv": {
+    "max_results_per_query": 100,
+    "initial_lookback_days": 45,
+    "daily_lookback_days": 14,
+    "archive_max_papers": 500,
+    "request_delay_seconds": 3.2,
+    "allowed_category_prefixes": [
+      "cs.",
+      "stat.ML",
+      "eess."
+    ],
+    "allowed_categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "cs.RO",
+      "cs.NE",
+      "cs.SD",
+      "cs.MM",
+      "cs.IR",
+      "stat.ML",
+      "eess.IV",
+      "eess.AS",
+      "eess.SP"
+    ],
+    "queries": [
+      {
+        "name": "tta_candidates",
+        "search_query": "all:\"test time adaptation\" OR all:\"test time prompt tuning\" OR all:\"test time model adaptation\" OR all:\"test time domain adaptation\" OR all:\"test time tuning\" OR all:\"fully test time\""
+      },
+      {
+        "name": "ttt_candidates",
+        "search_query": "all:\"test time training\""
+      }
+    ],
+    "tracks": [
+      {
+        "id": "tta",
+        "label_en": "Test-Time Adaptation",
+        "label_zh": "测试时自适应 (TTA)",
+        "short_label": "TTA",
+        "patterns": [
+          {
+            "term": "test-time adaptation",
+            "regex": "\\btest[-\\s]+time\\s+(?:[\\w-]+\\s+){0,2}adaptation\\b"
+          },
+          {
+            "term": "fully / continual / online test-time",
+            "regex": "\\b(?:fully|continual|online|lifelong|source[-\\s]+free)\\s+test[-\\s]+time\\b"
+          },
+          {
+            "term": "test-time prompt tuning",
+            "regex": "\\btest[-\\s]+time\\s+(?:[\\w-]+\\s+)?prompt\\s+(?:tuning|learning|adaptation)\\b"
+          },
+          {
+            "term": "test-time tuning",
+            "regex": "\\btest[-\\s]+time\\s+tuning\\b"
+          },
+          {
+            "term": "test-time normalization",
+            "regex": "\\btest[-\\s]+time\\s+(?:batch\\s+)?normalization\\b"
+          }
+        ]
+      },
+      {
+        "id": "ttt",
+        "label_en": "Test-Time Training",
+        "label_zh": "测试时训练 (TTT)",
+        "short_label": "TTT",
+        "patterns": [
+          {
+            "term": "test-time training",
+            "regex": "\\btest[-\\s]+time\\s+(?:[\\w-]+\\s+){0,2}training\\b"
+          },
+          {
+            "term": "TTT layer / architecture",
+            "regex": "\\bTTT[-\\s](?:Linear|MLP|Layer|Layers)\\b"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "Entropy Minimization",
+        "label_en": "Entropy Minimization",
+        "label_zh": "熵最小化",
+        "regex": "\\b(?:entropy\\s+minimization|shannon\\s+entropy|marginal\\s+entropy|prediction\\s+entropy|conditional\\s+entropy|low[-\\s]entropy|minimum\\s+entropy|Tent)\\b"
+      },
+      {
+        "id": "Energy & Generative",
+        "label_en": "Energy & Generative",
+        "label_zh": "能量与生成式适应",
+        "regex": "\\b(?:energy[-\\s]based|energy\\s+adaptation|energy\\s+models?|energy\\s+alignment|free\\s+energy|diffusion[-\\s]based|diffusion\\s+models?|denoising\\s+diffusion|score[-\\s]based|flow\\s+matching|generative\\s+(?:models?|priors?|adaptation))\\b"
+      },
+      {
+        "id": "VLM & Prompt",
+        "label_en": "VLM & Prompt",
+        "label_zh": "视觉语言与提示微调",
+        "regex": "\\b(?:vision[-\\s]language|VLMs?|CLIP|multimodal\\s+large|MLLMs?|prompt\\s+(?:tuning|learning|adaptation)|test[-\\s]time\\s+prompt|test[-\\s]time\\s+cache|cache[-\\s]based\\s+test[-\\s]time)\\b"
+      },
+      {
+        "id": "Online Stream",
+        "label_en": "Online Stream",
+        "label_zh": "在线流式适应",
+        "regex": "\\b(?:online\\s+test[-\\s]time|continual\\s+test[-\\s]time|lifelong\\s+test[-\\s]time|online\\s+(?:adaptation|model\\s+adaptation|updating|model\\s+merging)|test\\s+streams?|streaming\\s+data|continual\\s+adaptation|non[-\\s]stationary|changing\\s+environments?|evolving\\s+domains?)\\b"
+      },
+      {
+        "id": "Single-Sample",
+        "label_en": "Single-Sample",
+        "label_zh": "单样本适应",
+        "regex": "\\b(?:single[-\\s]sample|single\\s+test\\s+(?:sample|image|instance|example)|single[-\\s]instance|batch[-\\s]size[-\\s]1|(?:instance|image|sample|query)[-\\s]specific|(?:instance|sample)[-\\s]wise|per[-\\s]sample|each\\s+test\\s+(?:sample|instance))\\b"
+      },
+      {
+        "id": "Stability & Anti-Forgetting",
+        "label_en": "Stability & Anti-Forgetting",
+        "label_zh": "稳定性与抗遗忘",
+        "regex": "\\b(?:forgetting|anti[-\\s]forgetting|sharpness[-\\s]aware|flat\\s+minima|(?:model|representation|prediction)\\s+collapse|sample\\s+selection|active\\s+test[-\\s]time|reliable\\s+samples?|confidence\\s+(?:selection|filtering|threshold)|(?:feature|logit|confidence)\\s+calibration|unreliable\\s+gradients?|adversarial|poisoning)\\b"
+      },
+      {
+        "id": "Mixed-Domain TTA",
+        "label_en": "Mixed-Domain TTA",
+        "label_zh": "混合域适应",
+        "regex": "\\b(?:mixed[-\\s]domains?|mixture\\s+of\\s+domains|heterogeneous\\s+domains?|wild\\s+world|open[-\\s]world|multi[-\\s]domain\\s+test)\\b"
+      },
+      {
+        "id": "Self-Supervised & Pseudo-Label",
+        "label_en": "Self-Supervised & Pseudo-Label",
+        "label_zh": "自监督与伪标签",
+        "regex": "\\b(?:pseudo[-\\s]labels?|pseudo[-\\s]labeling|self[-\\s]training|mean\\s+teacher|teacher[-\\s]student|prototypes?|prototypical|contrastive\\s+learning|self[-\\s]consistency|self[-\\s]supervised|masked\\s+autoencoders?|auxiliary\\s+tasks?)\\b"
+      },
+      {
+        "id": "Normalization & Training-Free",
+        "label_en": "Normalization & Training-Free",
+        "label_zh": "归一化与免训练",
+        "regex": "\\b(?:batch\\s+normalization|batchnorm|normalization\\s+statistics|layer\\s+normalization|feature\\s+(?:alignment|rectification)|backpropagation[-\\s]free|gradient[-\\s]free|training[-\\s]free|parameter[-\\s]free|model\\s+merging)\\b"
+      },
+      {
+        "id": "Fast-Weight & LLM TTT",
+        "label_en": "Fast-Weight & LLM TTT",
+        "label_zh": "快权重与大模型 TTT",
+        "regex": "\\b(?:large\\s+language\\s+models?|LLMs?|language\\s+models?|fast[-\\s]weights?|fast\\s+memories|TTT\\s+layers?|TTT[-\\s](?:Linear|MLP)|linearizing|long[-\\s]context|recurrent\\s+state|attentive\\s+test[-\\s]time|test[-\\s]time\\s+compute|reasoning|agents?|world[-\\s](?:action\\s+)?models?|reinforcement\\s+learning)\\b"
+      }
+    ],
+    "fallback_topic": {
+      "id": "Domain & Task Shift",
+      "label_en": "Domain & Task Shift",
+      "label_zh": "域迁移与任务适应"
+    }
+  },
+  "lark": {
+    "notify_on_empty": false,
+    "max_papers_in_card": 12
+  }
+}

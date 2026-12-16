@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily TTA &amp; TTT Papers · arXiv Feed</title>
+  <meta name="description" content="Automated daily arXiv tracker for Test-Time Adaptation (TTA) and Test-Time Training (TTT), supporting daily, monthly, yearly, and full-archive overviews, topic filtering, Lark push, and one-click BibTeX.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+
+  <script>
+    try {
+      var params0 = new URLSearchParams(window.location.search);
+      var urlTheme = params0.get("theme");
+      var savedTheme = (urlTheme === "dark" || urlTheme === "light") ? urlTheme : (localStorage.getItem("theme") || localStorage.getItem("ray-theme-mode"));
+      document.documentElement.setAttribute("data-theme", savedTheme === "dark" ? "dark" : "light");
+      var urlLang = params0.get("lang");
+      var initLang = (urlLang === "en" || urlLang === "zh") ? urlLang : localStorage.getItem("ray-site-lang");
+      if (initLang === "en" || initLang === "zh") {
+        document.documentElement.setAttribute("data-lang", initLang);
+        document.documentElement.setAttribute("lang", initLang === "zh" ? "zh-CN" : "en");
+        if (urlLang === "en" || urlLang === "zh") {
+          localStorage.setItem("ray-site-lang", urlLang);
+        }
+      }
+    } catch (e) {}
+  </script>
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <link rel="preconnect" href="https://testingcf.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/sora@5/400.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/sora@5/500.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/sora@5/600.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/sora@5/700.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/noto-sans-sc@5/chinese-simplified-400.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/noto-sans-sc@5/chinese-simplified-500.css" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://testingcf.jsdelivr.net/npm/@fontsource/noto-sans-sc@5/chinese-simplified-700.css" media="print" onload="this.media='all'">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand-mark" id="brand-home">
+        <span class="brand-glyph" aria-hidden="true">R\</span>
+        <span id="brand-title">Daily Paper</span>
+      </a>
+
+      <nav class="header-controls" aria-label="Navigation, language, and theme">
+        <a href="https://0917ray.github.io/Awesome-Test-Time-Adaptation/" class="plain-toggle header-home-secondary" id="awesome-tta-link">Awesome TTA</a>
+        <a href="/posts/" class="plain-toggle" id="all-posts-link">← All Posts</a>
+        <a href="/" class="plain-toggle header-home-secondary" id="home-link">Homepage</a>
+
+        <div class="text-switch" role="radiogroup" aria-label="Language">
+          <button type="button" class="plain-toggle is-active" data-lang-btn="en">EN</button>
+          <span class="slash-sep" aria-hidden="true">/</span>
+          <button type="button" class="plain-toggle" data-lang-btn="zh">中文</button>
+        </div>
+
+        <button type="button" class="plain-toggle" id="dark-mode-btn">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root" class="page-shell">
+    <header class="masthead-intro">
+      <div class="masthead-title-row">
+        <h1 class="thread-title" id="hero-title">Daily TTA &amp; TTT Papers</h1>
+        <a
+          href="https://github.com/0917Ray/Daily-Paper"
+          target="_blank"
+          rel="noopener"
+          class="repo-star-link"
+          id="repo-star-link"
+        >
+          <svg class="repo-star-icon" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+          </svg>
+          <span id="repo-star-label">GitHub Stars</span>
+          <span class="slash-sep" id="repo-star-sep" aria-hidden="true" hidden>·</span>
+          <strong class="repo-star-num" id="repo-star-count" hidden></strong>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="thread-lead" id="hero-lead">
+        Automated daily arXiv tracker for Test-Time Adaptation (TTA) and Test-Time Training (TTT), supporting daily, monthly, yearly, and full-archive overviews, topic filtering, Lark push, and one-click BibTeX.
+      </p>
+    </header>
+
+    <section class="filter-panel" id="paper-filter-panel" aria-label="Filter papers">
+      <div class="filter-axis-row">
+        <span class="axis-label" id="scope-axis-label">View</span>
+        <div class="axis-options" id="scope-filters" role="tablist"></div>
+      </div>
+
+      <div class="filter-axis-row">
+        <span class="axis-label" id="track-axis-label">Track</span>
+        <div class="axis-options" id="track-filters" role="tablist" aria-multiselectable="true"></div>
+      </div>
+
+      <div class="filter-axis-row">
+        <span class="axis-label" id="topic-axis-label">Topic</span>
+        <div class="axis-options" id="topic-filters" role="tablist" aria-multiselectable="true"></div>
+      </div>
+
+      <div class="filter-toolbar">
+        <div class="search-line">
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="5.75" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M13 13L17.2 17.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search title, topic, author, arXiv ID, comment, or abstract..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="toolbar-right">
+          <div class="text-switch" role="group" aria-label="Sort papers">
+            <span class="axis-muted-label" id="sort-label">Sort</span>
+            <button type="button" class="plain-toggle is-active" data-sort-btn="newest" id="btn-sort-newest">Newest</button>
+            <span class="slash-sep" aria-hidden="true">/</span>
+            <button type="button" class="plain-toggle" data-sort-btn="relevance" id="btn-sort-relevance">Title focus</button>
+            <span class="slash-sep" aria-hidden="true">/</span>
+            <button type="button" class="plain-toggle" data-sort-btn="oldest" id="btn-sort-oldest">Oldest</button>
+          </div>
+          <button type="button" class="reset-filter-link" id="reset-filters-btn" hidden>Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar" id="results-bar">
+      <div class="results-bar-left">
+        <span id="results-count"></span>
+        <span class="slash-sep" id="sync-sep" aria-hidden="true" hidden>·</span>
+        <span class="sync-hint" id="last-synced"></span>
+      </div>
+      <div class="results-bar-right">
+        <span class="sync-hint" id="active-summary" hidden></span>
+        <div class="text-switch" role="group" aria-label="Display layout">
+          <span class="axis-muted-label" id="layout-label">Layout</span>
+          <button type="button" class="plain-toggle is-active" data-layout-btn="cards" id="btn-layout-cards">Detailed</button>
+          <span class="slash-sep" aria-hidden="true">/</span>
+          <button type="button" class="plain-toggle" data-layout-btn="table" id="btn-layout-table">Quick table</button>
+        </div>
+        <button type="button" class="plain-toggle" id="toggle-all-summaries-btn">Expand abstracts</button>
+      </div>
+    </div>
+
+    <div class="article-grid" id="article-grid">
+      <aside class="article-spine" id="article-spine" aria-label="Archive navigation">
+        <div class="article-spine-sticky">
+          <span class="spine-toc-heading" id="spine-toc-heading">Archive</span>
+          <nav class="spine-archive-tree" id="spine-archive-tree"></nav>
+        </div>
+      </aside>
+
+      <div class="article-prose" id="article-prose"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <span id="footer-note">Daily TTA &amp; TTT Papers</span>
+        <span class="slash-sep" aria-hidden="true">·</span>
+        <a href="https://0917ray.github.io/Awesome-Test-Time-Adaptation/" id="footer-awesome-link">Awesome TTA Papers</a>
+        <span class="slash-sep" aria-hidden="true">·</span>
+        <a href="/" id="footer-home-link">FANG Changrui · Homepage</a>
+        <span class="slash-sep" aria-hidden="true">·</span>
+        <a href="/posts/" id="footer-posts-link">All Posts →</a>
+      </p>
+      <p><a href="https://github.com/0917Ray/Daily-Paper" target="_blank" rel="noopener">github.com/0917Ray/Daily-Paper</a></p>
+    </div>
+  </footer>
+
+  <script src="./papers-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
