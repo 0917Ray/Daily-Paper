@@ -1,11 +1,190 @@
 {
   "meta": {
-    "last_synced_utc": "2026-12-16T04:00:28Z",
-    "total_papers": 111,
-    "latest_published_date": "2026-12-15",
-    "last_run_new_count": 0
+    "last_synced_utc": "2026-12-17T07:25:25Z",
+    "total_papers": 115,
+    "latest_published_date": "2026-12-16",
+    "last_run_new_count": 4
   },
   "papers": [
+    {
+      "id": "2612.25962",
+      "version": "v1",
+      "title": "TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement",
+      "authors": [
+        "Meng Lou",
+        "Xilin Chen",
+        "Yizhou Yu"
+      ],
+      "affiliations": [],
+      "published": "2026-12-16",
+      "published_ts": "2026-12-16T06:03:46Z",
+      "updated": "2026-12-16",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "tracks": [
+        "ttt"
+      ],
+      "topics": [
+        "VLM & Prompt",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time training"
+      ],
+      "relevance_score": 3,
+      "comment": "",
+      "journal_ref": "",
+      "teaser": "Although existing Reinforcement Learning (RL) methods for Continual Learning (CL) and Test-Time Training (TTT) exhibit promising performance, the former consumes labels at every step, while the latter mainly focuses...",
+      "abstract": "This paper introduces Continual Self-Improvement (CSI), where a large model keeps improving at test time on a stream of unlabeled tasks and is evaluated on every task once the latest task arrives. Although existing Reinforcement Learning (RL) methods for Continual Learning (CL) and Test-Time Training (TTT) exhibit promising performance, the former consumes labels at every step, while the latter mainly focuses on single-task post-training. Therefore, the core problem lies in how to self-generate accurate supervision on unlabeled continual data streams. In this work, we propose TOSS, a Test-Time On-Policy Self-Distillation method. The core idea is that we filter the confident rollouts into a panel of opinions, which is assigned as privileged information through a leave-one-out mechanism, while implementing two teachers that hold different knowledge. The frozen teacher is the pre-trained base model, while a tracking teacher keeps changing along the task stream. The student is trained towards the frozen distribution plus a bounded version of the difference between the two teachers. Therefore, the supervision comes from both the general knowledge from pre-training and the task-specific knowledge from post-training. We conduct extensive experiments on four representative Multi-modal Large Language Models (MLLMs) across nine datasets, with the unlabeled tasks built from seven challenging multi-modal datasets. For instance, TOSS significantly improves the average accuracy over the base model by 4.01% on Qwen3-VL-8B and 17.66% on Qwen2.5-VL-3B. After continual learning, TOSS also achieves leading performance on two out-of-distribution datasets. These results demonstrate that our method achieves self-improvement on unlabeled continual streams. Code will be released at https://github.com/LMMMEng/TOSS.",
+      "arxiv_url": "https://arxiv.org/abs/2612.25962",
+      "pdf_url": "https://arxiv.org/pdf/2612.25962",
+      "code_url": "https://github.com/LMMMEng/TOSS",
+      "project_url": "",
+      "bibtex": "@misc{lou2026toss,\n  title={TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement},\n  author={Meng Lou and Xilin Chen and Yizhou Yu},\n  year={2026},\n  eprint={2612.25962},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.25962}\n}",
+      "first_seen_utc": "2026-12-17T07:25:25Z",
+      "abstract_zh": "本文介绍了持续自我改进（CSI），其中大型模型在测试时对一系列未标记的任务不断改进，并在最新任务到达后对每个任务进行评估。尽管现有的持续学习（CL）和测试时训练（TTT）的强化学习（RL）方法表现出良好的性能，但前者在每一步都会消耗标签，而后者主要侧重于单任务后训练。因此，核心问题在于如何对无标签的连续数据流自生成准确的监督。在这项工作中，我们提出了 TOSS，一种测试时间按策略自蒸馏方法。核心思想是，我们将置信的推出过滤到一组意见中，通过留一机制将其分配为特权信息，同时实现两名拥有不同知识的教师。冻结教师是预先训练的基础模型，而跟踪教师沿着任务流不断变化。学生接受冻结分布加上两位老师之间差异的有界版本的训练。因此，监督既来自于训练前的一般知识，也来自于训练后的特定任务知识。我们对跨九个数据集的四个代表性多模态大型语言模型（MLLM）进行了广泛的实验，并从七个具有挑战性的多模态数据集构建了未标记的任务。例如，与基础模型相比，TOSS 在 Qwen3-VL-8B 上的平均准确度显着提高了 4.01%，在 Qwen2.5-VL-3B 上显着提高了 17.66%。经过不断学习，TOSS还在两个分布外数据集上取得了领先的性能。这些结果表明我们的方法在未标记的连续流上实现了自我改进。代码将在 https://github.com/LMMMEng/TOSS 发布。",
+      "teaser_zh": "尽管现有的持续学习（CL）和测试时训练（TTT）的强化学习（RL）方法表现出良好的性能，但前者在每一步都会消耗标签，而后者主要关注......"
+    },
+    {
+      "id": "2612.24945",
+      "version": "v1",
+      "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+      "authors": [
+        "Dwarikanath Mahapatra",
+        "Abhijit Das",
+        "Sudipta Roy",
+        "Zongyuan Ge",
+        "Jiancheng Yang",
+        "Xiaoxiao Li",
+        "Imran Razzak",
+        "Behzad Bozorgtabar"
+      ],
+      "affiliations": [],
+      "published": "2026-12-15",
+      "published_ts": "2026-12-15T17:31:46Z",
+      "updated": "2026-12-15",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Domain & Task Shift"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 13,
+      "comment": "38 pages, 16 figures",
+      "journal_ref": "",
+      "teaser": "Test-time adaptation (TTA) must cope with conditions that disappear and return.",
+      "abstract": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require input-dependent routing. We propose ENGRAM, a plug-in associative memory that recalls earlier adaptations without changing the host objective. For each test batch, a visual style descriptor retrieves a linear combination of shared parameter-adjustment directions learned online. After adaptation, an error-correcting write updates memory while a compensating residual retains adjustments not yet reproduced by the read, preserving the adapted parameters exactly. We bound parameter error when conditions return and show how descriptor similarity and memory capacity affect recall. Experiments span image corruptions (ImageNet-C, CIFAR-10/100-C), style shifts (DomainNet-126, PACS), and semantic segmentation (Cityscapes to ACDC) under recurring and evolving shifts. In recurring corruption tests, ENGRAM improves over matched expert-based baselines in 26 of 30 comparisons and attains the lowest final error in all six settings, including 27.2% on CIFAR-100-C. With LoRA adaptation, it improves ACDC segmentation by 2.7 mIoU points over the matched expert baseline at comparable computation and peak GPU memory, while sustaining recall over 100 recurrences and transferring to unseen corruptions without further adaptation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.24945",
+      "pdf_url": "https://arxiv.org/pdf/2612.24945",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{mahapatra2026engram,\n  title={ENGRAM: Associative Recall for Prolonged Test-Time Adaptation},\n  author={Dwarikanath Mahapatra and Abhijit Das and Sudipta Roy and Zongyuan Ge and Jiancheng Yang and Xiaoxiao Li and Imran Razzak and Behzad Bozorgtabar},\n  year={2026},\n  eprint={2612.24945},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.24945}\n}",
+      "first_seen_utc": "2026-12-17T07:25:25Z",
+      "abstract_zh": "测试时自适应（TTA）必须应对消失和返回的情况。更新单个模型可能会覆盖有用的适应，而专家的测试时混合会存储单独的参数状态并需要依赖于输入的路由。我们提出了 ENGRAM，这是一种插件关联存储器，可以在不改变主机目标的情况下回忆早期的适应情况。对于每个测试批次，视觉风格描述符检索在线学习的共享参数调整方向的线性组合。适应后，纠错写入会更新内存，而补偿残差会保留读取尚未再现的调整，从而准确地保留适应的参数。当条件返回时，我们限制参数错误，并显示描述符相似性和记忆容量如何影响召回。实验涵盖图像损坏（ImageNet-C、CIFAR-10/100-C）、风格转变（DomainNet-126、PACS）和语义分割（Cityscapes 到 ACDC），并不断变化。在重复的损坏测试中，ENGRAM 在 30 次比较中的 26 次中改进了匹配的基于专家的基线，并在所有六种设置中实现了最低的最终错误，包括 CIFAR-100-C 上的 27.2%。通过 LoRA 适应，在可比较的计算和峰值 GPU 内存下，它比匹配的专家基线提高了 2.7 mIoU 点的 ACDC 分割，同时维持超过 100 次重复的召回，并在无需进一步适应的情况下转移到看不见的损坏。",
+      "teaser_zh": "测试时自适应（TTA）必须应对消失和返回的情况。"
+    },
+    {
+      "id": "2612.24711",
+      "version": "v1",
+      "title": "Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation",
+      "authors": [
+        "Michele Antonazzi",
+        "Alejandra C. Hernandez",
+        "Waqas Ali",
+        "José Araujo",
+        "Yixi Cai",
+        "Olov Andersson",
+        "Patric Jensfelt"
+      ],
+      "affiliations": [],
+      "published": "2026-12-15",
+      "published_ts": "2026-12-15T15:43:30Z",
+      "updated": "2026-12-15",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Online Stream",
+        "Normalization & Training-Free"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation",
+        "fully / continual / online test-time"
+      ],
+      "relevance_score": 4,
+      "comment": "",
+      "journal_ref": "",
+      "teaser": "Standard continual test-time adaptation methods require costly online fine-tuning and risk overfitting to the current domain.",
+      "abstract": "Open-Vocabulary Semantic Segmentation (OVSS) is a key perception capability for autonomous mobile robots, yet its accuracy degrades under domain shift, especially indoors, where a robot moves frequently between heterogeneous rooms and scenes. Standard continual test-time adaptation methods require costly online fine-tuning and risk overfitting to the current domain. In contrast, model merging methods adapt once before deployment or select experts independently per frame, neglecting the temporal correlation in the robot's data stream. To bridge the gap between them, we propose NEMO (Navigating Experts, Merging Online), a training-free framework for continual test-time adaptation of OVSS models. From a library of domain-specific LoRA experts, NEMO retrieves the most relevant adapters at each frame via multi-descriptor indexing and introduces a continual merging strategy to fuse adapters over time. On ScanNet and ScanNet++, and with two OVSS architectures, NEMO consistently outperforms state-of-the-art model merging baselines. We further validate it on a scene graph generated with data from a real robot-mounted RGB-D camera, demonstrating its effectiveness for real-world deployments of autonomous robots.",
+      "arxiv_url": "https://arxiv.org/abs/2612.24711",
+      "pdf_url": "https://arxiv.org/pdf/2612.24711",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{antonazzi2026navigating,\n  title={Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation},\n  author={Michele Antonazzi and Alejandra C. Hernandez and Waqas Ali and José Araujo and Yixi Cai and Olov Andersson and Patric Jensfelt},\n  year={2026},\n  eprint={2612.24711},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.24711}\n}",
+      "first_seen_utc": "2026-12-17T07:25:25Z",
+      "abstract_zh": "开放词汇语义分割（OVSS）是自主移动机器人的关键感知能力，但其准确性在域转移下会降低，特别是在室内，机器人在异构房间和场景之间频繁移动。标准的连续测试时自适应方法需要昂贵的在线微调，并且存在过度拟合当前领域的风险。相比之下，模型合并方法在部署之前适应一次或每帧独立选择专家，忽略机器人数据流中的时间相关性。为了弥合它们之间的差距，我们提出了 NEMO（导航专家，在线合并），这是一个无需培训的框架，用于 OVSS 模型的持续测试时自适应。 NEMO 从特定领域的 LoRA 专家库中通过多描述符索引检索每个帧中最相关的适配器，并引入持续合并策略来随着时间的推移融合适配器。在 ScanNet 和 ScanNet++ 以及两种 OVSS 架构上，NEMO 始终优于最先进的模型合并基线。我们在使用来自真实机器人安装的 RGB-D 相机的数据生成的场景图上进一步验证了它，证明了其在现实世界部署自主机器人的有效性。",
+      "teaser_zh": "标准的连续测试时自适应方法需要昂贵的在线微调，并且存在过度拟合当前领域的风险。"
+    },
+    {
+      "id": "2612.24498",
+      "version": "v1",
+      "title": "Modular Counting in Fast-Weight Memories with Frozen Gradients",
+      "authors": [
+        "Yunhe Li",
+        "Haoyu Zhang",
+        "Tao Jiang",
+        "Linqi Song"
+      ],
+      "affiliations": [],
+      "published": "2026-12-15",
+      "published_ts": "2026-12-15T13:52:16Z",
+      "updated": "2026-12-15",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "tracks": [
+        "ttt"
+      ],
+      "topics": [
+        "Self-Supervised & Pseudo-Label",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time training"
+      ],
+      "relevance_score": 3,
+      "comment": "37 pages, 9 figures, 14 tables. The first three authors contributed equally",
+      "journal_ref": "",
+      "teaser": "Mini-batch test-time training evaluates every gradient in a block at the same incoming weights.",
+      "abstract": "Mini-batch test-time training evaluates every gradient in a block at the same incoming weights. We ask how closely a memory can track one prototype per residue modulo $m$ and how many states it needs for exact prediction. We assume unit retention and a fixed write coefficient per symbol for counting. For fixed incoming weights, the next states for successive increment counts form an arithmetic progression, even with a nonlinear predictor. For two-token blocks and $m\\geq 3$, we prove that the minimum worst-case tracking error is $\\frac{1}{2}\\sin(π/m)$ times the minimum prototype separation. We achieve this minimum with a two-dimensional memory whose prototypes form a regular polygon. At any fixed relative tolerance in $(0,1/2)$, the largest feasible block size grows as $\\sqrt{m}$. With smooth convex losses and positive step sizes, exact counting requires at least $C+m$ reachable states for block size $C\\geq 2$ and modulus $m\\geq 2$. Our counter uses one scalar weight that takes exactly $C+m$ values. General smooth losses save one state only for parity with odd $C$. In a six-token test for linear memories, we relate the separation of intermediate states to the error in returning to the initial weights. Freezing gradients breaks a learned three-cycle even when we match the write coefficients. At modulus 13, both our two-dimensional construction and memories trained with random Fourier features counted correctly on test sequences of up to 4096 tokens. Only the construction met the one-step error target of one eighth of the minimum separation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.24498",
+      "pdf_url": "https://arxiv.org/pdf/2612.24498",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{li2026modular,\n  title={Modular Counting in Fast-Weight Memories with Frozen Gradients},\n  author={Yunhe Li and Haoyu Zhang and Tao Jiang and Linqi Song},\n  year={2026},\n  eprint={2612.24498},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.24498}\n}",
+      "first_seen_utc": "2026-12-17T07:25:25Z",
+      "abstract_zh": "小批量测试时训练以相同的输入权重评估块中的每个梯度。我们询问存储器可以多紧密地跟踪每个残差模 $m$ 的一个原型，以及精确预测需要多少个状态。我们假设单位保留和每个符号的固定写入系数用于计数。对于固定的输入权重，连续增量计数的下一个状态形成算术级数，即使使用非线性预测器也是如此。对于两个令牌块和 $m\\geq 3$，我们证明最小最坏情况跟踪误差是 $\\frac{1}{2}\\sin(π/m)$ 乘以最小原型间隔。我们通过二维存储器来实现这个最小值，其原型形成正多边形。在 $(0,1/2)$ 中的任何固定相对容差下，最大可行块大小将增长为 $\\sqrt{m}$。在平滑凸损失和正步长的情况下，精确计数需要块大小 $C\\geq 2$ 和模数 $m\\geq 2$ 至少达到 $C+m$ 个可达状态。我们的计数器使用一个标量权重，该权重恰好采用 $C+m$ 值。一般平滑损失只保留一个州与奇数加元平价。在线性存储器的六标记测试中，我们将中间状态的分离与返回初始权重的误差联系起来。即使我们匹配写入系数，冻结梯度也会破坏学习的三周期。在模数为 13 时，我们的二维构造和使用随机傅立叶特征训练的记忆在最多 4096 个 token的测试序列上都能正确计数。只有该构造达到了最小间隔八分之一的一步误差目标。",
+      "teaser_zh": "小批量测试时训练以相同的输入权重评估块中的每个梯度。"
+    },
     {
       "id": "2612.23861",
       "version": "v1",
@@ -2183,7 +2362,7 @@
     },
     {
       "id": "2611.35347",
-      "version": "v1",
+      "version": "v2",
       "title": "Dynamic Duos for Reliable Test-Time Adaptation: Two Models are Better than One",
       "authors": [
         "Alexandre St-Aubin",
@@ -2192,7 +2371,7 @@
       "affiliations": [],
       "published": "2026-11-26",
       "published_ts": "2026-11-26T00:05:42Z",
-      "updated": "2026-11-26",
+      "updated": "2026-12-15",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
