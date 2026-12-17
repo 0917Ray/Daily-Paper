@@ -1,8 +1,8 @@
 {
   "site": {
-    "title_en": "Daily TTA & TTT Papers",
-    "title_zh": "每日 TTA & TTT 论文速递",
-    "brand_en": "Daily Paper",
+    "title_en": "Daily Papers",
+    "title_zh": "每日论文速递",
+    "brand_en": "Daily Papers",
     "brand_zh": "每日论文",
     "repo": "0917Ray/Daily-Paper",
     "site_url": "https://0917ray.github.io/Daily-Paper/",

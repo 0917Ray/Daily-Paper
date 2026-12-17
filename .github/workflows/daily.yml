@@ -61,7 +61,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain data/papers.json papers-data.js)" ]; then
             git add data/papers.json papers-data.js
-            git commit -m "chore(papers): daily arXiv TTA & TTT sync [skip ci]"
+            git commit -m "chore(papers): daily arXiv papers sync [skip ci]"
             git push
           fi
 

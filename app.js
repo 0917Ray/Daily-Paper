@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Daily TTA & TTT Papers · Multi-Scope (Day / Month / Year / All) Explorer
+   Daily Papers · Multi-Scope (Day / Month / Year / All) Explorer
    Unified Design Language with Awesome-Test-Time-Adaptation
    ========================================================================== */
 
@@ -500,12 +500,12 @@
     const dict = t();
     htmlEl.setAttribute("lang", state.lang === "zh" ? "zh-CN" : "en");
     htmlEl.setAttribute("data-lang", state.lang);
-    document.title = dict.pageTitle || "Daily TTA & TTT Papers";
-    brandTitleEl.textContent = dict.brandTitle || "Daily Paper";
+    document.title = dict.pageTitle || "Daily Papers · arXiv Feed";
+    brandTitleEl.textContent = dict.brandTitle || "Daily Papers";
     if (awesomeLinkEl) awesomeLinkEl.textContent = dict.awesomeLink || "Awesome TTA";
     allPostsLinkEl.textContent = dict.allPostsLink || "← All Posts";
     homeLinkEl.textContent = dict.homeLink || "Homepage";
-    heroTitleEl.textContent = dict.heroTitle || "Daily TTA & TTT Papers";
+    heroTitleEl.textContent = dict.heroTitle || "Daily Papers";
     heroLeadEl.textContent = dict.heroLead || "";
     if (repoStarLabelEl) repoStarLabelEl.textContent = dict.starLabel || "GitHub Stars";
     if (repoStarLinkEl) repoStarLinkEl.title = dict.starTitle || "";
@@ -524,7 +524,7 @@
     resetBtn.textContent = dict.resetBtn || "Reset";
     spineTocHeadingEl.textContent = dict.tocHeading || "Archive";
 
-    footerNoteEl.textContent = dict.footerNote || "Daily TTA & TTT Papers";
+    footerNoteEl.textContent = dict.footerNote || "Daily Papers";
     if (footerAwesomeLinkEl) footerAwesomeLinkEl.textContent = dict.footerAwesomeLink || "Awesome TTA Papers";
     footerHomeLinkEl.textContent = dict.footerHomeLink || "FANG Changrui · Homepage";
     footerPostsLinkEl.textContent = dict.footerPostsLink || "All Posts →";
@@ -624,7 +624,7 @@
       }
     );
 
-    /* 1. Track (TTA / TTT) */
+    /* 1. Research Track */
     const trackItems = [
       { id: "all", label: dict.allOption || "All", count: total },
       ...trackTaxonomy.map((tr) => ({
@@ -648,7 +648,7 @@
       }
     );
 
-    /* 2. TTA / TTT Research Topic */
+    /* 2. Research Topic */
     const presentTopics = new Set();
     papers.forEach(function (p) {
       p.topics.forEach(function (tp) {

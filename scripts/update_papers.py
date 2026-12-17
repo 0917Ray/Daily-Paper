@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Fetch daily arXiv papers on Test-Time Adaptation (TTA) & Test-Time Training (TTT),
-classify their TTA/TTT research topics, update data/papers.json and papers-data.js,
+"""Fetch daily arXiv papers across configured research tracks (currently TTA & TTT),
+classify research topics, update data/papers.json and papers-data.js,
 and optionally push an interactive card notification to Lark / Feishu.
 
 Zero third-party dependencies (Python 3 standard library only).
@@ -34,7 +34,7 @@ PAPERS_JS_PATH = ROOT_DIR / "papers-data.js"
 ARXIV_API_ENDPOINT = "https://export.arxiv.org/api/query"
 ATOM_NS = "{http://www.w3.org/2005/Atom}"
 ARXIV_NS = "{http://arxiv.org/schemas/atom}"
-USER_AGENT = "Daily-Paper-TTA-TTT/1.0 (+https://github.com/0917Ray/Daily-Paper)"
+USER_AGENT = "Daily-Papers/1.0 (+https://github.com/0917Ray/Daily-Paper)"
 
 STOPWORDS = {
     "a",
@@ -220,8 +220,8 @@ def translate_en_to_zh_llm(teaser: str, abstract: str) -> tuple[str, str] | None
     base_url = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
     model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip()
     prompt = (
-        "请将以下机器学习（Test-Time Adaptation / Test-Time Training）论文的核心句与摘要"
-        "准确、流畅地翻译为中文学术表达（保留方法缩写如 TTA、TTT、CLIP、VLM、ViT）。\n"
+        "请将以下机器学习与人工智能论文的核心句与摘要"
+        "准确、流畅地翻译为中文学术表达（保留专业方法与模型缩写，如 TTA、TTT、LLM、VLM、CLIP、ViT 等）。\n"
         "请严格以 JSON 格式返回：{\"teaser_zh\": \"...\", \"abstract_zh\": \"...\"}\n\n"
         f"核心句：{teaser}\n\n摘要：{abstract}"
     )
@@ -530,12 +530,61 @@ def parse_and_filter_entries(
     return matched_by_id
 
 
-def build_site_i18n(site_cfg: dict[str, Any]) -> dict[str, Any]:
+def format_en_series(items: list[str]) -> str:
+    if not items:
+        return ""
+    if len(items) == 1:
+        return items[0]
+    if len(items) == 2:
+        return f"{items[0]} and {items[1]}"
+    return ", ".join(items[:-1]) + f", and {items[-1]}"
+
+
+def build_site_i18n(
+    site_cfg: dict[str, Any],
+    arxiv_cfg: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     repo = site_cfg.get("repo", "0917Ray/Daily-Paper")
+    title_en = site_cfg.get("title_en", "Daily Papers")
+    title_zh = site_cfg.get("title_zh", "每日论文速递")
+    tracks = (arxiv_cfg or {}).get("tracks", [])
+
+    en_track_names: list[str] = []
+    zh_track_names: list[str] = []
+    for tr in tracks:
+        label_en = tr.get("label_en", tr["id"])
+        short = tr.get("short_label", "")
+        if short and f"({short})" not in label_en and short != label_en:
+            en_track_names.append(f"{label_en} ({short})")
+        else:
+            en_track_names.append(label_en)
+        zh_track_names.append(tr.get("label_zh", label_en))
+
+    en_scope_clause = (
+        f" — currently covering {format_en_series(en_track_names)} —"
+        if en_track_names
+        else ""
+    )
+    zh_scope_clause = (
+        f"（当前覆盖{'、'.join(zh_track_names)}）"
+        if zh_track_names
+        else ""
+    )
+
+    default_lead_en = (
+        f"Automated daily arXiv paper feed across tracked research directions{en_scope_clause} "
+        "supporting daily, monthly, yearly, and full-archive views, topic filtering, "
+        "Lark push, and one-click BibTeX."
+    )
+    default_lead_zh = (
+        f"每日自动追踪 arXiv 重点研究方向最新预印本{zh_scope_clause}，支持单日查看及按月、"
+        "按年、全部归档纵览，提供研究主题筛选、Lark 消息卡片推送与一键 BibTeX 引用。"
+    )
+
     return {
         "en": {
-            "pageTitle": "Daily TTA & TTT Papers · arXiv Feed",
-            "brandTitle": site_cfg.get("brand_en", "Daily Paper"),
+            "pageTitle": f"{title_en} · arXiv Feed",
+            "brandTitle": site_cfg.get("brand_en", "Daily Papers"),
             "awesomeLink": "Awesome TTA",
             "allPostsLink": "← All Posts",
             "homeLink": "Homepage",
@@ -544,14 +593,10 @@ def build_site_i18n(site_cfg: dict[str, Any]) -> dict[str, Any]:
             "footerPostsLink": "All Posts →",
             "darkOffLabel": "Dark",
             "darkOnLabel": "Light",
-            "heroTitle": site_cfg.get("title_en", "Daily TTA & TTT Papers"),
+            "heroTitle": title_en,
             "starLabel": "GitHub Stars",
             "starTitle": f"View and star {repo} on GitHub",
-            "heroLead": (
-                "Automated daily arXiv tracker for Test-Time Adaptation (TTA) and "
-                "Test-Time Training (TTT), supporting daily, monthly, yearly, and full-archive "
-                "overviews, topic filtering, Lark push, and one-click BibTeX."
-            ),
+            "heroLead": site_cfg.get("lead_en") or default_lead_en,
             "scopeAxis": "View",
             "scopeDay": "Daily",
             "scopeMonth": "Monthly",
@@ -599,10 +644,10 @@ def build_site_i18n(site_cfg: dict[str, Any]) -> dict[str, Any]:
             "copyBib": "Copy BibTeX",
             "copiedBib": "Copied BibTeX",
             "emptyState": "No papers match the active track, topic, and keyword filters.",
-            "footerNote": "Daily TTA & TTT Papers",
+            "footerNote": title_en,
         },
         "zh": {
-            "pageTitle": "每日 TTA & TTT 论文速递 · Daily arXiv",
+            "pageTitle": f"{title_zh} · {title_en}",
             "brandTitle": site_cfg.get("brand_zh", "每日论文"),
             "awesomeLink": "Awesome TTA",
             "allPostsLink": "← 全部文章",
@@ -612,14 +657,10 @@ def build_site_i18n(site_cfg: dict[str, Any]) -> dict[str, Any]:
             "footerPostsLink": "返回全部文章 →",
             "darkOffLabel": "夜读",
             "darkOnLabel": "日间",
-            "heroTitle": site_cfg.get("title_zh", "每日 TTA & TTT 论文速递"),
+            "heroTitle": title_zh,
             "starLabel": "GitHub Stars",
             "starTitle": f"前往 GitHub 查看或 Star {repo}",
-            "heroLead": (
-                "每日自动追踪 arXiv 上测试时自适应（Test-Time Adaptation, TTA）与"
-                "测试时训练（Test-Time Training, TTT）方向的最新预印本，支持单日查看及按月、"
-                "按年、全部归档纵览，提供研究主题筛选与 Lark 消息卡片推送。"
-            ),
+            "heroLead": site_cfg.get("lead_zh") or default_lead_zh,
             "scopeAxis": "浏览维度",
             "scopeDay": "单日查看",
             "scopeMonth": "按月纵览",
@@ -667,7 +708,7 @@ def build_site_i18n(site_cfg: dict[str, Any]) -> dict[str, Any]:
             "copyBib": "复制 BibTeX",
             "copiedBib": "已复制 BibTeX",
             "emptyState": "没有同时满足当前研究方向、研究主题与关键词筛选条件的论文。",
-            "footerNote": "每日 TTA & TTT 论文速递",
+            "footerNote": title_zh,
         },
     }
 
@@ -710,7 +751,7 @@ def write_papers_js(
         for tr in arxiv_cfg.get("tracks", [])
     ]
     topics_taxonomy = build_topic_taxonomy(arxiv_cfg)
-    i18n_obj = build_site_i18n(site_cfg)
+    i18n_obj = build_site_i18n(site_cfg, arxiv_cfg)
 
     content = (
         "// Auto-generated by scripts/update_papers.py - edit config.json or data/papers.json.\n\n"
@@ -811,11 +852,18 @@ def build_lark_card_payload(
         for tp in build_topic_taxonomy(arxiv_cfg)
     }
 
+    title_en = site_cfg.get("title_en", "Daily Papers")
+    configured_tracks = arxiv_cfg.get("tracks", [])
+    track_shorts = [
+        tr.get("short_label", tr["id"].upper()) for tr in configured_tracks
+    ]
+
     total = len(papers_to_push)
     prefix = "[Test] " if is_test else ""
     if total == 0:
+        tracks_joined = " / ".join(track_shorts) if track_shorts else "configured tracks"
         header_title = (
-            f"{prefix}Daily arXiv · TTA & TTT | {date_label} (No new papers / 今日无新增)"
+            f"{prefix}{title_en} · arXiv | {date_label} (No new papers / 今日无新增)"
         )
         elements: list[dict[str, Any]] = [
             {
@@ -823,18 +871,32 @@ def build_lark_card_payload(
                 "text": {
                     "tag": "lark_md",
                     "content": (
-                        "今日 arXiv 暂无新的 Test-Time Adaptation (TTA) 或 Test-Time Training (TTT) 论文更新。\n"
-                        "No new TTA or TTT preprints announced on arXiv today."
+                        f"今日 arXiv 暂无所追踪方向（{tracks_joined}）的新论文更新。\n"
+                        f"No new preprints announced on arXiv today across tracked directions ({tracks_joined})."
                     ),
                 },
             }
         ]
     else:
-        tta_cnt = sum(1 for p in papers_to_push if "tta" in p.get("tracks", []))
-        ttt_cnt = sum(1 for p in papers_to_push if "ttt" in p.get("tracks", []))
+        track_count_parts: list[str] = []
+        seen_track_ids: set[str] = set()
+        for tr in configured_tracks:
+            tid = tr["id"]
+            seen_track_ids.add(tid)
+            short = track_short_map.get(tid, tid.upper())
+            cnt = sum(1 for p in papers_to_push if tid in p.get("tracks", []))
+            track_count_parts.append(f"**{short}** ({cnt})")
+        for p in papers_to_push:
+            for tid in p.get("tracks", []):
+                if tid not in seen_track_ids:
+                    seen_track_ids.add(tid)
+                    cnt = sum(1 for item in papers_to_push if tid in item.get("tracks", []))
+                    track_count_parts.append(f"**{tid.upper()}** ({cnt})")
+        tracks_summary = " · ".join(track_count_parts) if track_count_parts else "—"
+
         en_word = "paper" if total == 1 else "papers"
         header_title = (
-            f"{prefix}Daily arXiv · TTA & TTT | {date_label} ({total} new {en_word} / {total} 篇新论文)"
+            f"{prefix}{title_en} · arXiv | {date_label} ({total} new {en_word} / {total} 篇新论文)"
         )
         elements = [
             {
@@ -842,7 +904,7 @@ def build_lark_card_payload(
                 "text": {
                     "tag": "lark_md",
                     "content": (
-                        f"方向 / Tracks：**TTA** ({tta_cnt}) · **TTT** ({ttt_cnt})  |  "
+                        f"方向 / Tracks：{tracks_summary}  |  "
                         f"今日新增 / Total：**{total}** preprints"
                     ),
                 },
@@ -932,7 +994,7 @@ def build_lark_card_payload(
                     "tag": "button",
                     "text": {
                         "tag": "plain_text",
-                        "content": "打开每日论文网站 · Daily Paper ↗",
+                        "content": f"打开每日论文网站 · {title_en} ↗",
                     },
                     "type": "primary",
                     "url": site_url,
@@ -1008,7 +1070,7 @@ def sort_papers(papers: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Fetch daily arXiv TTA & TTT papers, rebuild site data, and push to Lark."
+        description="Fetch daily arXiv papers across configured tracks, rebuild site data, and push to Lark."
     )
     parser.add_argument(
         "--config",
@@ -1112,7 +1174,7 @@ def main() -> int:
             xml_payloads.append(fetch_arxiv_feed(q["search_query"], max_results=max_results))
 
         fetched_map = parse_and_filter_entries(xml_payloads, arxiv_cfg, now_utc_iso)
-        print(f"[info] Verified {len(fetched_map)} matching TTA / TTT papers from arXiv response.")
+        print(f"[info] Verified {len(fetched_map)} matching papers across configured tracks from arXiv response.")
 
         is_bootstrap = args.init or not archive_existed
         if args.days is not None:
