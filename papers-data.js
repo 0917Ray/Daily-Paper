@@ -261,7 +261,7 @@ window.TOPIC_TAXONOMY = [
 ];
 
 window.DAILY_META = {
-  "last_synced_utc": "2026-12-19T06:31:50Z",
+  "last_synced_utc": "2026-12-20T06:40:02Z",
   "total_papers": 119,
   "latest_published_date": "2026-12-17",
   "last_run_new_count": 0
