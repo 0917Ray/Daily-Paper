@@ -261,13 +261,313 @@ window.TOPIC_TAXONOMY = [
 ];
 
 window.DAILY_META = {
-  "last_synced_utc": "2026-12-20T06:40:02Z",
-  "total_papers": 119,
-  "latest_published_date": "2026-12-17",
-  "last_run_new_count": 0
+  "last_synced_utc": "2026-12-21T07:24:56Z",
+  "total_papers": 127,
+  "latest_published_date": "2026-12-18",
+  "last_run_new_count": 8
 };
 
 window.PAPERS_DATA = [
+  {
+    "id": "2612.31042",
+    "version": "v1",
+    "title": "Robust neural inference for gravitational waves through test-time adaptation",
+    "authors": [
+      "Maximilian Dax",
+      "Stephen R. Green",
+      "Annalena Kofler",
+      "Nihar Gupte",
+      "Lorenzo Pompili",
+      "Alexandre Göttel",
+      "Michael Pürrer",
+      "Aldo Gamboa",
+      "Jonathan Gair",
+      "Jakob H. Macke",
+      "Alessandra Buonanno",
+      "Bernhard Schölkopf",
+      "Simon Buchholz"
+    ],
+    "affiliations": [],
+    "published": "2026-12-18",
+    "published_ts": "2026-12-18T16:01:16Z",
+    "updated": "2026-12-18",
+    "primary_category": "gr-qc",
+    "categories": [
+      "gr-qc",
+      "astro-ph.IM",
+      "cs.LG"
+    ],
+    "tracks": [
+      "tta",
+      "ttt"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation",
+      "test-time training"
+    ],
+    "relevance_score": 16,
+    "comment": "9+9 pages, 4+9 figures, 2 tables",
+    "journal_ref": "",
+    "teaser": "Second, test-time training optimizes the network to match its own likelihood-weighted predictions, which resolves the remaining failure cases and adapts to settings not seen in pretraining.",
+    "abstract": "We improve the efficiency, robustness, and scope of neural gravitational-wave inference. Building on networks pretrained on simulations, we develop two techniques that refine their predictions at test time, using the likelihood for the specific observation of interest. First, we introduce unchaining, a neural framework for likelihood marginalization, which here averages out network errors on all parameters that do not enter the waveform model. This raises typical importance sampling efficiencies more than tenfold, to above 50%, enabling complete analyses with fewer than $10^4$ waveform evaluations. Second, test-time training optimizes the network to match its own likelihood-weighted predictions, which resolves the remaining failure cases and adapts to settings not seen in pretraining. The resulting DINGO-Unchained approach then extends to analyses that have previously been infeasible for neural inference. We analyze a neutron star-black hole merger within minutes, recover a tight posterior for a simulated event with a signal-to-noise ratio of 1000, and jointly infer eccentricity, spin precession and noise glitches. Our results show that combining simulation-based pretraining with likelihood-based adaptation outperforms either paradigm alone.",
+    "arxiv_url": "https://arxiv.org/abs/2612.31042",
+    "pdf_url": "https://arxiv.org/pdf/2612.31042",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{dax2026robust,\n  title={Robust neural inference for gravitational waves through test-time adaptation},\n  author={Maximilian Dax and Stephen R. Green and Annalena Kofler and Nihar Gupte and Lorenzo Pompili and Alexandre Göttel and Michael Pürrer and Aldo Gamboa and Jonathan Gair and Jakob H. Macke and Alessandra Buonanno and Bernhard Schölkopf and Simon Buchholz},\n  year={2026},\n  eprint={2612.31042},\n  archivePrefix={arXiv},\n  primaryClass={gr-qc},\n  url={https://arxiv.org/abs/2612.31042}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
+  {
+    "id": "2612.30624",
+    "version": "v1",
+    "title": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+    "authors": [
+      "Shengzhe Gan",
+      "Zijian Wu",
+      "Xinglei Yu",
+      "Mazeyu Ji",
+      "Haowen Gong",
+      "Qiming Qiu",
+      "Kaiyan Xiao",
+      "Zhongyuan Bao",
+      "Fangneng Zhan"
+    ],
+    "affiliations": [],
+    "published": "2026-12-18",
+    "published_ts": "2026-12-18T12:30:36Z",
+    "updated": "2026-12-18",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO"
+    ],
+    "tracks": [
+      "ttt"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time training"
+    ],
+    "relevance_score": 13,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command.",
+    "abstract": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot's own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations. The policy conditions perception and action on a low-dimensional representation of the embodiment. We meta-train the update rule across tasks. For each training robot, we update its embodiment representation by predicting recorded commands from observed transitions. The adapted policy's action-prediction error on separate data from the same robot supervises the update rule. At deployment, we optimize the new robot's representation with all network weights frozen, then hold it fixed during task execution. We evaluate on CrossTTT-Bench, a new benchmark covering 60 pairings of ten arms and six grippers across 11 simulated manipulation tasks. Four updates take 1.14 seconds for eight instances on 8 RTX 5090 GPUs. With an unseen arm and a familiar gripper, closed-loop success rises from 47.73% to 62.12%. Project page: https://crossttt.github.io/",
+    "arxiv_url": "https://arxiv.org/abs/2612.30624",
+    "pdf_url": "https://arxiv.org/pdf/2612.30624",
+    "code_url": "",
+    "project_url": "https://crossttt.github.io/",
+    "bibtex": "@misc{gan2026crossttt,\n  title={CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training},\n  author={Shengzhe Gan and Zijian Wu and Xinglei Yu and Mazeyu Ji and Haowen Gong and Qiming Qiu and Kaiyan Xiao and Zhongyuan Bao and Fangneng Zhan},\n  year={2026},\n  eprint={2612.30624},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.30624}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
+  {
+    "id": "2612.30389",
+    "version": "v1",
+    "title": "Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation",
+    "authors": [
+      "Choo Sin Wai",
+      "Dake Zhong",
+      "Jingye Zhang",
+      "Zirong Ding",
+      "Kangjie Chen",
+      "Dongbin Zhang",
+      "Zhifang Liu",
+      "Boyang Wang",
+      "Haoqian Wang"
+    ],
+    "affiliations": [],
+    "published": "2026-12-18",
+    "published_ts": "2026-12-18T09:35:42Z",
+    "updated": "2026-12-18",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "VLM & Prompt",
+      "Stability & Anti-Forgetting",
+      "Fast-Weight & LLM TTT"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 13,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "Continual fine-tuning of foundation models must preserve both newly learned tasks and pretrained capabilities.",
+    "abstract": "Continual fine-tuning of foundation models must preserve both newly learned tasks and pretrained capabilities. We introduce Profile, Adapt, Lock (PAL), an in-place fine-tuning method that requires neither replay nor changes to the inference graph. In one forward pass over U-PROBE, PAL profiles row activity in the upper gated feed-forward layers across ten text and multimodal capabilities. An $L_p$ envelope highlights rows that specialize in a single skill. PAL adapts rows that respond strongly to the new task and weakly to prior skills. Once a row is committed, PAL locks its weights and releases its optimizer state. The row remains active in the forward pass. On continual sequences spanning mathematics, logic puzzles and video reasoning, two-stage PAL beats all four supervised baselines in final average accuracy on three of four checkpoints, including both vision-language models, and yields the least off-domain forgetting after logic training alone. On these three models, only PAL exceeds the frozen model while preserving code generation and instruction following, via two-stage commit on Gemma-3-12B and Qwen3-8B and idle-based locking on Qwen3.5-4B and Qwen3-8B. In closed-loop online self-distillation across five reasoning models, PAL uniquely sustains the chain-of-thought consensus needed to generate reliable training targets.",
+    "arxiv_url": "https://arxiv.org/abs/2612.30389",
+    "pdf_url": "https://arxiv.org/pdf/2612.30389",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{wai2026profile,\n  title={Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation},\n  author={Choo Sin Wai and Dake Zhong and Jingye Zhang and Zirong Ding and Kangjie Chen and Dongbin Zhang and Zhifang Liu and Boyang Wang and Haoqian Wang},\n  year={2026},\n  eprint={2612.30389},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.30389}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
+  {
+    "id": "2612.30232",
+    "version": "v1",
+    "title": "TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation",
+    "authors": [
+      "Jiayi Yuan",
+      "De Wen Soh",
+      "Na Zhao"
+    ],
+    "affiliations": [],
+    "published": "2026-12-18",
+    "published_ts": "2026-12-18T07:40:51Z",
+    "updated": "2026-12-18",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "ttt"
+    ],
+    "topics": [
+      "Self-Supervised & Pseudo-Label"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time training"
+    ],
+    "relevance_score": 13,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "In this work, we revisit divide-then-fuse panoramic depth estimation through the lens of test-time training and propose TTT-360, a zero-shot framework that adapts pretrained depth models to each test panorama.",
+    "abstract": "Panoramic depth estimation is essential for 360° spatial perception, but its progress is constrained by the scarcity of large-scale panoramic depth annotations. A promising alternative is to exploit the strong geometric priors of perspective depth foundation models by projecting a panorama into perspective views, estimating their depths, and fusing them back into the panoramic domain. However, panorama-derived views deviate from the perspective training distribution in field of view, camera configuration, and spherical sampling, often causing cross-view misalignment after fusion. In this work, we revisit divide-then-fuse panoramic depth estimation through the lens of test-time training and propose TTT-360, a zero-shot framework that adapts pretrained depth models to each test panorama. Our key insight is that overlapping regions between perspective views are more than fusion boundaries; they expose cross-view discrepancies that can be transformed into self-supervised test-time geometric cues through consistency enforcement. To make this supervision reliable, we introduce gradient consensus-guided reliability routing, which identifies reliable views from their prediction-space gradient agreement and uses them as stop-gradient anchors for asymmetric cross-view supervision. For efficient adaptation, TTT-360 updates only lightweight norm-preserving directional adapters in attention layers, refining geometry-sensitive context aggregation while retaining pretrained depth priors. Extensive experiments on indoor and outdoor benchmarks show that TTT-360 consistently improves diverse depth backbones and produces more accurate, geometrically consistent panoramic depth.",
+    "arxiv_url": "https://arxiv.org/abs/2612.30232",
+    "pdf_url": "https://arxiv.org/pdf/2612.30232",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{yuan2026ttt,\n  title={TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation},\n  author={Jiayi Yuan and De Wen Soh and Na Zhao},\n  year={2026},\n  eprint={2612.30232},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.30232}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
+  {
+    "id": "2612.30225",
+    "version": "v1",
+    "title": "Self-Induced Rectifying for Test-Time Visual Adaptation",
+    "authors": [
+      "Chaoyang Wang",
+      "Shuohuan Wang",
+      "Zhenyu Zhang",
+      "Yunhai Tong"
+    ],
+    "affiliations": [],
+    "published": "2026-12-18",
+    "published_ts": "2026-12-18T07:36:48Z",
+    "updated": "2026-12-18",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 13,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "We use this conditioning mechanism for test-time adaptation.",
+    "abstract": "Visual in-context learning enables models to infer vision tasks from input--output support examples and apply them to query images. We use this conditioning mechanism for test-time adaptation. By feeding predictions back as visual context and alternating between support and query images, we form a prediction chain that exposes diverse model biases on the original images and task. The diversity comes from the model's own predictions, whereas handcrafted perturbations can introduce additional biases specific to the chosen transformation. We use ground-truth support outputs to supervise adaptation across the generated contexts, allowing the model to learn from multiple forms of its own prediction bias before making the final query prediction. Extensive experiments on diverse benchmarks demonstrate consistent performance gains across tasks and backbones.",
+    "arxiv_url": "https://arxiv.org/abs/2612.30225",
+    "pdf_url": "https://arxiv.org/pdf/2612.30225",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{wang2026self,\n  title={Self-Induced Rectifying for Test-Time Visual Adaptation},\n  author={Chaoyang Wang and Shuohuan Wang and Zhenyu Zhang and Yunhai Tong},\n  year={2026},\n  eprint={2612.30225},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.30225}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
+  {
+    "id": "2612.30358",
+    "version": "v1",
+    "title": "Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection",
+    "authors": [
+      "Yihao Wen",
+      "Jun Zeng"
+    ],
+    "affiliations": [],
+    "published": "2026-12-18",
+    "published_ts": "2026-12-18T09:17:31Z",
+    "updated": "2026-12-18",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 3,
+    "comment": "17 pages, 6 figures, 6 tables",
+    "journal_ref": "",
+    "teaser": "At inference, retraining-free CIELAB quantile alignment outperforms feature-level test-time adaptation baselines, preserving in-domain accuracy within tolerance and recovering up to 0.25 average precision on...",
+    "abstract": "Color calibration and contrast enhancement are widely applied to wireless capsule endoscopy images to improve visual readability, yet their true impact on deep neural lesion detectors remains unclear because rendering changes are routinely confounded with train-test domain mismatch. We disentangle these factors through a controlled, multi-seed benchmark on the SEE-AI dataset across convolutional and Transformer detectors, systematically evaluating photometric renderings, local Laplacian enhancement, and augmentation strategies. Under matched training and testing, the tested photometric renderings have negligible impact on detection accuracy, remaining within random-seed variance; in contrast, cross-rendering mismatch triggers a 57-67% collapse in average precision. Frozen foundation-model probes clarify this dissociation: endoscopy-pretrained EndoViT remains nearly invariant across renderings, varying by only 0.005 in area under the receiver operating characteristic curve, whereas general-domain DINOv2 stays discriminative but less stable, consistent with detector-level distribution shift rather than lost patch-level lesion cues. At inference, retraining-free CIELAB quantile alignment outperforms feature-level test-time adaptation baselines, preserving in-domain accuracy within tolerance and recovering up to 0.25 average precision on invertible shifts, while failing on local nonlinear contrast enhancement. At training time, dynamic per-epoch calibration-manifold augmentation outperforms standard hue-saturation-value jitter by over 0.10 in cross-rendering average precision at 0.97 retention and avoids its bleeding-detection degradation. Finally, constrained local detail enhancement faces a tight trade-off against lesion color deviation, and matched-sensitivity evaluation shows that fixed confidence thresholds invert cross-architecture false-positive rankings by 4-6x.",
+    "arxiv_url": "https://arxiv.org/abs/2612.30358",
+    "pdf_url": "https://arxiv.org/pdf/2612.30358",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{wen2026disentangling,\n  title={Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection},\n  author={Yihao Wen and Jun Zeng},\n  year={2026},\n  eprint={2612.30358},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.30358}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
+  {
+    "id": "2612.29462",
+    "version": "v1",
+    "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+    "authors": [
+      "Haoran Xu"
+    ],
+    "affiliations": [],
+    "published": "2026-12-17",
+    "published_ts": "2026-12-17T12:49:40Z",
+    "updated": "2026-12-17",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG"
+    ],
+    "tracks": [
+      "ttt"
+    ],
+    "topics": [
+      "Fast-Weight & LLM TTT"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time training",
+      "TTT layer / architecture"
+    ],
+    "relevance_score": 14,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "Test-Time Training (TTT) fits fast parameters to token targets.",
+    "abstract": "Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With keys, step sizes, and query held fixed, the state is additive at every step size when the fast model's output is linear in its parameters. Otherwise an earlier update can move the parameters to where the later write differs: the leading effect contracts the later output's parameter Hessian with the earlier write and the gradient of the queried output, so a nonzero Hessian permits an interaction without guaranteeing one. A nonlinear readout mixes targets even when every update is computed independently; mixed-target coefficients of the fast state exclude this readout mixing at every step size, and the forward-minus-reversed difference of the two-write mixed-target output coefficient cancels the readout term at leading order. An interaction among $r$ targets cannot appear before order $η^r$, although its leading coefficient may vanish; we give that coefficient for every ordering of $r$ near-identity writes. A two-factor fast model is solved exactly: interactions generically reach its function at every order, and their strength and visibility follow closed-form laws. Even-order coefficients depend on the initial factors only through the initial predictor; odd-order coefficients depend on them only through the initial tangent kernel, which the initial predictor does not determine. In the official pretrained 125M and 350M TTT-MLP checkpoints, controlled layer-level probes find mixed-target fast-state coefficients with small-step slopes close to the earliest orders the theory permits, absent under independent updates, and order sensitivity that reaches the layer output. Fast-state reset and transplant show that a fine-tuned checkpoint's two-step behavior depends on the state written during reading.",
+    "arxiv_url": "https://arxiv.org/abs/2612.29462",
+    "pdf_url": "https://arxiv.org/pdf/2612.29462",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{xu2026when,\n  title={When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training},\n  author={Haoran Xu},\n  year={2026},\n  eprint={2612.29462},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.29462}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
+  },
   {
     "id": "2612.28781",
     "version": "v1",
@@ -309,6 +609,51 @@ window.PAPERS_DATA = [
     "first_seen_utc": "2026-12-18T06:48:15Z",
     "abstract_zh": "在视听测试时自适应中，模型可以为由损坏的模态驱动的预测分配高置信度。最小化熵会加剧该错误，而丢弃每个不确定的预测会浪费有关批次中类分布的信息。我们提出了模糊粒度路由（FGR），这是一种无源方法，它使用弱增强视图和强增强视图之间的一致性来决定每个未标记示例如何促进适应。可靠的例子指导证据对齐，中等可靠的例子接受温和的熵锐化，不确定的例子鼓励批次之间的多样性。逆风险控制器在线平衡这些目标，而信任层恢复源参数并在可靠示例仍然稀缺时暂停进一步更新。 FGR 仅调整第一个融合块的查询、键和值投影（约占主干网的 1.1%），并保持推理图不变。在 Kinetics50-C 和 VGGSound-C 上，FGR 在每个基准测试的所有 15 个视频损坏中均优于 READ。当两种模式在 Kinetics50-C 上同时退化时，FGR 将视频噪声和记录的环境声音的 12 种组合的平均准确度从 11.8% 提高到 20.3%。",
     "teaser_zh": "在视听测试时自适应中，模型可以为由损坏的模态驱动的预测分配高置信度。"
+  },
+  {
+    "id": "2612.29596",
+    "version": "v1",
+    "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
+    "authors": [
+      "Ziqiang Wang",
+      "Li Gu",
+      "Zhixiang Chi",
+      "Zhi Liu",
+      "Konstantinos N Plataniotis",
+      "Yang Wang"
+    ],
+    "affiliations": [],
+    "published": "2026-12-17",
+    "published_ts": "2026-12-17T19:52:31Z",
+    "updated": "2026-12-17",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Energy & Generative",
+      "Online Stream"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time adaptation",
+      "fully / continual / online test-time"
+    ],
+    "relevance_score": 4,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world.",
+    "abstract": "Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA methods underperform on the proposed problem due to two major pitfalls: 1) these methods exhibit instability when adapting to long-term recurring domains due to error accumulation from unsupervised parameter updates; 2) updating the model's parameters is expensive and impractical for resource-constrained devices. To address these challenges, we propose a diffusion-based prompt generation method (DiffPrompt). Specifically, instead of continually optimizing the foundation model, we generate domain-specific prompts to adapt its frozen knowledge towards that domain. We use a conditional diffusion model to learn a prompt-space distribution for various domains. During testing, the diffusion model generates prompts for the current domain conditioned on the incoming batch of data, facilitating the continual adaptation of the foundation model. Our experiments demonstrate that DiffPrompt enables stable and efficient deployment in practical scenarios involving sequential and recurring domains.",
+    "arxiv_url": "https://arxiv.org/abs/2612.29596",
+    "pdf_url": "https://arxiv.org/pdf/2612.29596",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{wang2026generative,\n  title={Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation},\n  author={Ziqiang Wang and Li Gu and Zhixiang Chi and Zhi Liu and Konstantinos N Plataniotis and Yang Wang},\n  year={2026},\n  eprint={2612.29596},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.29596}\n}",
+    "first_seen_utc": "2026-12-21T07:24:56Z"
   },
   {
     "id": "2612.28754",
