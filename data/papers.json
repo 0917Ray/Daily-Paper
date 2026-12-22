@@ -1,11 +1,142 @@
 {
   "meta": {
-    "last_synced_utc": "2026-12-21T07:24:56Z",
-    "total_papers": 127,
-    "latest_published_date": "2026-12-18",
-    "last_run_new_count": 8
+    "last_synced_utc": "2026-12-22T07:38:49Z",
+    "total_papers": 130,
+    "latest_published_date": "2026-12-20",
+    "last_run_new_count": 3
   },
   "papers": [
+    {
+      "id": "2612.33449",
+      "version": "v1",
+      "title": "Remember Before You Sharpen: Memory-Routed Test-Time Prompt Tuning for Calibrated VLMs",
+      "authors": [
+        "Hariseetharam Gunduboina",
+        "Biplab Banerjee"
+      ],
+      "affiliations": [],
+      "published": "2026-12-20",
+      "published_ts": "2026-12-20T16:25:01Z",
+      "updated": "2026-12-20",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "VLM & Prompt",
+        "Single-Sample",
+        "Stability & Anti-Forgetting",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time prompt tuning"
+      ],
+      "relevance_score": 13,
+      "comment": "Accepted at BMVC 2026. Code: https://github.com/HariseetharamG/CR-TPT",
+      "journal_ref": "",
+      "teaser": "Test-Time Prompt Tuning (TPT) adapts Vision-Language Models (VLMs) at inference without any labelled target data, yet its standard entropy-based objective treats every test sample identically: it sharpens predictions...",
+      "abstract": "Test-Time Prompt Tuning (TPT) adapts Vision-Language Models (VLMs) at inference without any labelled target data, yet its standard entropy-based objective treats every test sample identically: it sharpens predictions indiscriminately, producing overconfident errors on ambiguous or out-of-distribution inputs and degrading confidence calibration. We present CR-TPT (Continuously Routed Test-Time Prompt Tuning), a calibration-aware framework that replaces this one-size-fits-all strategy with two complementary objectives whose relative contribution is continuously regulated by a per-sample routing signal derived from an online memory. A Euclidean Knowledge Base (EKB) accumulates high-confidence past predictions and constructs entropy-weighted, topology-smoothed supervision targets through nearest-neighbour retrieval. The normalised entropy of the retrieved target then drives a continuous routing gate $φ\\in [0,1]$: when memory retrieval is confident (low retrieval entropy), $φ$ routes the update toward Objective A, a knowledge-anchored sharpening loss; when retrieval is uncertain (high retrieval entropy), $φ$ routes toward Objective B, a confidence-capped distillation loss that prevents overconfident collapse. A final confidence-weighted inference gate combines the adapted and frozen zero-shot outputs, bounding adaptation damage on genuinely ambiguous inputs. Evaluated across 31 benchmarks (ten standard datasets, four ImageNet variants, eleven biomedical datasets, and seven remote-sensing datasets), CR-TPT achieves state-of-the-art calibration while maintaining competitive accuracy, confirming that memory-grounded, continuously routed adaptation yields both accurate and trustworthy predictions. Code: https://github.com/HariseetharamG/CR-TPT",
+      "arxiv_url": "https://arxiv.org/abs/2612.33449",
+      "pdf_url": "https://arxiv.org/pdf/2612.33449",
+      "code_url": "https://github.com/HariseetharamG/CR-TPT",
+      "project_url": "",
+      "bibtex": "@misc{gunduboina2026remember,\n  title={Remember Before You Sharpen: Memory-Routed Test-Time Prompt Tuning for Calibrated VLMs},\n  author={Hariseetharam Gunduboina and Biplab Banerjee},\n  year={2026},\n  eprint={2612.33449},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.33449}\n}",
+      "first_seen_utc": "2026-12-22T07:38:49Z",
+      "abstract_zh": "测试时提示调整 (TPT) 在推理时采用视觉语言模型 (VLM)，无需任何标记的目标数据，但其标准的基于熵的目标对每个测试样本都一视同仁：它不加区别地锐化预测，对不明确或分布外的输入产生过度自信的错误，并降低置信度校准。我们提出了 CR-TPT（连续路由测试时提示调整），这是一种校准感知框架，它用两个互补的目标取代了这种一刀切的策略，这两个目标的相对贡献由来自在线存储器的每个样本路由信号持续调节。欧几里得知识库（EKB）积累过去的高置信度预测，并通过最近邻检索构建熵加权、拓扑平滑的监督目标。然后，检索到的目标的归一化熵驱动连续路由门 $φ\\in [0,1]$：当记忆检索有信心（低检索熵）时，$φ$ 将更新路由到目标 A，即知识锚定的锐化损失；当检索不确定（高检索熵）时，$φ$ 会走向目标 B，这是一种有信心上限的蒸馏损失，可以防止过度自信的崩溃。最终的置信加权推理门结合了适应和冻结的零样本输出，限制了对真正模糊输入的适应损害。 CR-TPT 通过 31 个基准（10 个标准数据集、4 个 ImageNet 变体、11 个生物医学数据集和 7 个遥感数据集）进行评估，在保持有竞争力的准确性的同时实现了最先进的校准，确认基于内存、连续路由的适应可以产生准确且值得信赖的预测。代码：https://github.com/HariseetharamG/CR-TPT",
+      "teaser_zh": "测试时提示调整 (TPT) 在推理时采用视觉语言模型 (VLM)，无需任何标记的目标数据，但其标准的基于熵的目标以相同的方式对待每个测试样本：它使预测更加清晰......"
+    },
+    {
+      "id": "2612.33411",
+      "version": "v1",
+      "title": "Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models",
+      "authors": [
+        "Maoqi Liu",
+        "Quan Fang",
+        "Yuhao Wu",
+        "Tianle Hao",
+        "Yile Li"
+      ],
+      "affiliations": [],
+      "published": "2026-12-20",
+      "published_ts": "2026-12-20T15:51:43Z",
+      "updated": "2026-12-20",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "VLM & Prompt",
+        "Self-Supervised & Pseudo-Label",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 13,
+      "comment": "Accepted to AAAI 2027",
+      "journal_ref": "",
+      "teaser": "Existing VLM test-time adaptation methods commonly use confidence both to select views and to supervise adaptation through their aggregate prediction.",
+      "abstract": "Test-time transformations can expose discriminative content, but they may also remove the target object or emphasize spurious regions. Existing VLM test-time adaptation methods commonly use confidence both to select views and to supervise adaptation through their aggregate prediction. Confidence can rank observations for evidence construction, but it does not specify how their potentially conflicting class support should guide adaptation; aggregation further removes this observation-level structure. We therefore introduce Selective Evidence-Guided Low-Rank Optimal Transport (SELOT), which constructs evidence before using it to adapt the classifier. SELOT first selects views by predictive entropy and fixes reference-view-anchored candidate support, then uses a view-to-candidate transport plan to steer normalized text prototypes through a shared low-dimensional spectral code. Both pretrained encoders remain frozen. Under a matched five-dataset control, structured transport improves over marginal-entropy steering by 1.30 accuracy points, with lower calibration error and fewer harmful changes to initially correct predictions. SELOT is evaluated on ImageNet distribution shifts and ten fine-grained datasets; on ImageNet-A with ViT-B/16, it reduces peak memory by 88.4% and latency by 29.1% relative to TPT. Code will be released at https://github.com/Estrellajer/SELOT.",
+      "arxiv_url": "https://arxiv.org/abs/2612.33411",
+      "pdf_url": "https://arxiv.org/pdf/2612.33411",
+      "code_url": "https://github.com/Estrellajer/SELOT",
+      "project_url": "",
+      "bibtex": "@misc{liu2026evidence,\n  title={Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models},\n  author={Maoqi Liu and Quan Fang and Yuhao Wu and Tianle Hao and Yile Li},\n  year={2026},\n  eprint={2612.33411},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.33411}\n}",
+      "first_seen_utc": "2026-12-22T07:38:49Z",
+      "abstract_zh": "测试时转换可能会暴露有区别的内容，但它们也可能会删除目标对象或强调虚假区域。现有的 VLM 测试时自适应方法通常使用置信度来选择视图并通过其聚合预测来监督适应。置信度可以对证据构建的观察结果进行排序，但它没有具体说明它们潜在冲突的类别支持应如何指导适应；聚合进一步消除了这种观察级结构。因此，我们引入了选择性证据引导的低秩最优传输（SELOT），它在使用证据来调整分类器之前构建证据。 SELOT 首先通过预测熵选择视图，并修复参考视图锚定的候选支持，然后使用视图到候选的传输计划通过共享的低维频谱代码来引导标准化文本原型。两个预训练编码器均保持冻结状态。在匹配的五个数据集控制下，结构化传输比边际熵控制提高了 1.30 个精度点，校准误差更低，对最初正确预测的有害变化也更少。 SELOT 在 ImageNet 分布变化和十个细粒度数据集上进行评估；在使用 ViT-B/16 的 ImageNet-A 上，相对于 TPT，它减少了 88.4% 的峰值内存和 29.1% 的延迟。代码将在 https://github.com/Estrellajer/SELOT 发布。",
+      "teaser_zh": "现有的 VLM 测试时自适应方法通常使用置信度来选择视图并通过其聚合预测来监督适应。"
+    },
+    {
+      "id": "2612.32927",
+      "version": "v1",
+      "title": "Exposure-Gated Logit Standardization for Non-IID Test-Time Adaptation of Vision-Language Models",
+      "authors": [
+        "Quanrui Feng"
+      ],
+      "affiliations": [],
+      "published": "2026-12-20",
+      "published_ts": "2026-12-20T06:15:24Z",
+      "updated": "2026-12-20",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "VLM & Prompt",
+        "Online Stream",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 13,
+      "comment": "8 pages, 3 figures, 10 tables",
+      "journal_ref": "",
+      "teaser": "Online logit standardization (LAST) stabilizes test-time adaptation (TTA) by normalizing each class's logits with an exponential moving average (EMA).",
+      "abstract": "Online logit standardization (LAST) stabilizes test-time adaptation (TTA) by normalizing each class's logits with an exponential moving average (EMA). It works well on supervised classifiers whose logits sit near zero. On vision-language models such as CLIP, however, it breaks down when test streams are non-i.i.d. We trace this failure to two causes. First, CLIP's cosine-similarity logits are large and positive (about 21-29), so LAST's (0,1) initialization leaves a large offset at startup. Second, when one class arrives in a burst, the moving average follows that class upward and suppresses it. Yet the model's own softmax already shows how little background evidence such a batch holds. We propose Exposure-Gated Logit Standardization, which lets this evidence control the update. RA-LAST slows the update of a class when its background exposure is low and shrinks its statistics toward a global reference. PI-LAST also weights the batch moments by background exposure. We test both on four held-out datasets, two CLIP backbones, and five stream regimes. Across four ViT-B/16 benchmarks, PI-LAST improves accuracy over LAST by 7.79 percentage points under class bursts (alpha=0.05) and 16.14 points on long-tail streams. RA-LAST nearly matches the best i.i.d. accuracy. Both beat cumulative centering (NEO) after a mid-stream domain switch. Inside three gradient-based TTA methods, RA-LAST averages 51.40% and PI-LAST 50.74%, against 43.30% for LAST, 48.73% for a scale-matched LAST, and 47.20% for NEO. Both lead on 100-class CIFAR-100, while simple mean centering leads on 10-class EuroSAT.",
+      "arxiv_url": "https://arxiv.org/abs/2612.32927",
+      "pdf_url": "https://arxiv.org/pdf/2612.32927",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{feng2026exposure,\n  title={Exposure-Gated Logit Standardization for Non-IID Test-Time Adaptation of Vision-Language Models},\n  author={Quanrui Feng},\n  year={2026},\n  eprint={2612.32927},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.32927}\n}",
+      "first_seen_utc": "2026-12-22T07:38:49Z",
+      "abstract_zh": "在线 logit 标准化 (LAST) 通过使用指数移动平均值 (EMA) 标准化每个类别的 logit 来稳定测试时自适应 (TTA)。它适用于 logits 接近于零的监督分类器。然而，在 CLIP 等视觉语言模型上，当测试流是非独立同分布时，它就会崩溃。我们将这种失败归因于两个原因。首先，CLIP 的余弦相似度 logits 很大并且为正（大约 21-29），因此 LAST 的 (0,1) 初始化在启动时留下了很大的偏移量。其次，当一个类别突然到来时，移动平均线会跟随该类别向上并对其进行压制。然而，该模型自己的 softmax 已经显示出这样一批数据的背景证据是多么的少。我们提出曝光门控 Logit 标准化，让这些证据控制更新。当背景暴露较低时，RA-LAST 会减慢类的更新，并将其统计数据缩小到全局参考。 PI-LAST 还通过背景曝光对批次时刻进行加权。我们在四个保留数据集、两个 CLIP 主干和五个流机制上进行了测试。在四个 ViT-B/16 基准测试中，PI-LAST 在类突发（alpha = 0.05）下比 LAST 提高了 7.79 个百分点，在长尾流上提高了 16.14 个百分点。 RA-LAST 几乎匹配最佳 i.i.d.准确性。在中游领域切换后，两者都击败了累积居中（NEO）。在三种基于梯度的 TTA 方法中，RA-LAST 的平均值为 51.40%，PI-LAST 的平均值为 50.74%，而 LAST 的平均值为 43.30%，比例匹配的 LAST 的平均值为 48.73%，NEO 的平均值为 47.20%。两者均在 100 级 CIFAR-100 上领先，而简单均值中心在 10 级 EuroSAT 上领先。",
+      "teaser_zh": "在线 logit 标准化 (LAST) 通过使用指数移动平均值 (EMA) 标准化每个类别的 logit 来稳定测试时自适应 (TTA)。"
+    },
     {
       "id": "2612.31042",
       "version": "v1",
@@ -57,7 +188,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{dax2026robust,\n  title={Robust neural inference for gravitational waves through test-time adaptation},\n  author={Maximilian Dax and Stephen R. Green and Annalena Kofler and Nihar Gupte and Lorenzo Pompili and Alexandre Göttel and Michael Pürrer and Aldo Gamboa and Jonathan Gair and Jakob H. Macke and Alessandra Buonanno and Bernhard Schölkopf and Simon Buchholz},\n  year={2026},\n  eprint={2612.31042},\n  archivePrefix={arXiv},\n  primaryClass={gr-qc},\n  url={https://arxiv.org/abs/2612.31042}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "我们提高了神经引力波推理的效率、鲁棒性和范围。基于模拟预训练的网络，我们开发了两种技术，利用感兴趣的特定观察的可能性来改进测试时的预测。首先，我们引入 unchaining，这是一种用于似然边缘化的神经框架，它在这里平均掉未进入波形模型的所有参数的网络误差。这将典型重要性采样效率提高了十倍以上，达到 50% 以上，从而能够以低于 10^4$ 的波形评估进行完整的分析。其次，测试时训练优化网络以匹配其自身的似然加权预测，从而解决剩余的失败案例并适应预训练中未见的设置。由此产生的 DINGO-Unchained 方法可以扩展到以前对于神经推理来说不可行的分析。我们在几分钟内分析了中子星-黑洞合并，恢复信噪比为 1000 的模拟事件的紧后验，并联合推断偏心率、自旋进动和噪声毛刺。我们的结果表明，将基于模拟的预训练与基于可能性的适应相结合优于单独使用任何一种范式。",
+      "teaser_zh": "其次，测试时训练优化网络以匹配其自身的似然加权预测，从而解决剩余的失败案例并适应预训练中未见的设置。"
     },
     {
       "id": "2612.30624",
@@ -102,7 +235,9 @@
       "code_url": "",
       "project_url": "https://crossttt.github.io/",
       "bibtex": "@misc{gan2026crossttt,\n  title={CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training},\n  author={Shengzhe Gan and Zijian Wu and Xinglei Yu and Mazeyu Ji and Haowen Gong and Qiming Qiu and Kaiyan Xiao and Zhongyuan Bao and Fangneng Zhan},\n  year={2026},\n  eprint={2612.30624},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.30624}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "更换手臂或夹具可以改变策略的场景视图和命令产生的运动。然而，在机器人自身运动过程中记录的观察和命令揭示了其硬件的外观和运动方式，即使它们与任务无关。我们引入了 CrossTTT，它使用这些记录来调整预训练的机器人策略，而无需下游任务演示。策略将感知和行动限制在实施例的低维表示上。我们对跨任务的更新规则进行元训练。对于每个训练机器人，我们通过根据观察到的转换预测记录的命令来更新其实施例表示。适应策略对来自同一机器人的单独数据的动作预测误差监督更新规则。在部署时，我们优化新机器人的表示，并冻结所有网络权重，然后在任务执行期间保持其固定。我们在 CrossTTT-Bench 上进行评估，这是一个新基准，涵盖 11 个模拟操作任务中的 60 对 10 个手臂和 6 个夹具。对于 8 个 RTX 5090 GPU 上的 8 个实例，四次更新需要 1.14 秒。有了看不见的手臂和熟悉的抓手，闭环成功率从 47.73% 上升到 62.12%。项目页面：https://crossttt.github.io/",
+      "teaser_zh": "更换手臂或夹具可以改变策略的场景视图和命令产生的运动。"
     },
     {
       "id": "2612.30389",
@@ -149,7 +284,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{wai2026profile,\n  title={Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation},\n  author={Choo Sin Wai and Dake Zhong and Jingye Zhang and Zirong Ding and Kangjie Chen and Dongbin Zhang and Zhifang Liu and Boyang Wang and Haoqian Wang},\n  year={2026},\n  eprint={2612.30389},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.30389}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "基础模型的持续微调必须保留新学习的任务和预训练的能力。我们引入了 Profile、Adapt、Lock (PAL)，这是一种既不需要重播也不需要更改推理图的就地微调方法。在 U-PROBE 的一次前向传递中，PAL 分析了上门控前馈层中十个文本和多模式功能的行活动。 $L_p$ 信封突出显示专门从事单一技能的行。 PAL 调整对新任务反应强烈而对先前技能反应较弱的行。一旦提交了一行，PAL 就会锁定其权重并释放其优化器状态。该行在前传中保持活动状态。在涵盖数学、逻辑谜题和视频推理的连续序列上，两阶段 PAL 在四个检查点中的三个（包括视觉语言模型）的最终平均准确度上击败了所有四个监督基线，并且在仅进行逻辑训练后产生的离域遗忘最少。在这三个模型上，只有 PAL 超越了冻结模型，同时通过 Gemma-3-12B 和 Qwen3-8B 上的两阶段提交以及 Qwen3.5-4B 和 Qwen3-8B 上的基于空闲的锁定保留了代码生成和指令跟踪。在五种推理模型的闭环在线自我蒸馏中，PAL 独特地维持了生成可靠训练目标所需的思想链共识。",
+      "teaser_zh": "基础模型的持续微调必须保留新学习的任务和预训练的能力。"
     },
     {
       "id": "2612.30232",
@@ -188,7 +325,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{yuan2026ttt,\n  title={TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation},\n  author={Jiayi Yuan and De Wen Soh and Na Zhao},\n  year={2026},\n  eprint={2612.30232},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.30232}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "全景深度估计对于360°空间感知至关重要，但其进展受到大规模全景深度标注稀缺的限制。一种有前途的替代方案是通过将全景投影到透视视图中、估计其深度并将其融合回全景域来利用透视深度基础模型的强大几何先验。然而，全景导出的视图在视场、相机配置和球形采样方面偏离透视训练分布，通常会导致融合后的交叉视图未对准。在这项工作中，我们通过测试时训练的角度重新审视了分而后融合的全景深度估计，并提出了 TTT-360，这是一种零样本框架，可将预训练的深度模型适应每个测试全景。我们的主要见解是，透视视图之间的重叠区域不仅仅是融合边界；它们揭示了跨视图差异，可以通过一致性执行将其转化为自我监督的测试时几何线索。为了使这种监督可靠，我们引入了梯度共识引导的可靠性路由，它从预测空间梯度协议中识别可靠的视图，并将它们用作非对称跨视图监督的停止梯度锚。为了高效适应，TTT-360 仅更新注意层中的轻量级保持规范的定向适配器，细化几何敏感的上下文聚合，同时保留预训练的深度先验。对室内和室外基准的大量实验表明，TTT-360 持续改进了不同的深度主干，并产生更准确、几何一致的全景深度。",
+      "teaser_zh": "在这项工作中，我们通过测试时训练的角度重新审视了分而后融合的全景深度估计，并提出了 TTT-360，这是一种零样本框架，可将预训练的深度模型适应每个测试全景。"
     },
     {
       "id": "2612.30225",
@@ -228,7 +367,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{wang2026self,\n  title={Self-Induced Rectifying for Test-Time Visual Adaptation},\n  author={Chaoyang Wang and Shuohuan Wang and Zhenyu Zhang and Yunhai Tong},\n  year={2026},\n  eprint={2612.30225},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.30225}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "视觉上下文学习使模型能够从输入输出支持示例中推断视觉任务，并将其应用于查询图像。我们使用这种调节机制来适应测试时间。通过将预测作为视觉上下文反馈并在支持图像和查询图像之间交替，我们形成了一个预测链，该链暴露了原始图像和任务上的不同模型偏差。多样性来自模型自身的预测，而手工扰动可能会引入特定于所选转换的额外偏差。我们使用真实支持输出来监督生成的上下文中的适应，允许模型在进行最终查询预测之前从多种形式的其自身预测偏差中学习。对不同基准的广泛实验证明了跨任务和主干的一致性能增益。",
+      "teaser_zh": "我们使用这种调节机制来适应测试时间。"
     },
     {
       "id": "2612.30358",
@@ -266,7 +407,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{wen2026disentangling,\n  title={Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection},\n  author={Yihao Wen and Jun Zeng},\n  year={2026},\n  eprint={2612.30358},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.30358}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "颜色校准和对比度增强广泛应用于无线胶囊内窥镜图像，以提高视觉可读性，但它们对深层神经病变检测器的真正影响仍不清楚，因为渲染变化通常与训练测试域不匹配相混淆。我们通过跨卷积和 Transformer 检测器的 SEE-AI 数据集上的受控多种子基准来理清这些因素，系统地评估光度渲染、局部拉普拉斯增强和增强策略。在匹配的训练和测试下，测试的光度渲染对检测精度的影响可以忽略不计，保持在随机种子方差内；相比之下，交叉渲染不匹配会导致平均精度下降 57-67%。冷冻的基础模型探针澄清了这种分离：内窥镜预训练的 EndoViT 在各个渲染中几乎保持不变，接收者操作特征曲线下的面积仅变化 0.005，而通用域 DINOv2 保持区分性但不太稳定，与检测器级分布偏移一致，而不是丢失斑块级病变线索。推理时，免重新训练的 CIELAB 分位数对齐优于特征级测试时自适应基线，将域内精度保持在容差范围内，并在可逆移位上恢复高达 0.25 的平均精度，同时在局部非线性对比度增强方面失败。在训练时，动态每历元校准流形增强在交叉渲染平均精度和保留率 0.97 方面优于标准色调饱和度值抖动 0.10 以上，并避免了出血检测退化。最后，受约束的局部细节增强面临着与病变颜色偏差的严格权衡，并且匹配灵敏度评估表明固定置信度阈值使跨架构假阳性排名反转 4-6 倍。",
+      "teaser_zh": "在推理时，免重新训练的 CIELAB 分位数对齐优于特征级测试时自适应基线，将域内精度保持在容差范围内，并在...上恢复高达 0.25 的平均精度。"
     },
     {
       "id": "2612.29462",
@@ -304,7 +447,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{xu2026when,\n  title={When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training},\n  author={Haoran Xu},\n  year={2026},\n  eprint={2612.29462},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.29462}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "测试时训练（TTT）将快速参数与令牌目标相匹配。我们询问快速状态何时在目标中相加，以及较早的目标何时改变稍后的写入。在键、步长和查询保持固定的情况下，当快速模型的输出与其参数呈线性关系时，每个步长的状态都是可加的。否则，较早的更新可以将参数移至较晚写入不同的位置：主导效应将较晚输出的参数 Hessian 与较早写入和查询输出的梯度收缩，因此非零 Hessian 允许交互但不保证交互。即使每次更新都是独立计算的，非线性读数也会混合目标；快速状态的混合目标系数排除了每个步长处的读出混合，并且两次写入混合目标输出系数的正向-反向差消除了前导顺序的读出项。 $r$目标之间的相互作用不能出现在$η^r$阶之前，尽管其主导系数可能消失；我们为 $r$ 接近同一写入的每个顺序给出该系数。准确地解决了二因素快速模型：相互作用通常在每个顺序上达到其功能，并且它们的强度和可见性遵循封闭形式定律。偶数阶系数仅通过初始预测器依赖于初始因子；奇数阶系数仅通过初始切核依赖于它们，而初始预测器无法确定初始切核。在官方预训练的 125M 和 350M TTT-MLP 检查点中，受控层级探针发现混合目标快速状态系数，其小步斜率接近理论允许的最早阶数，在独立更新下不存在，并且阶数敏感性达到层输出。快速状态重置和移植表明，微调检查点的两步行为取决于读取期间写入的状态。",
+      "teaser_zh": "测试时训练（TTT）将快速参数与令牌目标相匹配。"
     },
     {
       "id": "2612.28781",
@@ -391,7 +536,9 @@
       "code_url": "",
       "project_url": "",
       "bibtex": "@misc{wang2026generative,\n  title={Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation},\n  author={Ziqiang Wang and Li Gu and Zhixiang Chi and Zhi Liu and Konstantinos N Plataniotis and Yang Wang},\n  year={2026},\n  eprint={2612.29596},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.29596}\n}",
-      "first_seen_utc": "2026-12-21T07:24:56Z"
+      "first_seen_utc": "2026-12-21T07:24:56Z",
+      "abstract_zh": "持续测试时自适应 (TTA) 使用未标记的数据解决连续的分布外场景，但忽略了现实世界的长期和重复的分布内方面。因此，我们引入了终身持续适应，它使得模型在遇到具有顺序域和重复域的分布数据流时能够有效地检索特定于域的知识。我们发现基于优化的连续 TTA 方法在所提出的问题上表现不佳，原因有两个主要缺陷：1）这些方法在适应长期重复域时由于无监督参数更新的误差累积而表现出不稳定； 2）对于资源受限的设备来说，更新模型的参数是昂贵且不切实际的。为了解决这些挑战，我们提出了一种基于扩散的提示生成方法（DiffPrompt）。具体来说，我们不是不断优化基础模型，而是生成特定于领域的提示，以使其冻结的知识适应该领域。我们使用条件扩散模型来学习各个域的提示空间分布。在测试过程中，扩散模型会根据传入的数据批次生成当前域的提示，从而促进基础模型的持续适应。我们的实验表明，DiffPrompt 在涉及顺序域和重复域的实际场景中能够实现稳定高效的部署。",
+      "teaser_zh": "持续测试时自适应 (TTA) 使用未标记的数据解决连续的分布外场景，但忽略了现实世界的长期和重复的分布内方面。"
     },
     {
       "id": "2612.28754",
@@ -2801,7 +2948,7 @@
     },
     {
       "id": "2611.36798",
-      "version": "v1",
+      "version": "v2",
       "title": "SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models",
       "authors": [
         "Hang Yu",
@@ -2814,7 +2961,7 @@
       "affiliations": [],
       "published": "2026-11-27",
       "published_ts": "2026-11-27T02:06:51Z",
-      "updated": "2026-11-27",
+      "updated": "2026-12-19",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -2831,17 +2978,17 @@
         "test-time training"
       ],
       "relevance_score": 3,
-      "comment": "18 pages, 3 figures, 11 tables. Includes supplementary material",
+      "comment": "18 pages, 3 figures, 11 tables. Includes supplementary material. Added the public code repository link and revised the conclusion",
       "journal_ref": "",
       "teaser": "SReWAM constructs memory keys and values directly from pretrained V-JEPA representations and accumulates historical information in fast weights through self-supervised test-time training (TTT), without explicitly...",
-      "abstract": "World-action models (WAMs) leverage predictive visual representations for robotic manipulation, yet iterative action generation incurs substantial inference overhead. Existing one-step methods primarily modify action generation rather than enriching historical conditioning, which becomes particularly important without iterative refinement. We propose SReWAM, a sparse representation-driven memory framework that provides persistent historical conditioning for one-step action generation. SReWAM constructs memory keys and values directly from pretrained V-JEPA representations and accumulates historical information in fast weights through self-supervised test-time training (TTT), without explicitly storing past observations. An observation-aligned write-then-read mechanism enables policy-conditioned memory retrieval within a single denoising evaluation. Sparse integration into selected action-expert layers limits additional overhead while keeping pretrained backbones frozen in simulation. On LIBERO-Plus, SReWAM improves one-step success rates from 77.1% to 78.9% on JEPA-WAM and from 85.3% to 86.0% on a JEPA-adapted $π_{0.5}$ backbone. Sparse integration achieves comparable performance to dense memory with 75% fewer additional trainable parameters. Shared-checkpoint ablations demonstrate benefits from online updates and cross-observation persistence. On a real-robot can-to-plate task, SReWAM achieves 30/30 successful trials in the original setting and 10/10 under a held-out tabletop appearance shift.",
+      "abstract": "World-action models (WAMs) leverage predictive visual representations for robotic manipulation, yet iterative action generation incurs substantial inference overhead. Existing one-step methods primarily modify action generation rather than enriching historical conditioning, which becomes particularly important without iterative refinement. We propose SReWAM, a sparse representation-driven memory framework that provides persistent historical conditioning for one-step action generation. SReWAM constructs memory keys and values directly from pretrained V-JEPA representations and accumulates historical information in fast weights through self-supervised test-time training (TTT), without explicitly storing past observations. An observation-aligned write-then-read mechanism enables policy-conditioned memory retrieval within a single denoising evaluation. Sparse integration into selected action-expert layers limits additional overhead while keeping pretrained backbones frozen in simulation. On LIBERO-Plus, SReWAM improves one-step success rates from 77.1% to 78.9% on JEPA-WAM and from 85.3% to 86.0% on a JEPA-adapted $π_{0.5}$ backbone. Sparse integration achieves comparable performance to dense memory with 75% fewer additional trainable parameters. Shared-checkpoint ablations demonstrate benefits from online updates and cross-observation persistence. On a real-robot can-to-plate task, SReWAM achieves 30/30 successful trials in the original setting and 10/10 under a held-out tabletop appearance shift. Code is available at https://github.com/HangyuDemo/SReWAM.",
       "arxiv_url": "https://arxiv.org/abs/2611.36798",
       "pdf_url": "https://arxiv.org/pdf/2611.36798",
-      "code_url": "",
+      "code_url": "https://github.com/HangyuDemo/SReWAM",
       "project_url": "",
       "bibtex": "@misc{yu2026srewam,\n  title={SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models},\n  author={Hang Yu and Wenrui Bao and Kunyang Li and Anh Dao and Yuzhang Shang and Mubarak Shah},\n  year={2026},\n  eprint={2611.36798},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2611.36798}\n}",
       "first_seen_utc": "2026-12-16T03:11:27Z",
-      "abstract_zh": "世界动作模型 (WAM) 利用预测视觉表示进行机器人操作，但迭代动作生成会产生大量推理开销。现有的一步法主要修改动作生成，而不是丰富历史条件，这在没有迭代细化的情况下变得尤为重要。我们提出了 SReWAM，一种稀疏表示驱动的内存框架，为一步操作生成提供持久的历史条件。 SReWAM 直接根据预训练的 V-JEPA 表示构建内存键和值，并通过自监督测试时训练 (TTT) 以快速权重积累历史信息，而无需显式存储过去的观察结果。观察对齐的先写后读机制可在单个去噪评估中实现策略条件内存检索。与选定的动作专家层的稀疏集成限制了额外的开销，同时保持预训练的主干在模拟中冻结。在 LIBERO-Plus 上，SReWAM 将 JEPA-WAM 上的一步成功率从 77.1% 提高到 78.9%，将 JEPA 适应的 $π_{0.5}$ 主干上的一步成功率从 85.3% 提高到 86.0%。稀疏集成可实现与密集内存相当的性能，同时额外的可训练参数减少 75%。共享检查点消融展示了在线更新和交叉观察持久性的好处。在真实的机器人从罐到板任务中，SReWAM 在原始设置下实现了 30/30 的成功试验，在保留桌面外观转换下实现了 10/10 的成功试验。",
+      "abstract_zh": "世界动作模型 (WAM) 利用预测视觉表示进行机器人操作，但迭代动作生成会产生大量推理开销。现有的一步法主要修改动作生成，而不是丰富历史条件，这在没有迭代细化的情况下变得尤为重要。我们提出了 SReWAM，一种稀疏表示驱动的内存框架，为一步操作生成提供持久的历史条件。 SReWAM 直接根据预训练的 V-JEPA 表示构建内存键和值，并通过自监督测试时训练 (TTT) 以快速权重积累历史信息，而无需显式存储过去的观察结果。观察对齐的先写后读机制可在单个去噪评估中实现策略条件内存检索。与选定的动作专家层的稀疏集成限制了额外的开销，同时保持预训练的主干在模拟中冻结。在 LIBERO-Plus 上，SReWAM 将 JEPA-WAM 上的一步成功率从 77.1% 提高到 78.9%，将 JEPA 适应的 $π_{0.5}$ 主干上的一步成功率从 85.3% 提高到 86.0%。稀疏集成可实现与密集内存相当的性能，同时额外的可训练参数减少 75%。共享检查点消融展示了在线更新和交叉观察持久性的好处。在真实的机器人从罐到板任务中，SReWAM 在原始设置下实现了 30/30 的成功试验，在保留桌面外观转换下实现了 10/10 的成功试验。代码可在 https://github.com/HangyuDemo/SReWAM 获取。",
       "teaser_zh": "SReWAM 直接从预训练的 V-JEPA 表示构建内存键和值，并通过自监督测试时训练 (TTT) 以快速权重积累历史信息，无需明确..."
     },
     {
