@@ -261,13 +261,235 @@ window.TOPIC_TAXONOMY = [
 ];
 
 window.DAILY_META = {
-  "last_synced_utc": "2026-12-22T07:38:49Z",
-  "total_papers": 130,
-  "latest_published_date": "2026-12-20",
-  "last_run_new_count": 3
+  "last_synced_utc": "2026-12-24T07:31:52Z",
+  "total_papers": 135,
+  "latest_published_date": "2026-12-23",
+  "last_run_new_count": 5
 };
 
 window.PAPERS_DATA = [
+  {
+    "id": "2612.38131",
+    "version": "v1",
+    "title": "RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching",
+    "authors": [
+      "Navid Hassan Zadeh",
+      "Brian MacDonald",
+      "Thi Kieu Khanh Ho",
+      "Narges Armanfard"
+    ],
+    "affiliations": [],
+    "published": "2026-12-23",
+    "published_ts": "2026-12-23T01:21:36Z",
+    "updated": "2026-12-23",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Energy & Generative",
+      "VLM & Prompt",
+      "Self-Supervised & Pseudo-Label"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 3,
+    "comment": "Accepted to WACV 2027",
+    "journal_ref": "",
+    "teaser": "Since accuracy degrades under unseen capture conditions, we further propose a label-free test-time adaptation built on the equivariance of heart rate to temporal resampling.",
+    "abstract": "Remote photoplethysmography (rPPG) recovers the blood volume pulse waveform from subtle colour and motion changes in facial video. Most deep methods regress a single waveform, yet many waveforms plausibly fit a given video, and the ground-truth label varies with measurement conditions, subject, and the body site where it is recorded. A single estimate is pulled toward their average and cannot provide confidence measurements. Recent generative work recovers this diversity, but it generates from hand-crafted facial summaries rather than the video itself, discarding the spatial detail that backbones operating directly on the video exploit. We present RhythmFlow, a conditional flow-matching formulation of rPPG. A periodic-sparse-attention video backbone transports a Gaussian sample to the pulse waveform, conditioned on two complementary views. The image plane preserves the periphery and motion context, while its UV space provides a pose-invariant facial representation. Since accuracy degrades under unseen capture conditions, we further propose a label-free test-time adaptation built on the equivariance of heart rate to temporal resampling. Predictions on rescaled copies of a clip must agree once mapped back, and their average becomes a pseudo-label. Repeated draws per clip also expose predictive uncertainty, which we calibrate into a per-window band whose width tracks reliability and flags failing windows. RhythmFlow sets the lowest heart-rate RMSE on four benchmarks and the lowest MAE on three, and leads cross-dataset MAE on all six transfers, where the adaptation reduces error further, by up to 35%. Sampling the flow takes a few steps, which keeps inference practical, and one step already suffices for heart rate.",
+    "arxiv_url": "https://arxiv.org/abs/2612.38131",
+    "pdf_url": "https://arxiv.org/pdf/2612.38131",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{zadeh2026rhythmflow,\n  title={RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching},\n  author={Navid Hassan Zadeh and Brian MacDonald and Thi Kieu Khanh Ho and Narges Armanfard},\n  year={2026},\n  eprint={2612.38131},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.38131}\n}",
+    "first_seen_utc": "2026-12-24T07:31:52Z",
+    "abstract_zh": "远程光电体积描记法 (rPPG) 从面部视频中细微的颜色和运动变化中恢复血量脉搏波形。大多数深度方法都会回归单个波形，但许多波形似乎都适合给定的视频，并且真实标签随测量条件、受试者和记录的身体部位而变化。单个估计值被拉向平均值，无法提供置信度测量。最近的生成工作恢复了这种多样性，但它是从手工制作的面部摘要而不是视频本身生成的，丢弃了直接在视频利用上操作的空间细节。我们提出了 RhythmFlow，rPPG 的条件流量匹配公式。周期性稀疏注意力视频骨干网将高斯样本传输到脉冲波形，以两个互补视图为条件。图像平面保留了外围和运动上下文，而其 UV 空间提供了姿势不变的面部表示。由于在看不见的捕获条件下准确性会降低，因此我们进一步提出了一种基于心率与时间重采样的等方差的无标签测试时自适应。一旦映射回来，对剪辑的重新缩放副本的预测必须一致，并且它们的平均值变成伪标签。每个剪辑的重复绘制也会暴露预测的不确定性，我们将其校准到每个窗口的带中，其宽度跟踪可靠性并标记失败的窗口。 RhythmFlow 在四个基准上设置了最低的心率 RMSE，在三个基准上设置了最低的 MAE，并在所有六项传输上领先于跨数据集 MAE，其中自适应进一步减少了误差，最高可达 35%。对流量进行采样需要几个步骤，这使推理变得实用，并且一步已经足以计算心率。",
+    "teaser_zh": "由于在看不见的捕获条件下准确性会降低，因此我们进一步提出了一种基于心率与时间重采样的等方差的无标签测试时自适应。"
+  },
+  {
+    "id": "2612.37250",
+    "version": "v1",
+    "title": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models",
+    "authors": [
+      "Meghna P Ayyar",
+      "Jenny Benois-Pineau",
+      "Akka Zemmari"
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "published_ts": "2026-12-22T15:11:48Z",
+    "updated": "2026-12-22",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "VLM & Prompt",
+      "Normalization & Training-Free",
+      "Fast-Weight & LLM TTT"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 13,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images.",
+    "abstract": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set. Test images need not arrive in a random order, and consecutive images can share a label, a property we call label persistence. To exploit this structure, we propose Persist, a lightweight Bayesian filter that models label persistence with a single scalar and operates on the posterior of a frozen VLM or online adapter. Persist estimates label persistence online and without labels from the frozen zero-shot predictions, so that changes in the adapter's state are not mistaken for persistence. We evaluate Persist with zero-shot CLIP and four adapters across natural-shift datasets and corruption benchmarks. It improves performance on persistent streams while keeping accuracy within $0.2$ points on the i.i.d. streams. Its advantage over full-transition filtering increases with the number of classes.",
+    "arxiv_url": "https://arxiv.org/abs/2612.37250",
+    "pdf_url": "https://arxiv.org/pdf/2612.37250",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{ayyar2026beyond,\n  title={Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models},\n  author={Meghna P Ayyar and Jenny Benois-Pineau and Akka Zemmari},\n  year={2026},\n  eprint={2612.37250},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.37250}\n}",
+    "first_seen_utc": "2026-12-24T07:31:52Z",
+    "abstract_zh": "测试时自适应 (TTA) 使 CLIP 等视觉语言模型能够使用未标记的测试图像来适应分布变化。最近的免训练适配器在每张图像后更新其状态，但通常在 i.i.d 上进行评估。流，通过混洗测试集获得。测试图像不需要以随机顺序到达，连续的图像可以共享一个标签，我们称之为标签持久性的属性。为了利用这种结构，我们提出了 Persist，这是一种轻量级贝叶斯过滤器，它使用单个标量对标签持久性进行建模，并在冻结的 VLM 或在线适配器的后部上进行操作。 Persist 在线估计标签持久性，并且没有来自冻结的零样本预测的标签，因此适配器状态的变化不会被误认为持久性。我们使用零样本 CLIP 和四个适配器在自然移位数据集和损坏基准上评估 Persist。它提高了持久流的性能，同时将 i.i.d 的精度保持在 0.2$ 点以内。溪流。它相对于全转换过滤的优势随着类别数量的增加而增加。",
+    "teaser_zh": "测试时自适应 (TTA) 使 CLIP 等视觉语言模型能够使用未标记的测试图像来适应分布变化。"
+  },
+  {
+    "id": "2612.36867",
+    "version": "v1",
+    "title": "MMPS-TTA: Test-Time Adaptation for Multimodal Polyp Segmentation",
+    "authors": [
+      "Zhengyi Liu",
+      "Junnan Zhou",
+      "Zhiqiu Yu",
+      "Xianyong Fang",
+      "Zhengzheng Tu",
+      "Linbo Wang"
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "published_ts": "2026-12-22T11:53:38Z",
+    "updated": "2026-12-22",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Fast-Weight & LLM TTT"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 13,
+    "comment": "Accepted by JBHI",
+    "journal_ref": "",
+    "teaser": "To address these challenges, we propose a novel test-time adaptation framework for multimodal polyp segmentation, named MMPS-TTA, which jointly handles visual domain shifts and textual modality absence during...",
+    "abstract": "Multimodal polyp segmentation models that integrate visual features with the structured lesion attributes often suffer from performance degradation under domain shifts and missing texts, which commonly occur in real-world clinical scenarios. To address these challenges, we propose a novel test-time adaptation framework for multimodal polyp segmentation, named MMPS-TTA, which jointly handles visual domain shifts and textual modality absence during inference.Central to MMPS-TTA is the domain catalyst strategy, which identifies and selectively modulates distribution-shift-sensitive points in shallow-layer features, allowing the adaptation effects to progressively propagate to deeper layers and reduce discrepancies between target-domain representations and source-domain statistics.To address missing textual information, MMPS-TTA further introduces a semantic agent reconstruction strategy, which recovers the structured lesion attributes from an attribute vault through the cross-modal interaction learned by the source multimodal model, enabling robust segmentation when textual guidance is unavailable. Extensive experiments on multimodal polyp segmentation benchmarks demonstrate that MMPS-TTA achieves superior performance under domain-shift and modality-missing scenarios. Additional generalization experiments further validate the effectiveness of the proposed framework across diverse adaptation settings.",
+    "arxiv_url": "https://arxiv.org/abs/2612.36867",
+    "pdf_url": "https://arxiv.org/pdf/2612.36867",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{liu2026mmps,\n  title={MMPS-TTA: Test-Time Adaptation for Multimodal Polyp Segmentation},\n  author={Zhengyi Liu and Junnan Zhou and Zhiqiu Yu and Xianyong Fang and Zhengzheng Tu and Linbo Wang},\n  year={2026},\n  eprint={2612.36867},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.36867}\n}",
+    "first_seen_utc": "2026-12-24T07:31:52Z",
+    "abstract_zh": "将视觉特征与结构化病变属性相结合的多模态息肉分割模型通常会在域转移和文本丢失的情况下出现性能下降，这在现实世界的临床场景中经常发生。为了应对这些挑战，我们提出了一种新的多模态息肉分割测试时自适应框架，名为 MMPS-TTA，它联合处理推理过程中的视觉域变化和文本模态缺失。MMPS-TTA 的核心是域催化剂策略，它识别并选择性地调节浅层特征中的分布变化敏感点，允许适应效果逐步传播到更深的层，并减少目标域表示和源域统计之间的差异。信息中，MMPS-TTA进一步引入了语义代理重建策略，该策略通过源多模态模型学习的跨模态交互从属性库中恢复结构化病变属性，从而在文本指导不可用时实现稳健的分割。对多模态息肉分割基准的大量实验表明，MMPS-TTA 在域转移和模态缺失场景下实现了卓越的性能。额外的泛化实验进一步验证了所提出的框架在不同适应环境中的有效性。",
+    "teaser_zh": "为了应对这些挑战，我们提出了一种新颖的多模态息肉分割测试时自适应框架，名为 MMPS-TTA，它联合处理......"
+  },
+  {
+    "id": "2612.36204",
+    "version": "v1",
+    "title": "Distributional Residual Adaptation for Open-Vocabulary Segmentation",
+    "authors": [
+      "Jianhua Yang",
+      "Puze Wang",
+      "Junhui Yin",
+      "Muyi Sun",
+      "Man Zhang",
+      "Shengfeng He",
+      "Xinyu Zhang"
+    ],
+    "affiliations": [],
+    "published": "2026-12-22",
+    "published_ts": "2026-12-22T03:28:40Z",
+    "updated": "2026-12-22",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "VLM & Prompt",
+      "Self-Supervised & Pseudo-Label",
+      "Fast-Weight & LLM TTT"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 3,
+    "comment": "Accepted by AAAI 2027",
+    "journal_ref": "",
+    "teaser": "Based on this observation, we propose \\emph{Distributional Residual Adaptation} (DRA), a test-time adaptation framework that models each category as a residual distribution anchored by its frozen CLIP text prototype.",
+    "abstract": "Open-vocabulary semantic segmentation (OVSS) inherits broad category generalization from vision-language models, but remains fragile under test-time corruptions that distort dense visual features. Existing adaptation methods often update models, memories, or prototypes using isolated high-confidence predictions. In dense prediction, these predictions can be confidently wrong, leading to noisy updates and semantic drift. We observe that, despite strong perturbations to individual patch tokens, reliable tokens from the same category often preserve a coherent distribution around a stable semantic center. Based on this observation, we propose \\emph{Distributional Residual Adaptation} (DRA), a test-time adaptation framework that models each category as a residual distribution anchored by its frozen CLIP text prototype. DRA decomposes target-domain shift into a cross-modal residual that corrects text-vision misalignment and a category-specific visual residual that captures shifted feature structure around the calibrated anchor. To estimate these residuals robustly, DRA uses promptable masks as spatial supports, verifies their semantic and geometric consistency, and retains reliable inner tokens. Online EM estimates visual residuals, while a GRPO-style group-relative objective calibrates the cross-modal residual from verified regions. The resulting category distributions serve directly as Gaussian discriminants for dense prediction. Experiments on clean and corrupted OVSS benchmarks show that DRA consistently outperforms existing test-time adaptation methods. Code and the extended appendix are available at https://github.com/skywalker11111/DRA",
+    "arxiv_url": "https://arxiv.org/abs/2612.36204",
+    "pdf_url": "https://arxiv.org/pdf/2612.36204",
+    "code_url": "https://github.com/skywalker11111/DRA",
+    "project_url": "",
+    "bibtex": "@misc{yang2026distributional,\n  title={Distributional Residual Adaptation for Open-Vocabulary Segmentation},\n  author={Jianhua Yang and Puze Wang and Junhui Yin and Muyi Sun and Man Zhang and Shengfeng He and Xinyu Zhang},\n  year={2026},\n  eprint={2612.36204},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.36204}\n}",
+    "first_seen_utc": "2026-12-24T07:31:52Z",
+    "abstract_zh": "开放词汇语义分割（OVSS）继承了视觉语言模型的广泛类别概括，但在扭曲密集视觉特征的测试时损坏下仍然脆弱。现有的适应方法通常使用孤立的高置信度预测来更新模型、记忆或原型。在密集预测中，这些预测可能是错误的，导致噪声更新和语义漂移。我们观察到，尽管单个补丁标记受到强烈扰动，但来自同一类别的可靠标记通常会在稳定的语义中心周围保持一致的分布。基于这一观察，我们提出了\\emph{分布残差适应}（DRA），这是一种测试时自适应框架，它将每个类别建模为由其冻结的 CLIP 文本原型锚定的残差分布。 DRA 将目标域偏移分解为跨模式残差（用于纠正文本视觉错位）和特定于类别的视觉残差（用于捕获校准锚点周围的偏移特征结构）。为了稳健地估计这些残差，DRA 使用提示掩模作为空间支持，验证其语义和几何一致性，并保留可靠的内部标记。在线 EM 估计视觉残差，而 GRPO 风格的组相关目标则校准来自已验证区域的跨模态残差。得到的类别分布直接用作密集预测的高斯判别式。对干净和损坏的 OVSS 基准进行的实验表明，DRA 始终优于现有的测试时自适应方法。代码和扩展附录可在 https://github.com/skywalker11111/DRA 获取",
+    "teaser_zh": "基于这一观察，我们提出了\\emph{分布残差适应}（DRA），这是一种测试时自适应框架，它将每个类别建模为由其冻结的 CLIP 文本原型锚定的残差分布。"
+  },
+  {
+    "id": "2612.34865",
+    "version": "v1",
+    "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+    "authors": [
+      "Linhe Zheng",
+      "Zhuolin Zhong",
+      "Ziyan Chen",
+      "Yanjun Li"
+    ],
+    "affiliations": [],
+    "published": "2026-12-21",
+    "published_ts": "2026-12-21T14:16:11Z",
+    "updated": "2026-12-21",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "VLM & Prompt"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 3,
+    "comment": "20 pages (9 main + 11 appendix), 6 figures, 17 tables. Code: https://github.com/linhe417/cag-nest",
+    "journal_ref": "",
+    "teaser": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when.",
+    "abstract": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when. We study the deployment decision itself: should a label-free update be used on this batch, and on which points? An update changes predictions only on its flip set, where it disagrees with the deployed model; the flip set is observed, only how its flips split into corrections and errors is not. CAG-Nest learns this split from labelled shift domains, applies an update only to flips expected to be corrections, and calibrates the decision by conformal prediction over domains, so that, under exchangeability of calibration and deployment domains, it is worse than the deployed model on at most an $α$ fraction of new domains, whatever the learned split. On CIFAR-10-C, CIFAR-100-C and ImageNet-C with ten TTA methods or nine learning rates, CAG-Nest keeps the harm rate at 0-7% and, on unseen corruption types, beats the best of nine label-free baselines by 1.5-4.9 points, and any single update chosen with the test labels or by an A/B test with 300 labels per domain. A simpler point-wise gain regressor performs within 0.2 points of CAG-Nest, suggesting that learning which flips to retain accounts for most of the improvement. With a ResNet-50 CAG-Nest stays below $α$ on held-out natural shifts, and so it does on census data, with a ViT and on single-image and continual streams, but it fails when the labelled shifts are unlike the deployment shift, as for zero-shot CLIP on held-out groups; 98 of 108 pre-registered checks pass.",
+    "arxiv_url": "https://arxiv.org/abs/2612.34865",
+    "pdf_url": "https://arxiv.org/pdf/2612.34865",
+    "code_url": "https://github.com/linhe417/cag-nest",
+    "project_url": "",
+    "bibtex": "@misc{zheng2026when,\n  title={When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set},\n  author={Linhe Zheng and Zhuolin Zhong and Ziyan Chen and Yanjun Li},\n  year={2026},\n  eprint={2612.34865},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.34865}\n}",
+    "first_seen_utc": "2026-12-24T07:31:52Z",
+    "abstract_zh": "测试时自适应 (TTA) 平均而言会有所帮助，但往往会带来伤害：始终应用已发布的 TTA 方法，在高达 92% 的腐败域上降低了准确性，而且如果没有目标标签，没有人可以判断何时发生。我们研究部署决策本身：是否应该在该批次上使用无标签更新，以及在哪些点上？更新仅更改其翻转集上的预测，与已部署的模型不一致；翻转集被观察，只观察它的翻转如何分成校正和错误。 CAG-Nest 从标记的移位域中学习这种分割，仅对预期为校正的翻转应用更新，并通过域上的共形预测来校准决策，因此，在校准和部署域的可交换性下，它比最多 $α$ 部分新域上的部署模型更糟糕，无论学习的分割是什么。在具有 10 种 TTA 方法或 9 种学习率的 CIFAR-10-C、CIFAR-100-C 和 ImageNet-C 上，CAG-Nest 将危害率保持在 0-7%，并且在未见的损坏类型上，比 9 个无标签基线中最好的基线高出 1.5-4.9 个点，以及使用测试标签或每个域 300 个标签的 A/B 测试选择的任何单个更新。一个更简单的逐点增益回归器的性能与 CAG-Nest 相差 0.2 点以内，这表明学习翻转以保留是大部分改进的原因。使用 ResNet-50，CAG-Nest 在保留的自然偏移上保持低于 $α$，对于人口普查数据、ViT 以及单图像和连续流也是如此，但当标记的偏移与部署偏移不同时，它会失败，就像保留组上的零样本 CLIP 一样； 108 份预登记支票中有 98 份通过。",
+    "teaser_zh": "测试时自适应 (TTA) 平均而言会有所帮助，但往往会带来伤害：始终应用已发布的 TTA 方法，在高达 92% 的腐败域上降低了准确性，而且如果没有目标标签，没有人可以判断何时发生。"
+  },
   {
     "id": "2612.33449",
     "version": "v1",
@@ -552,7 +774,7 @@ window.PAPERS_DATA = [
   },
   {
     "id": "2612.30232",
-    "version": "v1",
+    "version": "v2",
     "title": "TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation",
     "authors": [
       "Jiayi Yuan",
@@ -562,7 +784,7 @@ window.PAPERS_DATA = [
     "affiliations": [],
     "published": "2026-12-18",
     "published_ts": "2026-12-18T07:40:51Z",
-    "updated": "2026-12-18",
+    "updated": "2026-12-23",
     "primary_category": "cs.CV",
     "categories": [
       "cs.CV"
@@ -991,7 +1213,7 @@ window.PAPERS_DATA = [
   },
   {
     "id": "2612.24945",
-    "version": "v1",
+    "version": "v2",
     "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
     "authors": [
       "Dwarikanath Mahapatra",
@@ -1006,7 +1228,7 @@ window.PAPERS_DATA = [
     "affiliations": [],
     "published": "2026-12-15",
     "published_ts": "2026-12-15T17:31:46Z",
-    "updated": "2026-12-15",
+    "updated": "2026-12-21",
     "primary_category": "cs.CV",
     "categories": [
       "cs.CV"
@@ -1628,7 +1850,7 @@ window.PAPERS_DATA = [
   },
   {
     "id": "2612.18035",
-    "version": "v1",
+    "version": "v2",
     "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
     "authors": [
       "Boshi Gao",
@@ -1642,7 +1864,7 @@ window.PAPERS_DATA = [
     "affiliations": [],
     "published": "2026-12-11",
     "published_ts": "2026-12-11T06:24:31Z",
-    "updated": "2026-12-11",
+    "updated": "2026-12-23",
     "primary_category": "cs.LG",
     "categories": [
       "cs.LG"
@@ -4977,7 +5199,7 @@ window.PAPERS_DATA = [
   },
   {
     "id": "2611.16307",
-    "version": "v1",
+    "version": "v2",
     "title": "DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection",
     "authors": [
       "Hao Tan",
@@ -4989,7 +5211,7 @@ window.PAPERS_DATA = [
     "affiliations": [],
     "published": "2026-11-12",
     "published_ts": "2026-11-12T05:07:23Z",
-    "updated": "2026-11-12",
+    "updated": "2026-12-22",
     "primary_category": "cs.CV",
     "categories": [
       "cs.CV"
@@ -5243,7 +5465,7 @@ window.PAPERS_DATA = [
   },
   {
     "id": "2611.12324",
-    "version": "v2",
+    "version": "v3",
     "title": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time",
     "authors": [
       "Ku Onoda",
@@ -5254,7 +5476,7 @@ window.PAPERS_DATA = [
     "affiliations": [],
     "published": "2026-11-09",
     "published_ts": "2026-11-09T12:45:40Z",
-    "updated": "2026-11-26",
+    "updated": "2026-12-21",
     "primary_category": "cs.LG",
     "categories": [
       "cs.LG",
@@ -5274,7 +5496,7 @@ window.PAPERS_DATA = [
       "test-time training"
     ],
     "relevance_score": 6,
-    "comment": "33 pages, 23 figures, 13 tables. Code: https://github.com/third-intelligence/WARC",
+    "comment": "39 pages, 23 figures, 13 tables. Code: https://github.com/third-intelligence/WARC",
     "journal_ref": "",
     "teaser": "Experiments with WARC (World model for ARC-AGI-3), a vision transformer pretrained on other games, show that test-time adaptation substantially improves prediction in unseen games.",
     "abstract": "Learning the rules, or mechanics, of unseen environments from limited interaction is a central challenge for neural world models. Yet task success also depends on goal discovery and exploration, while aggregate prediction accuracy can hide failures on infrequently encountered mechanics. We introduce MechEval to measure how much experience a world model needs to predict each mechanic's effects. Using annotations from game programs, MechEval tracks 69 recurring mechanics across 20 public ARC-AGI-3 games and measures accuracy on the cells each mechanic changes as a function of its prior occurrences, or exposures. Experiments with WARC (World model for ARC-AGI-3), a vision transformer pretrained on other games, show that test-time adaptation substantially improves prediction in unseen games. On learning curves averaged across recordings, WARC brings more than twice as many mechanics as any baseline to a criterion of 70% accuracy, averaged over the exposures so far, within 100 exposures. The adapted model also improves action efficiency: WARC-Agent, which pairs WARC with a fixed graph explorer, triples the explorer's official efficiency score on public ARC-AGI-3 games, with most of the gain coming from test-time training. Code is available at https://github.com/third-intelligence/WARC.",
