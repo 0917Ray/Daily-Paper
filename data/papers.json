@@ -1,11 +1,54 @@
 {
   "meta": {
-    "last_synced_utc": "2026-12-24T07:31:52Z",
-    "total_papers": 135,
-    "latest_published_date": "2026-12-23",
-    "last_run_new_count": 5
+    "last_synced_utc": "2026-12-25T07:45:42Z",
+    "total_papers": 137,
+    "latest_published_date": "2026-12-24",
+    "last_run_new_count": 2
   },
   "papers": [
+    {
+      "id": "2612.40435",
+      "version": "v1",
+      "title": "Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation",
+      "authors": [
+        "Jingwen Pu",
+        "Wentao Tang",
+        "Fei Ye"
+      ],
+      "affiliations": [],
+      "published": "2026-12-24",
+      "published_ts": "2026-12-24T06:49:29Z",
+      "updated": "2026-12-24",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Online Stream",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation",
+        "fully / continual / online test-time"
+      ],
+      "relevance_score": 14,
+      "comment": "",
+      "journal_ref": "",
+      "teaser": "We introduce TWICE, a deployment-time framework that maintains unlearning robustness through continual test-time adaptation.",
+      "abstract": "Knowledge suppressed by LLM unlearning can resurface under adaptive multi-turn attacks. We introduce TWICE, a deployment-time framework that maintains unlearning robustness through continual test-time adaptation. A fact-aware detector identifies leakage in model drafts, triggering selective LoRA updates guided by a history-isolated Reference Twin or localized leakage suppression. The Adaptive Twin generates responses with full dialogue history, while accepted updates persist across interactions to accumulate protection. Utility-preservation constraints and rollback limit undesirable changes. Experiments on TOFU and MUSE across multiple unlearning backbones show reduced multi-turn leakage while largely preserving retained utility. Frozen-adapter evaluations and matched-history replay demonstrate persistent protection beyond output interception, with transfer to facts and authors excluded from online adaptation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.40435",
+      "pdf_url": "https://arxiv.org/pdf/2612.40435",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{pu2026robust,\n  title={Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation},\n  author={Jingwen Pu and Wentao Tang and Fei Ye},\n  year={2026},\n  eprint={2612.40435},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.40435}\n}",
+      "first_seen_utc": "2026-12-25T07:45:42Z",
+      "abstract_zh": "被 LLM 遗忘抑制的知识可以在自适应多轮攻击下重新出现。我们引入了 TWICE，这是一个部署时框架，它通过持续的测试时自适应来保持不学习的鲁棒性。事实感知检测器可识别模型草稿中的泄漏，触发由历史隔离参考孪生或局部泄漏抑制引导的选择性 LoRA 更新。自适应双胞胎生成具有完整对话历史记录的响应，而接受的更新在交互过程中持续存在以积累保护。实用程序保留约束和回滚限制了不需要的更改。在多个不可学习主干上对 TOFU 和 MUSE 进行的实验表明，多匝泄漏减少，同时很大程度上保留了保留的效用。冻结适配器评估和匹配历史重播表明，除了输出拦截之外，还提供持久保护，并传输到排除在在线改编之外的事实和作者。",
+      "teaser_zh": "我们引入了 TWICE，这是一个部署时框架，它通过持续的测试时自适应来保持不学习的鲁棒性。"
+    },
     {
       "id": "2612.38131",
       "version": "v1",
@@ -49,6 +92,54 @@
       "first_seen_utc": "2026-12-24T07:31:52Z",
       "abstract_zh": "远程光电体积描记法 (rPPG) 从面部视频中细微的颜色和运动变化中恢复血量脉搏波形。大多数深度方法都会回归单个波形，但许多波形似乎都适合给定的视频，并且真实标签随测量条件、受试者和记录的身体部位而变化。单个估计值被拉向平均值，无法提供置信度测量。最近的生成工作恢复了这种多样性，但它是从手工制作的面部摘要而不是视频本身生成的，丢弃了直接在视频利用上操作的空间细节。我们提出了 RhythmFlow，rPPG 的条件流量匹配公式。周期性稀疏注意力视频骨干网将高斯样本传输到脉冲波形，以两个互补视图为条件。图像平面保留了外围和运动上下文，而其 UV 空间提供了姿势不变的面部表示。由于在看不见的捕获条件下准确性会降低，因此我们进一步提出了一种基于心率与时间重采样的等方差的无标签测试时自适应。一旦映射回来，对剪辑的重新缩放副本的预测必须一致，并且它们的平均值变成伪标签。每个剪辑的重复绘制也会暴露预测的不确定性，我们将其校准到每个窗口的带中，其宽度跟踪可靠性并标记失败的窗口。 RhythmFlow 在四个基准上设置了最低的心率 RMSE，在三个基准上设置了最低的 MAE，并在所有六项传输上领先于跨数据集 MAE，其中自适应进一步减少了误差，最高可达 35%。对流量进行采样需要几个步骤，这使推理变得实用，并且一步已经足以计算心率。",
       "teaser_zh": "由于在看不见的捕获条件下准确性会降低，因此我们进一步提出了一种基于心率与时间重采样的等方差的无标签测试时自适应。"
+    },
+    {
+      "id": "2612.40781",
+      "version": "v1",
+      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+      "authors": [
+        "Zheng Zhang",
+        "Qi Chai",
+        "Yibo Gu",
+        "Yezhang Huang",
+        "Lu Yang",
+        "Zixun Sun",
+        "Hao Wang"
+      ],
+      "affiliations": [],
+      "published": "2026-12-22",
+      "published_ts": "2026-12-22T10:48:30Z",
+      "updated": "2026-12-22",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta",
+        "ttt"
+      ],
+      "topics": [
+        "Online Stream",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "fully / continual / online test-time",
+        "test-time training"
+      ],
+      "relevance_score": 16,
+      "comment": "",
+      "journal_ref": "",
+      "teaser": "To overcome these limitations, we present PlayForge, an online test-time training framework for end-to-end game creation across 2D and 3D environments.",
+      "abstract": "Large language model (LLM) agents have shown strong potential in automated game creation. However, existing methods mostly rely on prompt-driven multi-agent pipelines with frozen visual perception and fixed review orders, or static policies trained only before deployment. On an unseen game, even frontier coding loops struggle to locate brief visual bugs in long playtest videos without burning massive token budgets, and often break working features during blind multi-round repair. To overcome these limitations, we present PlayForge, an online test-time training framework for end-to-end game creation across 2D and 3D environments. Starting from a play-guided initial build, PlayRoute performs online MoE router training on a lightweight 3B-active local selector, updating only 0.06% gating weights from agent inspection traces to extract diagnostic frames. ReWire then performs replay-rewarded topology optimization over a learnable attributed review graph, adapting modality connections, preservation directives, and local Python tools without feature regression. Extensive experiments across GameCraft-Bench, retrieval logs, multiple LLM backbones, and 3D tasks with GPT-6.2-Astra show that PlayForge surpasses multi-round unguided coding baselines within a single verification pass while cutting acceptance verification tokens by 27.5% and multimodal verification traffic by 20.3%.",
+      "arxiv_url": "https://arxiv.org/abs/2612.40781",
+      "pdf_url": "https://arxiv.org/pdf/2612.40781",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{zhang2026playforge,\n  title={PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation},\n  author={Zheng Zhang and Qi Chai and Yibo Gu and Yezhang Huang and Lu Yang and Zixun Sun and Hao Wang},\n  year={2026},\n  eprint={2612.40781},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.40781}\n}",
+      "first_seen_utc": "2026-12-25T07:45:42Z",
+      "abstract_zh": "大型语言模型（LLM）代理在自动化游戏创建方面显示出强大的潜力。然而，现有的方法主要依赖于提示驱动的多代理管道，具有冻结的视觉感知和固定的审查顺序，或者仅在部署之前训练的静态策略。在看不见的游戏中，即使是前沿编码循环也很难在长游戏测试视频中找到短暂的视觉错误，而无需消耗大量代币预算，并且经常在盲目的多轮修复过程中破坏工作功能。为了克服这些限制，我们推出了 PlayForge，这是一个在线测试时训练框架，用于跨 2D 和 3D 环境进行端到端游戏创建。从游戏引导的初始构建开始，PlayRoute 在轻量级 3B 主动本地选择器上执行在线 MoE 路由器训练，仅更新代理检查跟踪中 0.06% 的门控权重以提取诊断帧。然后，ReWire 在可学习的属性评论图上执行重放奖励拓扑优化，调整模态连接、保存指令和本地 Python 工具，而无需进行特征回归。跨 GameCraft-Bench、检索日志、多个 LLM 主干和使用 GPT-6.2-Astra 的 3D 任务进行的广泛实验表明，PlayForge 在单次验证过程中超越了多轮无引导编码基线，同时将验收验证令牌减少了 27.5%，多模式验证流量减少了 20.3%。",
+      "teaser_zh": "为了克服这些限制，我们推出了 PlayForge，这是一个在线测试时训练框架，用于跨 2D 和 3D 环境进行端到端游戏创建。"
     },
     {
       "id": "2612.37250",
