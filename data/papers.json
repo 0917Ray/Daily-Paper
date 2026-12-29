@@ -1,11 +1,180 @@
 {
   "meta": {
-    "last_synced_utc": "2026-12-28T08:22:15Z",
-    "total_papers": 137,
-    "latest_published_date": "2026-12-24",
-    "last_run_new_count": 0
+    "last_synced_utc": "2026-12-29T08:28:20Z",
+    "total_papers": 141,
+    "latest_published_date": "2026-12-28",
+    "last_run_new_count": 4
   },
   "papers": [
+    {
+      "id": "2612.44892",
+      "version": "v1",
+      "title": "Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation",
+      "authors": [
+        "Yachen Gao",
+        "Kengyi Wang",
+        "Wenxiao Wu",
+        "Yanwei Fu",
+        "Xinwei Sun"
+      ],
+      "affiliations": [],
+      "published": "2026-12-28",
+      "published_ts": "2026-12-28T14:14:03Z",
+      "updated": "2026-12-28",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Online Stream"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation",
+        "fully / continual / online test-time"
+      ],
+      "relevance_score": 14,
+      "comment": "24 pages, 1 figure, 29 tables",
+      "journal_ref": "",
+      "teaser": "Online Test-Time Adaptation (OTTA) addresses this gap by updating models from unlabeled target data, yet existing methods mainly focus on how to adapt while largely fixing where updates occur.",
+      "abstract": "Modern learning systems are often trained in controlled or simulated environments but deployed under shifting real-world conditions, creating a persistent training--deployment gap. Online Test-Time Adaptation (OTTA) addresses this gap by updating models from unlabeled target data, yet existing methods mainly focus on how to adapt while largely fixing where updates occur. We introduce Sparse Delta Learning (SDL), which formulates OTTA as budgeted support learning over structured parameter groups. SDL separates support discovery from parameter adaptation. In the first stage, a dense functional update is coupled with a group-sparse structural variable, and Group Split-LBI traces an inverse-scale-space path to discover a data-dependent support under an explicit group budget. In the second stage, SDL initializes adaptation with the Stage-1 change inside the discovered support, applies the original TTA optimizer only within that support, and writes the refined update back to the persistent model. This formulation leaves the base adaptation objective unchanged and extends to fully connected, convolutional, and Transformer parameters through architecture-specific group definitions. On VisDA-C with DeiT-S/16 and SHOT, SDL improves final offline mean per-class accuracy by 14.29 percentage points over the strongest budget-matched sparse baseline while updating only 0.0213% of the model.",
+      "arxiv_url": "https://arxiv.org/abs/2612.44892",
+      "pdf_url": "https://arxiv.org/pdf/2612.44892",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{gao2026learning,\n  title={Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation},\n  author={Yachen Gao and Kengyi Wang and Wenxiao Wu and Yanwei Fu and Xinwei Sun},\n  year={2026},\n  eprint={2612.44892},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.44892}\n}",
+      "first_seen_utc": "2026-12-29T08:28:20Z"
+    },
+    {
+      "id": "2612.45107",
+      "version": "v1",
+      "title": "MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval",
+      "authors": [
+        "Yihang Zou",
+        "Junpeng Tan",
+        "Chunmei Qing",
+        "Ruixi Liang",
+        "Haichuan Wei",
+        "Gao Wu",
+        "Wanxiang Luo",
+        "Haodong Li",
+        "Xiangmin Xu",
+        "Yefeng Zheng"
+      ],
+      "affiliations": [],
+      "published": "2026-12-28",
+      "published_ts": "2026-12-28T16:29:49Z",
+      "updated": "2026-12-28",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Domain & Task Shift"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 3,
+      "comment": "35 pages, 22 figures, including supplementary material",
+      "journal_ref": "",
+      "teaser": "This encourages the correction of shared domain shifts while preserving stimulus-specific neural representations, enabling test-time adaptation without parameter updates.",
+      "abstract": "Differences across participants and electroencephalography (EEG) systems induce substantial cross-dataset distribution shifts, hindering EEG-to-image retrieval. The challenge is to reduce domain shifts shared across stimuli while retaining the neural cues that distinguish semantically related images from visually similar distractors. To address these challenges, we propose MontageBridge, a test-time neural response harmonization framework for cross-dataset EEG-to-image retrieval. Its plug-and-play waveform corrector estimates batch-shared temporal and channel-mixing coefficients from unlabeled target EEG to mitigate domain shifts before encoding. To preserve semantic discriminability, we introduce cross-image shared perturbation learning, which estimates corrections and supervises retrieval on disjoint image sets subjected to identical perturbations. This encourages the correction of shared domain shifts while preserving stimulus-specific neural representations, enabling test-time adaptation without parameter updates. Combined with statistical STAGE, MontageBridge improves 200-way Top-1 retrieval accuracy from 10.40% to 16.30% when transferring from THINGS-EEG2 to Alljoined and from 8.15% to 24.10% in the reverse direction using pooled queries. Top-5 accuracy rises from 25.83% to 36.15% and from 27.00% to 52.45%, respectively.",
+      "arxiv_url": "https://arxiv.org/abs/2612.45107",
+      "pdf_url": "https://arxiv.org/pdf/2612.45107",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{zou2026montagebridge,\n  title={MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval},\n  author={Yihang Zou and Junpeng Tan and Chunmei Qing and Ruixi Liang and Haichuan Wei and Gao Wu and Wanxiang Luo and Haodong Li and Xiangmin Xu and Yefeng Zheng},\n  year={2026},\n  eprint={2612.45107},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.45107}\n}",
+      "first_seen_utc": "2026-12-29T08:28:20Z"
+    },
+    {
+      "id": "2612.44312",
+      "version": "v1",
+      "title": "Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery",
+      "authors": [
+        "Haijian Lu",
+        "Yuanhao Zeng",
+        "Kai Wu",
+        "Wei Wang",
+        "Jing Liu"
+      ],
+      "affiliations": [],
+      "published": "2026-12-28",
+      "published_ts": "2026-12-28T06:14:51Z",
+      "updated": "2026-12-28",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "tracks": [
+        "ttt"
+      ],
+      "topics": [
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time training"
+      ],
+      "relevance_score": 3,
+      "comment": "30 pages, 13 figures. Accepted at ICLR 2027",
+      "journal_ref": "",
+      "teaser": "Test-time search with frozen language models reuses discovered solutions, while test-time training additionally updates the model using verifier feedback on newly generated candidates.",
+      "abstract": "Test-time discovery can accumulate two coupled histories: the solutions found during search and the trainable policies produced by successive test-time updates. Test-time search with frozen language models reuses discovered solutions, while test-time training additionally updates the model using verifier feedback on newly generated candidates. Yet such methods typically continue training from the most recently updated policy; earlier policies are never again eligible for an update. Solution reuse preserves sampled outcomes, but not the earlier proposal distributions that produced them. Moreover, a policy's proposal behavior depends on the evolving context provided by previously discovered solutions---the Solution Archive. A later Solution Archive can therefore elicit different behavior from a frozen historical policy. Empirically, re-evaluating policies saved at different training stages under the same later Solution Archive reorders their relative performance---earlier states can even outperform the latest one. The starting point of each update is therefore a search decision, not a fixed sequence. We introduce PAST (Policy-Archive Search at Test Time), which extends reuse from solutions to trainable policies. Its Policy Archive allows learning to resume from a historical state under the current Solution Archive, creating a new continuation branch. We instantiate PAST with ProgressEMA, which uses observed capability and delayed parent-to-child progress to choose which archived policy receives the next update. Across three verifier-driven mathematical discovery tasks, PAST--ProgressEMA reaches better frontiers than the Current-only method, which always continues from the latest policy, while maintaining high per-epoch proposal quality even when the cumulative frontier plateaus. These results show that reusing trainable policies, not just solutions, can improve test-time discovery.",
+      "arxiv_url": "https://arxiv.org/abs/2612.44312",
+      "pdf_url": "https://arxiv.org/pdf/2612.44312",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{lu2026reusing,\n  title={Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery},\n  author={Haijian Lu and Yuanhao Zeng and Kai Wu and Wei Wang and Jing Liu},\n  year={2026},\n  eprint={2612.44312},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.44312}\n}",
+      "first_seen_utc": "2026-12-29T08:28:20Z"
+    },
+    {
+      "id": "2612.42588",
+      "version": "v1",
+      "title": "Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation",
+      "authors": [
+        "Liwen Wang",
+        "Xingbo Dong",
+        "Zhe Jin"
+      ],
+      "affiliations": [],
+      "published": "2026-12-26",
+      "published_ts": "2026-12-26T07:04:45Z",
+      "updated": "2026-12-26",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "VLM & Prompt",
+        "Self-Supervised & Pseudo-Label"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 13,
+      "comment": "",
+      "journal_ref": "",
+      "teaser": "Test-time adaptation (TTA) methods for CLIP typically assume a \\emph{closed-vocabulary} setting with a fixed, known label set throughout testing.",
+      "abstract": "Test-time adaptation (TTA) methods for CLIP typically assume a \\emph{closed-vocabulary} setting with a fixed, known label set throughout testing. In real-world deployment, this assumption breaks down due to three failure modes: (i) \\emph{class-bound state lock-in}, preventing transfer to new concepts; (ii) \\emph{open-vocabulary collapse}, where updates over active classes silently degrade unqueried zero-shot alignment; and (iii) \\emph{closed-query blindness}, where out-of-vocabulary (OOV) inputs corrupt adaptation and resist later reactivation. To bridge this gap, we formalize \\textbf{Dynamic Open-Vocabulary TTA (\\setting{})}, an online causal setting with continuously evolving visual distributions, vocabularies, granularities, and OOV concepts, alongside \\textbf{\\bench{}}, a four-track benchmark with a five-dimensional evaluation protocol. Diagnosing collapse via orthogonal subspace geometry, we propose \\textbf{\\ours{}} (\\textbf{S}ubspace-\\textbf{P}reserving \\textbf{A}gnostic \\textbf{R}ectification), which integrates an extreme-value-calibrated OOV gate, orthogonal subspace-preserving manifold rectification, and a label-free $O(1)$-space visual memory for on-demand prototype synthesis. Across CLIP, OpenCLIP, and SigLIP on \\bench{}, \\ours{} achieves state-of-the-art gains of +5.31\\% in online accuracy and +5.56\\% in forward transfer on ImageNet-C, +6.71\\% under BREEDS Coarse$\\to$Fine shifts, and +13.00\\% in Near-OOV $\\text{H-Score}_{\\text{ov}}$, while limiting collapse to -0.16\\% at a constant 1.96~MB memory. Code is available at https://github.com/LiwenWang919/DOV-TTA.",
+      "arxiv_url": "https://arxiv.org/abs/2612.42588",
+      "pdf_url": "https://arxiv.org/pdf/2612.42588",
+      "code_url": "https://github.com/LiwenWang919/DOV-TTA",
+      "project_url": "",
+      "bibtex": "@misc{wang2026beyond,\n  title={Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation},\n  author={Liwen Wang and Xingbo Dong and Zhe Jin},\n  year={2026},\n  eprint={2612.42588},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.42588}\n}",
+      "first_seen_utc": "2026-12-29T08:28:20Z"
+    },
     {
       "id": "2612.40435",
       "version": "v1",
@@ -95,8 +264,8 @@
     },
     {
       "id": "2612.40781",
-      "version": "v1",
-      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+      "version": "v2",
+      "title": "PlayForge: Test-Time Training of Multimodal Agents for Game Creation",
       "authors": [
         "Zheng Zhang",
         "Qi Chai",
@@ -109,7 +278,7 @@
       "affiliations": [],
       "published": "2026-12-22",
       "published_ts": "2026-12-22T10:48:30Z",
-      "updated": "2026-12-22",
+      "updated": "2026-12-28",
       "primary_category": "cs.AI",
       "categories": [
         "cs.AI"
@@ -130,16 +299,14 @@
       "relevance_score": 16,
       "comment": "",
       "journal_ref": "",
-      "teaser": "To overcome these limitations, we present PlayForge, an online test-time training framework for end-to-end game creation across 2D and 3D environments.",
-      "abstract": "Large language model (LLM) agents have shown strong potential in automated game creation. However, existing methods mostly rely on prompt-driven multi-agent pipelines with frozen visual perception and fixed review orders, or static policies trained only before deployment. On an unseen game, even frontier coding loops struggle to locate brief visual bugs in long playtest videos without burning massive token budgets, and often break working features during blind multi-round repair. To overcome these limitations, we present PlayForge, an online test-time training framework for end-to-end game creation across 2D and 3D environments. Starting from a play-guided initial build, PlayRoute performs online MoE router training on a lightweight 3B-active local selector, updating only 0.06% gating weights from agent inspection traces to extract diagnostic frames. ReWire then performs replay-rewarded topology optimization over a learnable attributed review graph, adapting modality connections, preservation directives, and local Python tools without feature regression. Extensive experiments across GameCraft-Bench, retrieval logs, multiple LLM backbones, and 3D tasks with GPT-6.2-Astra show that PlayForge surpasses multi-round unguided coding baselines within a single verification pass while cutting acceptance verification tokens by 27.5% and multimodal verification traffic by 20.3%.",
+      "teaser": "To overcome these limitations, we present PlayForge, an online test-time training framework for game creation across 2D and 3D environments.",
+      "abstract": "Large language model (LLM) agents have shown strong potential in automated game creation. However, existing methods mostly rely on prompt-driven multi-agent pipelines with frozen visual perception and fixed review orders, or static policies trained only before deployment. On an unseen game, even frontier coding loops struggle to locate brief visual bugs in long playtest videos without burning massive token budgets, and often break working features during blind multi-round repair. To overcome these limitations, we present PlayForge, an online test-time training framework for game creation across 2D and 3D environments. Starting from a play-guided initial build, PlayRoute performs online MoE router training on a lightweight 3B-active local selector, updating only 0.06% gating weights from agent inspection traces to extract diagnostic frames. ReWire then performs replay-rewarded topology optimization over a learnable attributed review graph, adapting modality connections, preservation directives, and local Python tools without feature regression. Extensive experiments across GameCraft-Bench, retrieval logs, multiple LLM backbones, and 3D tasks with GPT-6.2-Astra show that PlayForge surpasses multi-round unguided coding baselines within a single verification pass while cutting acceptance verification tokens by 27.5% and multimodal verification traffic by 20.3%.",
       "arxiv_url": "https://arxiv.org/abs/2612.40781",
       "pdf_url": "https://arxiv.org/pdf/2612.40781",
       "code_url": "",
       "project_url": "",
-      "bibtex": "@misc{zhang2026playforge,\n  title={PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation},\n  author={Zheng Zhang and Qi Chai and Yibo Gu and Yezhang Huang and Lu Yang and Zixun Sun and Hao Wang},\n  year={2026},\n  eprint={2612.40781},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.40781}\n}",
-      "first_seen_utc": "2026-12-25T07:45:42Z",
-      "abstract_zh": "大型语言模型（LLM）代理在自动化游戏创建方面显示出强大的潜力。然而，现有的方法主要依赖于提示驱动的多代理管道，具有冻结的视觉感知和固定的审查顺序，或者仅在部署之前训练的静态策略。在看不见的游戏中，即使是前沿编码循环也很难在长游戏测试视频中找到短暂的视觉错误，而无需消耗大量代币预算，并且经常在盲目的多轮修复过程中破坏工作功能。为了克服这些限制，我们推出了 PlayForge，这是一个在线测试时训练框架，用于跨 2D 和 3D 环境进行端到端游戏创建。从游戏引导的初始构建开始，PlayRoute 在轻量级 3B 主动本地选择器上执行在线 MoE 路由器训练，仅更新代理检查跟踪中 0.06% 的门控权重以提取诊断帧。然后，ReWire 在可学习的属性评论图上执行重放奖励拓扑优化，调整模态连接、保存指令和本地 Python 工具，而无需进行特征回归。跨 GameCraft-Bench、检索日志、多个 LLM 主干和使用 GPT-6.2-Astra 的 3D 任务进行的广泛实验表明，PlayForge 在单次验证过程中超越了多轮无引导编码基线，同时将验收验证令牌减少了 27.5%，多模式验证流量减少了 20.3%。",
-      "teaser_zh": "为了克服这些限制，我们推出了 PlayForge，这是一个在线测试时训练框架，用于跨 2D 和 3D 环境进行端到端游戏创建。"
+      "bibtex": "@misc{zhang2026playforge,\n  title={PlayForge: Test-Time Training of Multimodal Agents for Game Creation},\n  author={Zheng Zhang and Qi Chai and Yibo Gu and Yezhang Huang and Lu Yang and Zixun Sun and Hao Wang},\n  year={2026},\n  eprint={2612.40781},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.40781}\n}",
+      "first_seen_utc": "2026-12-25T07:45:42Z"
     },
     {
       "id": "2612.37250",
@@ -278,8 +445,8 @@
     },
     {
       "id": "2612.34865",
-      "version": "v1",
-      "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+      "version": "v2",
+      "title": "When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction",
       "authors": [
         "Linhe Zheng",
         "Zhuolin Zhong",
@@ -289,7 +456,7 @@
       "affiliations": [],
       "published": "2026-12-21",
       "published_ts": "2026-12-21T14:16:11Z",
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
@@ -301,11 +468,11 @@
       "topics": [
         "VLM & Prompt"
       ],
-      "matched_in_title": false,
+      "matched_in_title": true,
       "matched_terms": [
         "test-time adaptation"
       ],
-      "relevance_score": 3,
+      "relevance_score": 13,
       "comment": "20 pages (9 main + 11 appendix), 6 figures, 17 tables. Code: https://github.com/linhe417/cag-nest",
       "journal_ref": "",
       "teaser": "Test-time adaptation (TTA) helps on average but often hurts: applied always, published TTA methods lower accuracy on up to 92% of corruption domains, and without target labels nobody can tell when.",
@@ -314,7 +481,7 @@
       "pdf_url": "https://arxiv.org/pdf/2612.34865",
       "code_url": "https://github.com/linhe417/cag-nest",
       "project_url": "",
-      "bibtex": "@misc{zheng2026when,\n  title={When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set},\n  author={Linhe Zheng and Zhuolin Zhong and Ziyan Chen and Yanjun Li},\n  year={2026},\n  eprint={2612.34865},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.34865}\n}",
+      "bibtex": "@misc{zheng2026when,\n  title={When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction},\n  author={Linhe Zheng and Zhuolin Zhong and Ziyan Chen and Yanjun Li},\n  year={2026},\n  eprint={2612.34865},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.34865}\n}",
       "first_seen_utc": "2026-12-24T07:31:52Z",
       "abstract_zh": "测试时自适应 (TTA) 平均而言会有所帮助，但往往会带来伤害：始终应用已发布的 TTA 方法，在高达 92% 的腐败域上降低了准确性，而且如果没有目标标签，没有人可以判断何时发生。我们研究部署决策本身：是否应该在该批次上使用无标签更新，以及在哪些点上？更新仅更改其翻转集上的预测，与已部署的模型不一致；翻转集被观察，只观察它的翻转如何分成校正和错误。 CAG-Nest 从标记的移位域中学习这种分割，仅对预期为校正的翻转应用更新，并通过域上的共形预测来校准决策，因此，在校准和部署域的可交换性下，它比最多 $α$ 部分新域上的部署模型更糟糕，无论学习的分割是什么。在具有 10 种 TTA 方法或 9 种学习率的 CIFAR-10-C、CIFAR-100-C 和 ImageNet-C 上，CAG-Nest 将危害率保持在 0-7%，并且在未见的损坏类型上，比 9 个无标签基线中最好的基线高出 1.5-4.9 个点，以及使用测试标签或每个域 300 个标签的 A/B 测试选择的任何单个更新。一个更简单的逐点增益回归器的性能与 CAG-Nest 相差 0.2 点以内，这表明学习翻转以保留是大部分改进的原因。使用 ResNet-50，CAG-Nest 在保留的自然偏移上保持低于 $α$，对于人口普查数据、ViT 以及单图像和连续流也是如此，但当标记的偏移与部署偏移不同时，它会失败，就像保留组上的零样本 CLIP 一样； 108 份预登记支票中有 98 份通过。",
       "teaser_zh": "测试时自适应 (TTA) 平均而言会有所帮助，但往往会带来伤害：始终应用已发布的 TTA 方法，在高达 92% 的腐败域上降低了准确性，而且如果没有目标标签，没有人可以判断何时发生。"
@@ -1042,7 +1209,7 @@
     },
     {
       "id": "2612.24945",
-      "version": "v2",
+      "version": "v3",
       "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
       "authors": [
         "Dwarikanath Mahapatra",
@@ -1057,7 +1224,7 @@
       "affiliations": [],
       "published": "2026-12-15",
       "published_ts": "2026-12-15T17:31:46Z",
-      "updated": "2026-12-21",
+      "updated": "2026-12-25",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
@@ -1073,7 +1240,7 @@
         "test-time adaptation"
       ],
       "relevance_score": 13,
-      "comment": "38 pages, 16 figures",
+      "comment": "38 pages, 16 figures. Corrected plotting errors, including seed variability in Figure 3",
       "journal_ref": "",
       "teaser": "Test-time adaptation (TTA) must cope with conditions that disappear and return.",
       "abstract": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require input-dependent routing. We propose ENGRAM, a plug-in associative memory that recalls earlier adaptations without changing the host objective. For each test batch, a visual style descriptor retrieves a linear combination of shared parameter-adjustment directions learned online. After adaptation, an error-correcting write updates memory while a compensating residual retains adjustments not yet reproduced by the read, preserving the adapted parameters exactly. We bound parameter error when conditions return and show how descriptor similarity and memory capacity affect recall. Experiments span image corruptions (ImageNet-C, CIFAR-10/100-C), style shifts (DomainNet-126, PACS), and semantic segmentation (Cityscapes to ACDC) under recurring and evolving shifts. In recurring corruption tests, ENGRAM improves over matched expert-based baselines in 26 of 30 comparisons and attains the lowest final error in all six settings, including 27.2% on CIFAR-100-C. With LoRA adaptation, it improves ACDC segmentation by 2.7 mIoU points over the matched expert baseline at comparable computation and peak GPU memory, while sustaining recall over 100 recurrences and transferring to unseen corruptions without further adaptation.",
