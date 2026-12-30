@@ -1,11 +1,173 @@
 {
   "meta": {
-    "last_synced_utc": "2026-12-29T08:28:20Z",
-    "total_papers": 141,
-    "latest_published_date": "2026-12-28",
-    "last_run_new_count": 4
+    "last_synced_utc": "2026-12-30T08:03:17Z",
+    "total_papers": 146,
+    "latest_published_date": "2026-12-29",
+    "last_run_new_count": 5
   },
   "papers": [
+    {
+      "id": "2612.46136",
+      "version": "v1",
+      "title": "Do Not Cross the Boundary: Within-Class Whitening for Test-Time Adaptation",
+      "authors": [
+        "Mansoo Jung",
+        "Youngwook Kim",
+        "Jungwoo Lee"
+      ],
+      "affiliations": [],
+      "published": "2026-12-29",
+      "published_ts": "2026-12-29T07:48:26Z",
+      "updated": "2026-12-29",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Domain & Task Shift"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 13,
+      "comment": "Accepted as a conference paper at ICLR 2027",
+      "journal_ref": "",
+      "teaser": "Test-time adaptation (TTA) recalibrates a deployed model under domain shift using only unlabeled test data, and recent methods have substantially improved the robustness of such models.",
+      "abstract": "Test-time adaptation (TTA) recalibrates a deployed model under domain shift using only unlabeled test data, and recent methods have substantially improved the robustness of such models. However, most existing TTA methods adjust only class-agnostic statistics and overlook the distortion of the feature distribution within each class. Concretely, domain shift elongates the covariance of each class, but existing TTA methods leave it elongated even after adaptation, which can cause some samples to cross the decision boundary and thus remain misclassified. To mitigate this, we propose Within-Class Whitening (WCW), a plug-in method that whitens the penultimate features with the class-averaged within-class covariance, without backpropagation or pre-computed source statistics. We analyze the family of affine feature transformations, design WCW to make the class-averaged within-class covariance isotropic, and verify that it decreases the probability of crossing the decision boundary, both in its theoretical upper bound and in measurement. We also identify that restricting the whitening scope to the within-class component avoids the implicit injection of a uniform class prior caused by the rearrangement of the class means. Extensive experiments on various datasets, backbones, and adaptation scenarios show that WCW consistently improves representative parameter-updating TTA methods, outperforms existing TTA plug-ins in most cases, and substantially stabilizes the adaptation procedure. The source code is publicly available at https://github.com/delta6189/Within-Class-Whitening-for-Test-Time-Adaptation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.46136",
+      "pdf_url": "https://arxiv.org/pdf/2612.46136",
+      "code_url": "https://github.com/delta6189/Within-Class-Whitening-for-Test-Time-Adaptation",
+      "project_url": "",
+      "bibtex": "@misc{jung2026not,\n  title={Do Not Cross the Boundary: Within-Class Whitening for Test-Time Adaptation},\n  author={Mansoo Jung and Youngwook Kim and Jungwoo Lee},\n  year={2026},\n  eprint={2612.46136},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.46136}\n}",
+      "first_seen_utc": "2026-12-30T08:03:17Z"
+    },
+    {
+      "id": "2612.46131",
+      "version": "v1",
+      "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
+      "authors": [
+        "Thanadon Piboonthummasak"
+      ],
+      "affiliations": [],
+      "published": "2026-12-29",
+      "published_ts": "2026-12-29T07:43:08Z",
+      "updated": "2026-12-29",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Domain & Task Shift"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 3,
+      "comment": "19 pages, 13 figures, 10 tables. Code and results: https://github.com/Sporkboys/medsam-vessel-generalization",
+      "journal_ref": "",
+      "teaser": "We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used.",
+      "abstract": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), LoRA MedSAM had a higher clDice than the U-Net that received the image and a vesselness map (difference 0.039, 95% CI 0.035 to 0.042). Frozen MedSAM was slightly higher in clDice than this U-Net (0.005, 0.003 to 0.008), but lower in Dice. We then found that resizing had broken the HRF labels. Scoring against the full-size labels gave the same conclusions. An image-only U-Net was stronger than the U-Net with the map. It came within 0.003 clDice of LoRA MedSAM on average over the other three external datasets, but was 0.030 lower on HRF, and it was about 35 times faster. We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used. The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
+      "arxiv_url": "https://arxiv.org/abs/2612.46131",
+      "pdf_url": "https://arxiv.org/pdf/2612.46131",
+      "code_url": "https://github.com/Sporkboys/medsam-vessel-generalization",
+      "project_url": "",
+      "bibtex": "@misc{piboonthummasak2026frozen,\n  title={Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets},\n  author={Thanadon Piboonthummasak},\n  year={2026},\n  eprint={2612.46131},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.46131}\n}",
+      "first_seen_utc": "2026-12-30T08:03:17Z"
+    },
+    {
+      "id": "2612.46050",
+      "version": "v1",
+      "title": "Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning",
+      "authors": [
+        "Jianghao Wu",
+        "Weiqiang Wang",
+        "Daniel F. Schmidt",
+        "Jianfei Cai",
+        "Yasmeen George"
+      ],
+      "affiliations": [
+        "Monash University"
+      ],
+      "published": "2026-12-29",
+      "published_ts": "2026-12-29T06:47:45Z",
+      "updated": "2026-12-29",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Self-Supervised & Pseudo-Label",
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 3,
+      "comment": "Under review",
+      "journal_ref": "",
+      "teaser": "We propose RCTS, a reflection-conditioned teacher-student framework for label-free test-time reasoning adaptation.",
+      "abstract": "Test-time reinforcement learning aims to adapt large language models on unlabeled queries using only self-generated reasoning trajectories. This setting is attractive when ground-truth labels, executable verifiers, or trusted reward models are unavailable, but it also makes the learning signal fragile. Existing self-consistency-based objectives often use the same query-only rollouts both to define pseudo-rewards and to receive updates, which can turn unreliable agreement into overconfident supervision. Moreover, standard policy-gradient objectives apply a trajectory-level advantage to all tokens, despite the fact that only a subset of tokens is likely to determine the final answer. We propose RCTS, a reflection-conditioned teacher-student framework for label-free test-time reasoning adaptation. RCTS uses a single policy snapshot in two contextual roles: query-only student rollouts reveal the model's initial behavior, while reflection-conditioned teacher rollouts provide a structured reference. From the teacher rollouts, RCTS constructs a teacher-weighted answer distribution that assigns soft consistency scores to student trajectories. It further introduces Cross-Group Token Divergence to select student tokens that most differ from the reflection-conditioned teacher distribution. The final update applies mask-selective GRPO only to selected query-only student tokens, regularized by a KL anchor to the base policy. Experiments across mathematical reasoning and knowledge-intensive QA show that RCTS consistently improves the frozen models and is competitive with representative label-free test-time adaptation baselines.",
+      "arxiv_url": "https://arxiv.org/abs/2612.46050",
+      "pdf_url": "https://arxiv.org/pdf/2612.46050",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{wu2026reflection,\n  title={Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning},\n  author={Jianghao Wu and Weiqiang Wang and Daniel F. Schmidt and Jianfei Cai and Yasmeen George},\n  year={2026},\n  eprint={2612.46050},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.46050}\n}",
+      "first_seen_utc": "2026-12-30T08:03:17Z"
+    },
+    {
+      "id": "2612.45803",
+      "version": "v1",
+      "title": "TRIAGE: Deciding Where to Act under Distribution Shift without Target Labels in Wearable Activity Recognition",
+      "authors": [
+        "Yang Liu",
+        "YuXiang Liu",
+        "Xin Xu"
+      ],
+      "affiliations": [],
+      "published": "2026-12-29",
+      "published_ts": "2026-12-29T02:40:22Z",
+      "updated": "2026-12-29",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Entropy Minimization"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation"
+      ],
+      "relevance_score": 3,
+      "comment": "6 pages, 2 figures, 1 table. Submitted to ESANN 2027 (European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning)",
+      "journal_ref": "",
+      "teaser": "8 for shift-based selection, reaches a mean gain similar to test-time adaptation with Tent and adds 4.3 points on top of it.",
+      "abstract": "Wearable activity recognition models degrade when deployed on a new device or body position. Shift detectors reveal which input components have changed, but not which changes harm the model, so suppressing the most shifted components can discard useful information. We propose TRIAGE, a framework that decides without target labels which spectral input components to suppress before a frozen classifier. A risk decomposition shows that a suppression helps only if it removes more shift penalty than source information; TRIAGE approximates the former with a target information-maximisation score, estimates the latter on source validation data, and selects components greedily or abstains. Across three datasets and 14 cross-device and cross-position transfers, TRIAGE raises macro-F1 by 11.8 points without updating any parameter, loses over 0.5 points in 2 of 42 runs vs. 8 for shift-based selection, reaches a mean gain similar to test-time adaptation with Tent and adds 4.3 points on top of it. Nearly all of its gain stems from accelerometer DC (gravity, sensor offset).",
+      "arxiv_url": "https://arxiv.org/abs/2612.45803",
+      "pdf_url": "https://arxiv.org/pdf/2612.45803",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{liu2026triage,\n  title={TRIAGE: Deciding Where to Act under Distribution Shift without Target Labels in Wearable Activity Recognition},\n  author={Yang Liu and YuXiang Liu and Xin Xu},\n  year={2026},\n  eprint={2612.45803},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.45803}\n}",
+      "first_seen_utc": "2026-12-30T08:03:17Z"
+    },
     {
       "id": "2612.44892",
       "version": "v1",
@@ -47,6 +209,48 @@
       "project_url": "",
       "bibtex": "@misc{gao2026learning,\n  title={Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation},\n  author={Yachen Gao and Kengyi Wang and Wenxiao Wu and Yanwei Fu and Xinwei Sun},\n  year={2026},\n  eprint={2612.44892},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.44892}\n}",
       "first_seen_utc": "2026-12-29T08:28:20Z"
+    },
+    {
+      "id": "2612.45357",
+      "version": "v1",
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "authors": [
+        "Jeremias Shadbolt",
+        "Henri Hansen",
+        "Juho Kanniainen"
+      ],
+      "affiliations": [],
+      "published": "2026-12-28",
+      "published_ts": "2026-12-28T18:49:10Z",
+      "updated": "2026-12-28",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "cs.AI"
+      ],
+      "tracks": [
+        "tta",
+        "ttt"
+      ],
+      "topics": [
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation",
+        "test-time training"
+      ],
+      "relevance_score": 6,
+      "comment": "36 pages, 7 figures, including supplementary material",
+      "journal_ref": "",
+      "teaser": "At short event-time horizons, the compact intraday state outperforms both stateless models and test-time training; whether test-time adaptation shows improvement at wall-clock horizons remains open.",
+      "abstract": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines discrete embeddings with continuous residuals, and compare it with a LOBERT-style joint-vocabulary encoding and a DeepLOB-style raw order book tensor. To isolate memory, we fix RISTO and compare eight models, from stateless attention and recurrence to cross-window stateful recurrence, attention-based retrieval, and four test-time-training neural memories. RISTO is the best calibrated representation under both models. It outperforms the raw book, and on the LSTM, it retains an advantage when the raw book is given the same event fields. Against the LOBERT-style encoding, it is level at low confidence, more discriminative from confidence 0.6 upward, and lower in expected calibration error (ECE). Carrying a recurrent state through the trading day makes an LSTM more discriminative in every asset and horizon and better calibrated on aggregate, within 1% of the stateless LSTM's latency. The test-time-training models are 7-25x slower, have higher ECE than every baseline, and trail the stateful LSTM by 0.046-0.072 macro-F1. At short event-time horizons, the compact intraday state outperforms both stateless models and test-time training; whether test-time adaptation shows improvement at wall-clock horizons remains open.",
+      "arxiv_url": "https://arxiv.org/abs/2612.45357",
+      "pdf_url": "https://arxiv.org/pdf/2612.45357",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{shadbolt2026risto,\n  title={RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction},\n  author={Jeremias Shadbolt and Henri Hansen and Juho Kanniainen},\n  year={2026},\n  eprint={2612.45357},\n  archivePrefix={arXiv},\n  primaryClass={cs.CE},\n  url={https://arxiv.org/abs/2612.45357}\n}",
+      "first_seen_utc": "2026-12-30T08:03:17Z"
     },
     {
       "id": "2612.45107",
