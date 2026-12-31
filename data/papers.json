@@ -1,11 +1,54 @@
 {
   "meta": {
-    "last_synced_utc": "2026-12-30T08:03:17Z",
-    "total_papers": 146,
-    "latest_published_date": "2026-12-29",
-    "last_run_new_count": 5
+    "last_synced_utc": "2026-12-31T08:03:23Z",
+    "total_papers": 148,
+    "latest_published_date": "2026-12-30",
+    "last_run_new_count": 2
   },
   "papers": [
+    {
+      "id": "2612.48634",
+      "version": "v1",
+      "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+      "authors": [
+        "Yuan Zhuang",
+        "Robert P. Trevino",
+        "Dan Klarman",
+        "Dongjin Song",
+        "Fei Miao",
+        "Xiaodong Liu"
+      ],
+      "affiliations": [],
+      "published": "2026-12-30",
+      "published_ts": "2026-12-30T15:23:28Z",
+      "updated": "2026-12-30",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "tracks": [
+        "ttt"
+      ],
+      "topics": [
+        "Fast-Weight & LLM TTT"
+      ],
+      "matched_in_title": true,
+      "matched_terms": [
+        "test-time training"
+      ],
+      "relevance_score": 13,
+      "comment": "Accepted at ICLR 2027",
+      "journal_ref": "",
+      "teaser": "Test-time training (TTT) models store information from long contexts by updating fast weights during inference.",
+      "abstract": "Test-time training (TTT) models store information from long contexts by updating fast weights during inference. Common implementations process every chunk at full depth, even when much of the context repeats. We introduce AdaWrite, a parameter-efficient method that reduces the cost of context processing, or prefill. AdaWrite learns how many layers of a frozen TTT backbone to run for each updating chunk. An early exit skips deeper layers and leaves their fast states unchanged. We first train intermediate readouts, then train the router with a detached full-depth teacher and a penalty on computation. On LaCT, AdaWrite achieves its largest measured prefill speedup on S-NIAH-1, a retrieval task with repetitive filler. Retrieval accuracy improves beyond the training context length but falls on shorter inputs. The router concentrates deep writes near the needle without supervision on its location. Replaying the learned writes at full depth preserves nearly all of the mean retrieval gain. On other retrieval tasks and natural text, the router uses more layers and achieves quality close to the full-depth baseline. Experiments on TTT-E2E show modest computational savings with a different memory update rule.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48634",
+      "pdf_url": "https://arxiv.org/pdf/2612.48634",
+      "code_url": "",
+      "project_url": "",
+      "bibtex": "@misc{zhuang2026adawrite,\n  title={AdaWrite: Adaptive Write Depth Routing for Test-Time Training},\n  author={Yuan Zhuang and Robert P. Trevino and Dan Klarman and Dongjin Song and Fei Miao and Xiaodong Liu},\n  year={2026},\n  eprint={2612.48634},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.48634}\n}",
+      "first_seen_utc": "2026-12-31T08:03:23Z"
+    },
     {
       "id": "2612.46136",
       "version": "v1",
@@ -45,6 +88,48 @@
       "project_url": "",
       "bibtex": "@misc{jung2026not,\n  title={Do Not Cross the Boundary: Within-Class Whitening for Test-Time Adaptation},\n  author={Mansoo Jung and Youngwook Kim and Jungwoo Lee},\n  year={2026},\n  eprint={2612.46136},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.46136}\n}",
       "first_seen_utc": "2026-12-30T08:03:17Z"
+    },
+    {
+      "id": "2612.47253",
+      "version": "v1",
+      "title": "FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability",
+      "authors": [
+        "Deyu Chen",
+        "Guohao Chen",
+        "Shuaicheng Niu",
+        "Qing Du",
+        "Mingkui Tan"
+      ],
+      "affiliations": [],
+      "published": "2026-12-29",
+      "published_ts": "2026-12-29T19:14:23Z",
+      "updated": "2026-12-29",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "tracks": [
+        "tta"
+      ],
+      "topics": [
+        "Domain & Task Shift"
+      ],
+      "matched_in_title": false,
+      "matched_terms": [
+        "test-time adaptation",
+        "fully / continual / online test-time"
+      ],
+      "relevance_score": 4,
+      "comment": "Accepted at AAAI 2027. Code: https://github.com/Davy-Chendy/FATE",
+      "journal_ref": "",
+      "teaser": "Source-free test-time adaptation (TTA) could close this gap, yet existing objectives are tied to task-specific outputs, confidence rules, or augmentation assumptions, making them hard to reuse across classification,...",
+      "abstract": "Vision foundation models (VFMs) transfer well across tasks, but they still fail under unforeseen distribution shifts. Source-free test-time adaptation (TTA) could close this gap, yet existing objectives are tied to task-specific outputs, confidence rules, or augmentation assumptions, making them hard to reuse across classification, detection, depth estimation, and other VFM applications. We present FATE: Foundation-model Adaptation with Task-aligned intErfaces. Our key insight is that stochastic depth can be turned from a training regularizer into a task-agnostic test-time learning signal. By keeping stochastic depth active during downstream finetuning, each sampled path becomes a task-trained probe. At test time, disagreement between the full path and a sampled path reveals sensitivity to the target shift. FATE converts heterogeneous task outputs into comparable task-aligned distributions and minimizes a unified detached anchor-to-probe KL objective, adapting shared VFM parameters for subsequent full-path predictions. Our analysis shows how source preparation controls cross-path mismatch and identifies FATE--target gradient alignment as a condition for local improvement. Across 4 VFMs, 4 downstream tasks, and 106 domain shifts, FATE demonstrates a unified and effective test-time learning capability for vision foundation models.",
+      "arxiv_url": "https://arxiv.org/abs/2612.47253",
+      "pdf_url": "https://arxiv.org/pdf/2612.47253",
+      "code_url": "https://github.com/Davy-Chendy/FATE",
+      "project_url": "",
+      "bibtex": "@misc{chen2026fate,\n  title={FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability},\n  author={Deyu Chen and Guohao Chen and Shuaicheng Niu and Qing Du and Mingkui Tan},\n  year={2026},\n  eprint={2612.47253},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.47253}\n}",
+      "first_seen_utc": "2026-12-31T08:03:23Z"
     },
     {
       "id": "2612.46131",
@@ -254,7 +339,7 @@
     },
     {
       "id": "2612.45107",
-      "version": "v1",
+      "version": "v2",
       "title": "MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval",
       "authors": [
         "Yihang Zou",
@@ -262,6 +347,7 @@
         "Chunmei Qing",
         "Ruixi Liang",
         "Haichuan Wei",
+        "Yi He",
         "Gao Wu",
         "Wanxiang Luo",
         "Haodong Li",
@@ -271,7 +357,7 @@
       "affiliations": [],
       "published": "2026-12-28",
       "published_ts": "2026-12-28T16:29:49Z",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
@@ -295,7 +381,7 @@
       "pdf_url": "https://arxiv.org/pdf/2612.45107",
       "code_url": "",
       "project_url": "",
-      "bibtex": "@misc{zou2026montagebridge,\n  title={MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval},\n  author={Yihang Zou and Junpeng Tan and Chunmei Qing and Ruixi Liang and Haichuan Wei and Gao Wu and Wanxiang Luo and Haodong Li and Xiangmin Xu and Yefeng Zheng},\n  year={2026},\n  eprint={2612.45107},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.45107}\n}",
+      "bibtex": "@misc{zou2026montagebridge,\n  title={MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval},\n  author={Yihang Zou and Junpeng Tan and Chunmei Qing and Ruixi Liang and Haichuan Wei and Yi He and Gao Wu and Wanxiang Luo and Haodong Li and Xiangmin Xu and Yefeng Zheng},\n  year={2026},\n  eprint={2612.45107},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.45107}\n}",
       "first_seen_utc": "2026-12-29T08:28:20Z"
     },
     {
