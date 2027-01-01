@@ -261,13 +261,233 @@ window.TOPIC_TAXONOMY = [
 ];
 
 window.DAILY_META = {
-  "last_synced_utc": "2026-12-31T08:03:23Z",
-  "total_papers": 148,
-  "latest_published_date": "2026-12-30",
-  "last_run_new_count": 2
+  "last_synced_utc": "2027-01-01T08:34:20Z",
+  "total_papers": 153,
+  "latest_published_date": "2026-12-31",
+  "last_run_new_count": 5
 };
 
 window.PAPERS_DATA = [
+  {
+    "id": "2612.50682",
+    "version": "v1",
+    "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+    "authors": [
+      "Jian Liu",
+      "Shujuan Chen",
+      "Jian Xiao",
+      "Junyao Song",
+      "Yuchang Zhu",
+      "Na Zhao"
+    ],
+    "affiliations": [],
+    "published": "2026-12-31",
+    "published_ts": "2026-12-31T15:21:18Z",
+    "updated": "2026-12-31",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 13,
+    "comment": "8 pages, 4 figures",
+    "journal_ref": "",
+    "teaser": "To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation.",
+    "abstract": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation. Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation. During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations. Extensive benchmark tests and real-world robotic manipulation demonstrate improved accuracy and robustness during action generation. Project Page: https://cnjianliu.github.io/PoseAdapt/.",
+    "arxiv_url": "https://arxiv.org/abs/2612.50682",
+    "pdf_url": "https://arxiv.org/pdf/2612.50682",
+    "code_url": "",
+    "project_url": "https://cnjianliu.github.io/PoseAdapt/",
+    "bibtex": "@misc{liu2026poseadapt,\n  title={PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation},\n  author={Jian Liu and Shujuan Chen and Jian Xiao and Junyao Song and Yuchang Zhu and Na Zhao},\n  year={2026},\n  eprint={2612.50682},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.50682}\n}",
+    "first_seen_utc": "2027-01-01T08:34:20Z",
+    "abstract_zh": "模仿学习在机器人操作方面显示出了巨大的潜力，但其部署仍然受到几何指导不足和对分布变化的鲁棒性较差的限制。现有的 3D 视觉运动策略通常直接从当前场景点云生成动作块，而不需要捕获机器人和目标对象之间的全局几何关系的明确的操作相关条件。因此，局部合理的预测可能会导致全局不稳定的行动轨迹。此外，收集真实世界的演示成本高昂，而且所得的训练数据通常仅涵盖狭窄范围的机器人对象配置，从而导致分布外评估下的性能大幅下降。为了解决这些限制，我们提出了一种具有测试时自适应能力的姿势条件视觉运动策略。我们的框架首先估计以对象为中心的 6DoF 姿势作为稀疏但关键的几何表示，然后将其作为显式条件注入到视觉运动策略中，从而提供与任务相关的指导，指导在何处操纵和促进几何感知动作的生成。在部署过程中，我们通过测试时优化进一步在线调整策略，使其能够适应看不见的机器人对象配置和环境变化。广泛的基准测试和现实世界的机器人操作证明了动作生成过程中准确性和鲁棒性的提高。项目页面：https://cnjianliu.github.io/PoseAdapt/。",
+    "teaser_zh": "为了解决这些限制，我们提出了一种具有测试时自适应能力的姿势条件视觉运动策略。"
+  },
+  {
+    "id": "2612.50590",
+    "version": "v1",
+    "title": "The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training",
+    "authors": [
+      "Yakov Golovanev",
+      "Anastasiia Chaikova",
+      "Hassan Jbara",
+      "Volker Tresp",
+      "Yunpu Ma"
+    ],
+    "affiliations": [],
+    "published": "2026-12-31",
+    "published_ts": "2026-12-31T14:32:41Z",
+    "updated": "2026-12-31",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "tracks": [
+      "ttt"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time training"
+    ],
+    "relevance_score": 13,
+    "comment": "27 pages, 8 figures, 12 tables. Code will be available at https://github.com/yaggg/stability-aware-ttt",
+    "journal_ref": "",
+    "teaser": "Recent recurrent models, such as TTT and Titans, frame their state update as test-time optimization, achieving strong performance but lacking a theoretical understanding of how their internal optimizer configuration...",
+    "abstract": "Recent recurrent models, such as TTT and Titans, frame their state update as test-time optimization, achieving strong performance but lacking a theoretical understanding of how their internal optimizer configuration affects model quality. We analyze the convergence of the internal optimizers underlying these models, comparing gradient descent and momentum variants, characterizing how chunk size constrains the stable learning rate range, and revealing a direct connection between optimizer convergence properties and downstream model performance. This enables optimizer-informed architecture design, where model configurations are guided by theoretical stability guarantees rather than empirical search. Imposed on each chunk, these guarantees give the stability-aware step, an internal learning rate computed from the keys of the chunk, which matches or outperforms the best value found by grid search in language modeling, for both optimizers, with and without the decay gate, at every chunk size. We validate these findings on synthetic tasks and language modeling at 370M parameters, showing that the predicted stability landscapes match real pretraining behavior and establishing convergence analysis as a practical tool for designing future TTT-based recurrent models.",
+    "arxiv_url": "https://arxiv.org/abs/2612.50590",
+    "pdf_url": "https://arxiv.org/pdf/2612.50590",
+    "code_url": "https://github.com/yaggg/stability-aware-ttt",
+    "project_url": "",
+    "bibtex": "@misc{golovanev2026optimizer,\n  title={The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training},\n  author={Yakov Golovanev and Anastasiia Chaikova and Hassan Jbara and Volker Tresp and Yunpu Ma},\n  year={2026},\n  eprint={2612.50590},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.50590}\n}",
+    "first_seen_utc": "2027-01-01T08:34:20Z",
+    "abstract_zh": "最近的循环模型，例如 TTT 和 Titans，将其状态更新框架为测试时优化，实现了强大的性能，但缺乏对其内部优化器配置如何影响模型质量的理论理解。我们分析了这些模型背后的内部优化器的收敛性，比较了梯度下降和动量变体，描述了块大小如何限制稳定的学习率范围，并揭示了优化器收敛特性和下游模型性能之间的直接联系。这使得优化器知情的架构设计成为可能，其中模型配置由理论稳定性保证而不是经验搜索指导。这些保证施加在每个块上，提供了稳定性感知步骤，即根据块的键计算出的内部学习率，对于每个块大小的两个优化器（无论是否有衰减门），该学习率都匹配或优于语言建模中网格搜索找到的最佳值。我们在 370M 参数的综合任务和语言建模上验证了这些发现，表明预测的稳定性景观与真实的预训练行为相匹配，并将收敛分析建立为设计未来基于 TTT 的循环模型的实用工具。",
+    "teaser_zh": "最近的循环模型，例如 TTT 和 Titans，将其状态更新框架为测试时优化，实现了强大的性能，但缺乏对其内部优化器配置如何的理论理解......"
+  },
+  {
+    "id": "2612.49853",
+    "version": "v1",
+    "title": "Towards Unbiased Test-Time Adaptation for Vision-Language Models",
+    "authors": [
+      "Jiuzheng Yang",
+      "Shuaifeng Li",
+      "Jie Gui",
+      "Xin Gong"
+    ],
+    "affiliations": [],
+    "published": "2026-12-31",
+    "published_ts": "2026-12-31T05:57:27Z",
+    "updated": "2026-12-31",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "VLM & Prompt",
+      "Online Stream",
+      "Fast-Weight & LLM TTT"
+    ],
+    "matched_in_title": true,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 13,
+    "comment": "24 pages, 4 figures",
+    "journal_ref": "",
+    "teaser": "Statistics-based test-time adaptation (TTA) provides an efficient way to adapt vision-language models (VLMs) by summarizing test streams into fixed-size class statistics without backpropagation or instance storage.",
+    "abstract": "Statistics-based test-time adaptation (TTA) provides an efficient way to adapt vision-language models (VLMs) by summarizing test streams into fixed-size class statistics without backpropagation or instance storage. However, there are two limitations in this paradigm. First, persistent class-wise prediction preferences can repeatedly misallocate incoming features, leading to prediction-biased accumulation in the class states. Second, additive feature aggregation can retain class-shared components, leading to classifier homogenization even under correct class allocation. To address these issues, we propose \\textit{\\textbf{U}nbiased \\textbf{T}est-Time \\textbf{A}daptation} (\\textbf{\\method{}}), which jointly regulates class allocation and classifier construction. Specifically, to mitigate prediction-biased accumulation, a \\textit{History-Guided Allocation Debiasing} mechanism is designed to regulate class allocation using historical class responses, thereby reducing allocation errors in the accumulated class states. Furthermore, to alleviate classifier homogenization, we introduce an \\textit{Activity-Conditioned Classifier Construction} strategy to reweight accumulated class states according to stream-wide coordinate activity, which limits shared-component dominance and preserves class-specific distinctions. Extensive experiments demonstrate strong adaptation performance across multiple settings while preserving 95\\% of zero-shot CLIP throughput on large-scale ImageNet-1K. Moreover, the proposed components can serve as lightweight plug-ins for existing statistics-based TTA methods.",
+    "arxiv_url": "https://arxiv.org/abs/2612.49853",
+    "pdf_url": "https://arxiv.org/pdf/2612.49853",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{yang2026unbiased,\n  title={Towards Unbiased Test-Time Adaptation for Vision-Language Models},\n  author={Jiuzheng Yang and Shuaifeng Li and Jie Gui and Xin Gong},\n  year={2026},\n  eprint={2612.49853},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.49853}\n}",
+    "first_seen_utc": "2027-01-01T08:34:20Z",
+    "abstract_zh": "基于统计的测试时自适应 (TTA) 通过将测试流汇总为固定大小的类统计数据，无需反向传播或实例存储，提供了一种适应视觉语言模型 (VLM) 的有效方法。然而，这种范式有两个限制。首先，持续的类预测偏好可能会反复错误分配传入的特征，导致类状态中出现预测偏差的累积。其次，加性特征聚合可以保留类共享组件，即使在正确的类分配下也会导致分类器同质化。为了解决这些问题，我们提出 \\textit{\\textbf{U}nbiased \\textbf{T}est-Time \\textbf{A}daptation} (\\textbf{\\method{}})，它共同调节类分配和分类器构造。具体来说，为了减轻预测偏差的累积，设计了一种 \\textit{历史引导分配去偏} 机制来使用历史类别响应来调节类别分配，从而减少累积类别状态中的分配错误。此外，为了减轻分类器同质化，我们引入了 \\textit{Activity-Conditioned Classifier Construction} 策略来根据流范围的坐标活动重新加权累积的类状态，这限制了共享组件的主导地位并保留了特定于类的区别。大量实验证明了跨多种设置的强大适应性能，同时在大规模 ImageNet-1K 上保留了 95% 的零样本 CLIP 吞吐量。此外，所提出的组件可以作为现有基于统计的 TTA 方法的轻量级插件。",
+    "teaser_zh": "基于统计的测试时自适应 (TTA) 通过将测试流汇总为固定大小的类统计数据，无需反向传播或实例存储，提供了一种适应视觉语言模型 (VLM) 的有效方法。"
+  },
+  {
+    "id": "2612.50049",
+    "version": "v1",
+    "title": "TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation",
+    "authors": [
+      "YiPeng Chen",
+      "Zhichao Ye",
+      "Xiaoyu Zhang",
+      "Donghui Shen",
+      "Chaoran Tian",
+      "Zhenzhou Fan",
+      "Guofeng Zhang",
+      "Haomin Liu"
+    ],
+    "affiliations": [],
+    "published": "2026-12-31",
+    "published_ts": "2026-12-31T08:27:36Z",
+    "updated": "2026-12-31",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "tracks": [
+      "ttt"
+    ],
+    "topics": [
+      "Domain & Task Shift"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time training"
+    ],
+    "relevance_score": 3,
+    "comment": "18 pages, 14 figures, including supplementary material. Project page: https://inspatio.github.io/ttt-scene/",
+    "journal_ref": "",
+    "teaser": "We introduce TTT-Scene, a scene memory method that combines persistent test-time training (TTT) states with retrieval-based history attention to retain details of generated scenes and dynamic subjects.",
+    "abstract": "Real-time interactive exploration from a reference image or video requires persistent scene memory to preserve generated content as the camera moves away and returns. Existing memory mechanisms can still alter previously generated objects, layouts, and appearances upon revisiting, even when relevant historical observations remain accessible. We introduce TTT-Scene, a scene memory method that combines persistent test-time training (TTT) states with retrieval-based history attention to retain details of generated scenes and dynamic subjects. TTT continually accumulates scene information in fixed-size states, while history attention retrieves earlier generated frames under a fixed budget based on camera-frustum coverage. The two pathways jointly refine features at every generator layer. With four-step distillation, TTT-Scene enables real-time exploration of static and dynamic scenes conditioned on reference images or videos. Saved TTT states and generated frames support subsequent revisits and can be shared with other users for independent exploration of the same scene. On a scene-revisiting benchmark constructed from the RealEstate10K test split with three types of camera trajectories, TTT-Scene outperforms ten evaluated baselines on all four aggregate revisit-consistency metrics, with controlled ablations supporting its memory design.",
+    "arxiv_url": "https://arxiv.org/abs/2612.50049",
+    "pdf_url": "https://arxiv.org/pdf/2612.50049",
+    "code_url": "",
+    "project_url": "https://inspatio.github.io/ttt-scene/",
+    "bibtex": "@misc{chen2026ttt,\n  title={TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation},\n  author={YiPeng Chen and Zhichao Ye and Xiaoyu Zhang and Donghui Shen and Chaoran Tian and Zhenzhou Fan and Guofeng Zhang and Haomin Liu},\n  year={2026},\n  eprint={2612.50049},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.50049}\n}",
+    "first_seen_utc": "2027-01-01T08:34:20Z",
+    "abstract_zh": "从参考图像或视频进行实时交互式探索需要持久的场景内存，以便在摄像机移开和返回时保留生成的内容。即使相关的历史观察仍然可访问，现有的记忆机制仍然可以在重新访问时改变先前生成的对象、布局和外观。我们引入了 TTT-Scene，这是一种场景记忆方法，它将持续测试时训练 (TTT) 状态与基于检索的历史关注相结合，以保留生成的场景和动态主题的细节。 TTT 不断累积固定大小状态的场景信息，而历史注意力则根据相机视锥体覆盖范围在固定预算下检索早期生成的帧。这两条路径共同细化每个生成器层的特征。通过四步蒸馏，TTT-Scene 可以实时探索以参考图像或视频为条件的静态和动态场景。保存的 TTT 状态和生成的帧支持后续重访，并可以与其他用户共享，以独立探索同一场景。在根据具有三种类型的摄像机轨迹的 RealEstate10K 测试构建的场景重访基准测试中，TTT-Scene 在所有四种聚合重访一致性指标上均优于十个评估基线，并通过受控消融支持其内存设计。",
+    "teaser_zh": "我们引入了 TTT-Scene，这是一种场景记忆方法，它将持续测试时训练 (TTT) 状态与基于检索的历史关注相结合，以保留生成的场景和动态主题的细节。"
+  },
+  {
+    "id": "2612.49600",
+    "version": "v1",
+    "title": "Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects",
+    "authors": [
+      "Yusuke Ohta",
+      "Kazuhiro Hotta"
+    ],
+    "affiliations": [],
+    "published": "2026-12-31",
+    "published_ts": "2026-12-31T02:22:06Z",
+    "updated": "2026-12-31",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "tracks": [
+      "tta"
+    ],
+    "topics": [
+      "Energy & Generative"
+    ],
+    "matched_in_title": false,
+    "matched_terms": [
+      "test-time adaptation"
+    ],
+    "relevance_score": 3,
+    "comment": "",
+    "journal_ref": "",
+    "teaser": "We further investigate its combination with Test-Time Adaptation (TTA) without using target labels.",
+    "abstract": "Cross-subject EEG-to-image retrieval, a visual decoding task that aims to identify viewed objects from electroencephalography (EEG) signals, faces challenges in generalizing to unseen subjects due to differences in signal distributions across subjects and hubness, a phenomenon in which certain images are disproportionately retrieved at high ranks for many EEG queries. Furthermore, Cross-domain Similarity Local Scaling (CSLS), a similarity correction method, relies on a single retrieval score and therefore cannot fully exploit multiple ranking signals associated with candidate images. To address these limitations, we propose a reranking method that employs a learning-to-rank model (hereafter referred to as the Ranker) trained in a supervised manner using only source subjects to rerank candidate images for unseen target subjects. In the proposed method, after aligning target-subject EEG features with the image-gallery feature space through SCORE-based orthogonal transformation, the Ranker integrates retrieval scores and ranking information obtained from multiple retrieval methods to rerank candidate images. We further investigate its combination with Test-Time Adaptation (TTA) without using target labels. Experimental results show that the proposed method improves Top-1 retrieval accuracy from 46.60\\% to 58.20\\% (+11.60 percentage points) and Top-5 retrieval accuracy from 79.28\\% to 82.73\\% (+3.45 percentage points), compared with the conventional method using SCORE and CSLS. The proposed method also outperforms reranking with a Ranker trained using only CSLS scores, which achieves a Top-1 retrieval accuracy of 46.63\\%, demonstrating the effectiveness of integrating multiple retrieval scores and ranking information.",
+    "arxiv_url": "https://arxiv.org/abs/2612.49600",
+    "pdf_url": "https://arxiv.org/pdf/2612.49600",
+    "code_url": "",
+    "project_url": "",
+    "bibtex": "@misc{ohta2026source,\n  title={Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects},\n  author={Yusuke Ohta and Kazuhiro Hotta},\n  year={2026},\n  eprint={2612.49600},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.49600}\n}",
+    "first_seen_utc": "2027-01-01T08:34:20Z",
+    "abstract_zh": "跨受试者脑电图到图像检索是一种视觉解码任务，旨在从脑电图 (EEG) 信号中识别所观察到的对象，但由于受试者之间的信号分布和中枢性存在差异，因此在推广到未见过的受试者方面面临着挑战，这种现象是在许多脑电图查询中某些图像在高排名中不成比例地被检索。此外，跨域相似性局部缩放（CSLS）是一种相似性校正方法，依赖于单个检索分数，因此无法充分利用与候选图像相关的多个排名信号。为了解决这些限制，我们提出了一种重新排序方法，该方法采用学习排序模型（以下称为排序器），该模型以监督方式训练，仅使用源主题对未见过的目标主题的候选图像进行重新排序。在所提出的方法中，通过基于 SCORE 的正交变换将目标受试者脑电图特征与图像库特征空间对齐后，Ranker 整合从多种检索方法获得的检索分数和排名信息，对候选图像进行重新排名。我们进一步研究了它与测试时自适应（TTA）的结合，而不使用目标标签。实验结果表明，与传统的SCORE和CSLS方法相比，该方法将Top-1检索准确率从46.60%提高到58.20%（+11.60个百分点），Top-5检索准确率从79.28%提高到82.73%（+3.45个百分点）。该方法还优于仅使用 CSLS 分数训练的 Ranker 的重新排名，其 Top-1 检索准确率达到 46.63%，证明了整合多个检索分数和排名信息的有效性。",
+    "teaser_zh": "我们进一步研究了它与测试时自适应（TTA）的结合，而不使用目标标签。"
+  },
   {
     "id": "2612.48634",
     "version": "v1",
@@ -309,7 +529,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{zhuang2026adawrite,\n  title={AdaWrite: Adaptive Write Depth Routing for Test-Time Training},\n  author={Yuan Zhuang and Robert P. Trevino and Dan Klarman and Dongjin Song and Fei Miao and Xiaodong Liu},\n  year={2026},\n  eprint={2612.48634},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.48634}\n}",
-    "first_seen_utc": "2026-12-31T08:03:23Z"
+    "first_seen_utc": "2026-12-31T08:03:23Z",
+    "abstract_zh": "测试时训练 (TTT) 模型通过在推理过程中更新快速权重来存储来自长上下文的信息。即使大部分上下文重复，通用实现也会全面处理每个块。我们引入了 AdaWrite，这是一种参数高效的方法，可以降低上下文处理或预填充的成本。 AdaWrite 了解每个更新块要运行多少层冻结的 TTT 主干。提前退出会跳过更深的层并保持其快速状态不变。我们首先训练中间读数，然后用独立的全深度教师和计算惩罚来训练路由器。在 LaCT 上，AdaWrite 在 S-NIAH-1（一项具有重复填充的检索任务）上实现了最大的测量预填充加速。检索精度在训练上下文长度之外有所提高，但在输入较短时会下降。路由器将深度写入集中在针附近，而无需对其位置进行监控。以全深度重放学习到的写入可以保留几乎所有的平均检索增益。在其他检索任务和自然文本上，路由器使用更多层并实现接近全深度基线的质量。 TTT-E2E 上的实验表明，使用不同的内存更新规则可以节省一定的计算量。",
+    "teaser_zh": "测试时训练 (TTT) 模型通过在推理过程中更新快速权重来存储来自长上下文的信息。"
   },
   {
     "id": "2612.46136",
@@ -349,7 +571,9 @@ window.PAPERS_DATA = [
     "code_url": "https://github.com/delta6189/Within-Class-Whitening-for-Test-Time-Adaptation",
     "project_url": "",
     "bibtex": "@misc{jung2026not,\n  title={Do Not Cross the Boundary: Within-Class Whitening for Test-Time Adaptation},\n  author={Mansoo Jung and Youngwook Kim and Jungwoo Lee},\n  year={2026},\n  eprint={2612.46136},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.46136}\n}",
-    "first_seen_utc": "2026-12-30T08:03:17Z"
+    "first_seen_utc": "2026-12-30T08:03:17Z",
+    "abstract_zh": "测试时自适应（TTA）仅使用未标记的测试数据重新校准域转移下的已部署模型，并且最近的方法大大提高了此类模型的稳健性。然而，大多数现有的 TTA 方法仅调整与类无关的统计数据，而忽略了每个类内特征分布的扭曲。具体来说，域移位会拉长每个类的协方差，但现有的 TTA 方法即使在适应后也会拉长协方差，这可能导致某些样本跨越决策边界，从而仍然被错误分类。为了缓解这个问题，我们提出了类内白化（WCW），这是一种插件方法，可以使用类平均的类内协方差来白化倒数第二个特征，而无需反向传播或预先计算的源统计数据。我们分析了仿射特征变换族，设计了 WCW 以使类平均的类内协方差各向同性，并验证它降低了穿过决策边界的概率，无论是在理论上限还是在测量中。我们还发现，将白化范围限制在类内组件可以避免由于类均值的重新排列而导致的统一类先验的隐式注入。对各种数据集、主干网和适应场景的大量实验表明，WCW 持续改进了代表性参数更新 TTA 方法，在大多数情况下优于现有的 TTA 插件，并大大稳定了适应过程。源代码可在 https://github.com/delta6189/Within-Class-Whitening-for-Test-Time-Adaptation 上公开获取。",
+    "teaser_zh": "测试时自适应（TTA）仅使用未标记的测试数据重新校准域转移下的已部署模型，并且最近的方法大大提高了此类模型的稳健性。"
   },
   {
     "id": "2612.47253",
@@ -391,7 +615,9 @@ window.PAPERS_DATA = [
     "code_url": "https://github.com/Davy-Chendy/FATE",
     "project_url": "",
     "bibtex": "@misc{chen2026fate,\n  title={FATE: Finetuning Vision Foundation Models to Unleash the Unified Test-Time Learning Ability},\n  author={Deyu Chen and Guohao Chen and Shuaicheng Niu and Qing Du and Mingkui Tan},\n  year={2026},\n  eprint={2612.47253},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.47253}\n}",
-    "first_seen_utc": "2026-12-31T08:03:23Z"
+    "first_seen_utc": "2026-12-31T08:03:23Z",
+    "abstract_zh": "视觉基础模型（VFM）可以很好地跨任务迁移，但在不可预见的分布变化下它们仍然会失败。无源测试时自适应 (TTA) 可以缩小这一差距，但现有目标与特定于任务的输出、置信度规则或增强假设相关联，这使得它们很难在分类、检测、深度估计和其他 VFM 应用程序中重用。我们提出 FATE：具有任务对齐接口的基础模型适应。我们的主要见解是，随机深度可以从训练正则化器转变为与任务无关的测试时学习信号。通过在下游微调期间保持随机深度处于活动状态，每个采样路径都成为经过任务训练的探针。在测试时，完整路径和采样路径之间的不一致揭示了对目标偏移的敏感性。 FATE 将异构任务输出转换为可比较的任务对齐分布，并最小化统一的分离锚点到探针 KL 目标，调整共享 VFM 参数以进行后续的全路径预测。我们的分析显示了源准备如何控制交叉路径失配，并确定 FATE（目标梯度对齐）作为局部改进的条件。通过 4 个 VFM、4 个下游任务和 106 个域转换，FATE 展示了视觉基础模型的统一且有效的测试时学习能力。",
+    "teaser_zh": "无源测试时自适应（TTA）可以缩小这一差距，但现有目标与特定于任务的输出、置信度规则或增强假设相关联，使得它们很难在分类中重用……"
   },
   {
     "id": "2612.46131",
@@ -429,7 +655,9 @@ window.PAPERS_DATA = [
     "code_url": "https://github.com/Sporkboys/medsam-vessel-generalization",
     "project_url": "",
     "bibtex": "@misc{piboonthummasak2026frozen,\n  title={Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets},\n  author={Thanadon Piboonthummasak},\n  year={2026},\n  eprint={2612.46131},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.46131}\n}",
-    "first_seen_utc": "2026-12-30T08:03:17Z"
+    "first_seen_utc": "2026-12-30T08:03:17Z",
+    "abstract_zh": "MedSAM 等医学基础模型通常适用于视网膜血管，但尚不清楚它们何时击败小型卷积网络。我们使用冻结编码器、使用低秩 (LoRA) 编码器更新的 MedSAM 以及一个数据集 (FIVES) 上的 440 万参数 U-Net 来训练 MedSAM，每个数据集包含 32,000 个图像块和三个种子。我们在 DRIVE、STARE、CHASE_DB1 和 HRF 上对它们进行了测试，没有进行适配。两个主要比较和所有设置在 HRF 打开之前就已修复。在 HRF（45 幅图像）上，LoRA MedSAM 的 clDice 高于接收图像和血管图的 U-Net（差异 0.039，95% CI 0.035 至 0.042）。 Frozen MedSAM 在 clDice 中比该 U-Net 略高（0.005、0.003 至 0.008），但在 Dice 中较低。然后我们发现调整大小破坏了 HRF 标签。根据全尺寸标签进行评分得出了相同的结论。仅包含图像的 U-Net 比包含地图的 U-Net 更强。与其他三个外部数据集相比，LoRA MedSAM 的平均误差在 0.003 clDice 以内，但在 HRF 上低了 0.030，并且速度快了大约 35 倍。我们还报告了不起作用的内容：拓扑损失的测试时自适应、在间隙处再次提示 MedSAM，以及一旦使用简单的清理或更好的模型，基于持久同源性的间隙修复几乎没有增加。结果表明，调整编码器比使用基础模型本身更能决定 MedSAM 是否值得为此任务付出代价。",
+    "teaser_zh": "我们还报告了不起作用的内容：拓扑损失的测试时自适应、在间隙处再次提示 MedSAM，以及一旦使用简单的清理或更好的模型，基于持久同源性的间隙修复几乎没有增加。"
   },
   {
     "id": "2612.46050",
@@ -474,7 +702,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{wu2026reflection,\n  title={Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning},\n  author={Jianghao Wu and Weiqiang Wang and Daniel F. Schmidt and Jianfei Cai and Yasmeen George},\n  year={2026},\n  eprint={2612.46050},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.46050}\n}",
-    "first_seen_utc": "2026-12-30T08:03:17Z"
+    "first_seen_utc": "2026-12-30T08:03:17Z",
+    "abstract_zh": "测试时强化学习的目的是仅使用自生成的推理轨迹来适应未标记查询的大型语言模型。当真实标签、可执行验证器或可信奖励模型不可用时，这种设置很有吸引力，但它也会使学习信号变得脆弱。现有的基于自我一致性的目标通常使用相同的仅查询推出来定义伪奖励和接收更新，这可能会将不可靠的协议转变为过度自信的监督。此外，标准策略梯度目标将轨迹级优势应用于所有代币，尽管事实上只有代币的子集可能确定最终答案。我们提出了 RCTS，一种用于无标签测试时推理适应的反射条件师生框架。 RCTS 在两个上下文角色中使用单个策略快照：仅查询学生推出揭示模型的初始行为，而反射条件教师推出提供结构化参考。根据教师的部署，RCTS 构建了一个教师加权的答案分布，为学生的轨迹分配软一致性分数。它还引入了跨组令牌分歧来选择与反射条件教师分布最不同的学生令牌。最终更新仅将掩码选择性 GRPO 应用于选定的仅查询学生令牌，并通过 KL 锚点对基本策略进行规范化。数学推理和知识密集型 QA 的实验表明，RCTS 持续改进了冻结模型，并且与代表性的无标签测试时自适应基线具有竞争力。",
+    "teaser_zh": "我们提出了 RCTS，一种用于无标签测试时推理适应的反射条件师生框架。"
   },
   {
     "id": "2612.45803",
@@ -513,7 +743,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{liu2026triage,\n  title={TRIAGE: Deciding Where to Act under Distribution Shift without Target Labels in Wearable Activity Recognition},\n  author={Yang Liu and YuXiang Liu and Xin Xu},\n  year={2026},\n  eprint={2612.45803},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.45803}\n}",
-    "first_seen_utc": "2026-12-30T08:03:17Z"
+    "first_seen_utc": "2026-12-30T08:03:17Z",
+    "abstract_zh": "当部署在新设备或身体位置上时，可穿戴活动识别模型的性能会下降。移位检测器揭示哪些输入组件发生了变化，但不能揭示哪些变化会损害模型，因此抑制移位最多的组件可能会丢弃有用的信息。我们提出了 TRIAGE，这是一个框架，可以在没有目标标签的情况下决定在冻结分类器之前抑制哪些光谱输入分量。风险分解表明，抑制只有在消除比源信息更多的转移惩罚时才有帮助； TRIAGE 使用目标信息最大化分数来近似前者，根据源验证数据估计后者，并贪婪或放弃选择组件。在三个数据集和 14 个跨设备和跨位置传输中，TRIAGE 在不更新任何参数的情况下将宏 F1 提高了 11.8 点，在 42 次运行中的 2 次中损失了超过 0.5 点，而基于移位的选择为 8 次，达到了与 Tent 的测试时自适应类似的平均增益，并在此基础上增加了 4.3 点。几乎所有增益都来自加速度计 DC（重力、传感器偏移）。",
+    "teaser_zh": "8 对于基于班次的选择，达到与 Tent 测试时自适应相似的平均增益，并在此基础上增加 4.3 分。"
   },
   {
     "id": "2612.44892",
@@ -555,7 +787,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{gao2026learning,\n  title={Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation},\n  author={Yachen Gao and Kengyi Wang and Wenxiao Wu and Yanwei Fu and Xinwei Sun},\n  year={2026},\n  eprint={2612.44892},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2612.44892}\n}",
-    "first_seen_utc": "2026-12-29T08:28:20Z"
+    "first_seen_utc": "2026-12-29T08:28:20Z",
+    "abstract_zh": "现代学习系统通常在受控或模拟环境中进行训练，但在不断变化的现实条件下进行部署，从而造成持续的训练与部署差距。在线测试时自适应（OTTA）通过根据未标记的目标数据更新模型来解决这一差距，但现有方法主要关注如何适应，同时很大程度上修复更新发生的位置。我们引入了稀疏增量学习（SDL），它将 OTTA 制定为结构化参数组的预算支持学习。 SDL 将支持发现与参数适配分开。在第一阶段，密集功能更新与组稀疏结构变量相结合，组分割LBI跟踪逆尺度空间路径以发现显式组预算下的数据依赖支持。在第二阶段，SDL 使用发现的支持内的 Stage-1 更改来初始化适应，仅在该支持内应用原始 TTA 优化器，并将细化的更新写回持久模型。该公式保持基本适应目标不变，并通过特定于架构的组定义扩展到完全连接、卷积和 Transformer 参数。在使用 DeiT-S/16 和 SHOT 的 VisDA-C 上，SDL 将最终离线平均每类准确度比最强的预算匹配稀疏基线提高了 14.29 个百分点，同时仅更新了 0.0213% 的模型。",
+    "teaser_zh": "在线测试时自适应（OTTA）通过根据未标记的目标数据更新模型来解决这一差距，但现有方法主要关注如何适应，同时很大程度上修复更新发生的位置。"
   },
   {
     "id": "2612.45357",
@@ -597,7 +831,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{shadbolt2026risto,\n  title={RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction},\n  author={Jeremias Shadbolt and Henri Hansen and Juho Kanniainen},\n  year={2026},\n  eprint={2612.45357},\n  archivePrefix={arXiv},\n  primaryClass={cs.CE},\n  url={https://arxiv.org/abs/2612.45357}\n}",
-    "first_seen_utc": "2026-12-30T08:03:17Z"
+    "first_seen_utc": "2026-12-30T08:03:17Z",
+    "abstract_zh": "我们研究从限价订单簿 (LOB) 事件预测中间价格方向的两个方面：输入表示和时间建模。我们使用 AAPL、TSLA 和 NVDA 的 94 天 LOBSTER 数据来评估歧视、置信度歧视、校准和推理延迟。为了隔离表示，我们修复了 LSTM 和 Transformer 分类器，并且仅改变输入。我们介绍了 RISTO（订单簿的相对不变结构化标记化），这是一种将离散嵌入与连续残差相结合的分解标记器，并将其与 LOBERT 风格的联合词汇编码和 DeepLOB 风格的原始订单张量进行比较。为了隔离记忆，我们修复了 RISTO 并比较了八种模型，从无状态注意和循环到跨窗口状态循环、基于注意的检索和四种测试时训练神经记忆。 RISTO 是两种模型下最好的校准表示。它优于原始书，并且在 LSTM 上，当原始书被赋予相同的事件字段时，它保留了优势。与 LOBERT 式编码相比，它处于低置信度水平，从置信度 0.6 以上更具辨别力，并且预期校准误差 (ECE) 较低。在整个交易日中保持循环状态使得 LSTM 在每种资产和范围内都更具辨别力，并且在总体上进行更好的校准，在无状态 LSTM 延迟的 1% 以内。测试时训练模型的速度慢 7-25 倍，具有比每个基线更高的 ECE，并且落后有状态 LSTM 0.046-0.072 宏 F1。在较短的事件时间范围内，紧凑的日内状态优于无状态模型和测试时训练；测试时间的适应是否表明挂钟视野有所改善仍然悬而未决。",
+    "teaser_zh": "在较短的事件时间范围内，紧凑的日内状态优于无状态模型和测试时训练；测试时间的适应是否表明挂钟视野有所改善仍然悬而未决。"
   },
   {
     "id": "2612.45107",
@@ -644,7 +880,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{zou2026montagebridge,\n  title={MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval},\n  author={Yihang Zou and Junpeng Tan and Chunmei Qing and Ruixi Liang and Haichuan Wei and Yi He and Gao Wu and Wanxiang Luo and Haodong Li and Xiangmin Xu and Yefeng Zheng},\n  year={2026},\n  eprint={2612.45107},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2612.45107}\n}",
-    "first_seen_utc": "2026-12-29T08:28:20Z"
+    "first_seen_utc": "2026-12-29T08:28:20Z",
+    "abstract_zh": "参与者和脑电图 (EEG) 系统之间的差异会导致大量的跨数据集分布变化，从而阻碍脑电图到图像的检索。挑战在于减少刺激之间共享的域转移，同时保留区分语义相关图像和视觉相似干扰物的神经线索。为了应对这些挑战，我们提出了 MontageBridge，这是一种用于跨数据集脑电图到图像检索的测试时神经反应协调框架。其即插即用波形校正器可根据未标记的目标脑电图估计批量共享的时间和通道混合系数，以在编码前减轻域移位。为了保持语义可辨别性，我们引入了跨图像共享扰动学习，它估计校正并监督对受到相同扰动的不相交图像集的检索。这鼓励了共享域转移的纠正，同时保留刺激特定的神经表示，从而无需更新参数即可实现测试时自适应。与统计 STAGE 相结合，MontageBridge 在从 THINGS-EEG2 转移到 Alljoined 时将 200 路 Top-1 检索准确率从 10.40% 提高到 16.30%，在相反方向使用池查询从 8.15% 提高到 24.10%。 Top-5 准确率分别从 25.83% 上升到 36.15%，从 27.00% 上升到 52.45%。",
+    "teaser_zh": "这鼓励了共享域转移的纠正，同时保留刺激特定的神经表示，从而无需更新参数即可实现测试时自适应。"
   },
   {
     "id": "2612.44312",
@@ -685,7 +923,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{lu2026reusing,\n  title={Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery},\n  author={Haijian Lu and Yuanhao Zeng and Kai Wu and Wei Wang and Jing Liu},\n  year={2026},\n  eprint={2612.44312},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.44312}\n}",
-    "first_seen_utc": "2026-12-29T08:28:20Z"
+    "first_seen_utc": "2026-12-29T08:28:20Z",
+    "abstract_zh": "测试时发现可以积累两个耦合的历史：搜索过程中找到的解决方案和连续测试时更新产生的可训练策略。使用冻结语言模型的测试时搜索会重用已发现的解决方案，而测试时训练还使用验证者对新生成的候选者的反馈来更新模型。然而，此类方法通常会继续根据最近更新的策略进行训练；较早的政策将不再有资格更新。解决方案重用保留了采样结果，但不保留产生这些结果的早期提案分布。此外，政策的提议行为取决于先前发现的解决方案（解决方案档案）提供的不断变化的上下文。因此，稍后的解决方案存档可以引发与冻结的历史策略不同的行为。根据经验，重新评估在相同的后续解决方案存档下在不同训练阶段保存的策略会重新排序它们的相对性能——较早的状态甚至可以优于最新的状态。因此，每次更新的起点都是搜索决策，而不是固定的顺序。我们引入了 PAST（测试时策略存档搜索），它将重用从解决方案扩展到可训练策略。其策略存档允许学习从当前解决方案存档下的历史状态恢复，从而创建新的延续分支。我们使用 ProgressEMA 实例化 PAST，它使用观察到的功能和延迟的父子进度来选择哪个存档策略接收下一个更新。在三个验证者驱动的数学发现任务中，PAST--ProgressEMA 比仅当前方法达到了更好的前沿，后者始终从最新策略继续，同时即使在累积前沿趋于稳定时也能保持较高的每周期提案质量。这些结果表明，重用可训练策略（而不仅仅是解决方案）可以改善测试时发现。",
+    "teaser_zh": "使用冻结语言模型的测试时搜索会重用已发现的解决方案，而测试时训练还使用验证者对新生成的候选者的反馈来更新模型。"
   },
   {
     "id": "2612.42588",
@@ -725,7 +965,9 @@ window.PAPERS_DATA = [
     "code_url": "https://github.com/LiwenWang919/DOV-TTA",
     "project_url": "",
     "bibtex": "@misc{wang2026beyond,\n  title={Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation},\n  author={Liwen Wang and Xingbo Dong and Zhe Jin},\n  year={2026},\n  eprint={2612.42588},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.42588}\n}",
-    "first_seen_utc": "2026-12-29T08:28:20Z"
+    "first_seen_utc": "2026-12-29T08:28:20Z",
+    "abstract_zh": "CLIP 的测试时自适应（TTA）方法通常假设 \\emph{封闭词汇} 设置在整个测试过程中具有固定的已知标签集。在实际部署中，这种假设因三种故障模式而失效：（i）\\emph{类绑定状态锁定}，阻止转移到新概念； (ii) \\emph{开放词汇表崩溃}，其中活动类的更新默默地降低了未查询的零样本对齐； (iii) \\emph{封闭式查询失明}，其中词汇外（OOV）输入损坏的适应并抵制以后的重新激活。为了弥补这一差距，我们形式化了 \\textbf{Dynamic Open-Vocabulary TTA (\\setting{})}，这是一种在线因果设置，具有不断发展的视觉分布、词汇、粒度和 OOV 概念，以及 \\textbf{\\bench{}}，这是一个具有五维评估协议的四轨基准。通过正交子空间几何诊断崩溃，我们提出 \\textbf{\\ours{}} （\\textbf{S}ubspace-\\textbf{P}reserving \\textbf{A}gnostic \\textbf{R}ectification），它集成了极值校准的 OOV 门、正交子空间保留流形整流和用于按需的无标签 $O(1)$ 空间视觉记忆原型合成。在 \\bench{} 上的 CLIP、OpenCLIP 和 SigLIP 中，\\ours{} 在在线准确度上实现了 +5.31\\% 的最先进增益，在 ImageNet-C 上实现了 +5.56\\% 的前向传输，在 BREEDS Coarse$\\to$Fine 偏移下实现了 +6.71\\%，在近 OOV 上实现了 +13.00\\% $\\text{H-Score}_{\\text{ov}}$，同时在恒定的 1.96~MB 内存下将崩溃限制为 -0.16\\%。代码可在 https://github.com/LiwenWang919/DOV-TTA 获取。",
+    "teaser_zh": "CLIP 的测试时自适应（TTA）方法通常假设 \\emph{封闭词汇} 设置在整个测试过程中具有固定的已知标签集。"
   },
   {
     "id": "2612.40435",
@@ -858,7 +1100,9 @@ window.PAPERS_DATA = [
     "code_url": "",
     "project_url": "",
     "bibtex": "@misc{zhang2026playforge,\n  title={PlayForge: Test-Time Training of Multimodal Agents for Game Creation},\n  author={Zheng Zhang and Qi Chai and Yibo Gu and Yezhang Huang and Lu Yang and Zixun Sun and Hao Wang},\n  year={2026},\n  eprint={2612.40781},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  url={https://arxiv.org/abs/2612.40781}\n}",
-    "first_seen_utc": "2026-12-25T07:45:42Z"
+    "first_seen_utc": "2026-12-25T07:45:42Z",
+    "abstract_zh": "大型语言模型（LLM）代理在自动化游戏创建方面表现出了强大的潜力。然而，现有的方法主要依赖于提示驱动的多代理管道，具有冻结的视觉感知和固定的审查顺序，或者仅在部署之前训练的静态策略。在看不见的游戏中，即使是前沿编码循环也很难在长游戏测试视频中找到短暂的视觉错误，而无需消耗大量代币预算，并且经常在盲目的多轮修复过程中破坏工作功能。为了克服这些限制，我们推出了 PlayForge，这是一个用于跨 2D 和 3D 环境进行游戏创建的在线测试训练框架。从游戏引导的初始构建开始，PlayRoute 在轻量级 3B 主动本地选择器上执行在线 MoE 路由器训练，仅更新代理检查跟踪中 0.06% 的门控权重以提取诊断帧。然后，ReWire 在可学习的属性评论图上执行重放奖励拓扑优化，调整模态连接、保存指令和本地 Python 工具，而无需进行特征回归。跨 GameCraft-Bench、检索日志、多个 LLM 主干和使用 GPT-6.2-Astra 的 3D 任务进行的广泛实验表明，PlayForge 在单次验证过程中超越了多轮无引导编码基线，同时将验收验证令牌减少了 27.5%，多模式验证流量减少了 20.3%。",
+    "teaser_zh": "为了克服这些限制，我们推出了 PlayForge，这是一个用于跨 2D 和 3D 环境进行游戏创建的在线测试训练框架。"
   },
   {
     "id": "2612.37250",
