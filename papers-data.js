@@ -261,10 +261,10 @@ window.TOPIC_TAXONOMY = [
 ];
 
 window.DAILY_META = {
-  "last_synced_utc": "2027-01-01T08:34:20Z",
+  "last_synced_utc": "2027-01-02T07:53:42Z",
   "total_papers": 153,
   "latest_published_date": "2026-12-31",
-  "last_run_new_count": 5
+  "last_run_new_count": 0
 };
 
 window.PAPERS_DATA = [
